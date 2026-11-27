@@ -71,7 +71,7 @@ Built using **HTML, CSS, and JavaScript**.
 | **Internships**  | Roles, responsibilities, and photo gallery                          |
 | **Projects**     | Academic and personal projects with details                         |
 | **Certificates** | Certifications with a full gallery view                             |
-| **Activities**   | Outreach programs, competitions, and blood donations                |
+| **Activities**   | Outreach programs, competitions, volunteering, and blood donations  |
 | **Contact**      | Email, WhatsApp, LinkedIn, GitHub, and a message form               |
 
 ---

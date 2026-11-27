@@ -992,3 +992,77 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Escape' && overlay.classList.contains('active')) closeNotice();
   });
 });
+
+// ==========================================
+// ACTIVITIES - SHOW MORE / SHOW LESS
+// ==========================================
+(function initActivitiesShowMore() {
+  const run = () => {
+    const grid = document.querySelector('#activities .activities-grid');
+    if (!grid) return;
+
+    const cards = Array.from(grid.children).filter(el => el.classList.contains('achievement-card'));
+    if (!cards.length) return;
+
+    const moreLabel = grid.dataset.moreLabel || 'Show more';
+    const lessLabel = grid.dataset.lessLabel || 'Show less';
+    const mobileQuery = window.matchMedia('(max-width: 768px)');
+    const limits = { mobile: 3, desktop: 6 };
+
+    if (!grid.id) grid.id = 'activitiesGrid';
+
+    const wrap = document.createElement('div');
+    wrap.className = 'show-more-wrap';
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'show-more-btn';
+    btn.setAttribute('aria-controls', grid.id);
+    btn.setAttribute('aria-expanded', 'false');
+    wrap.appendChild(btn);
+    grid.insertAdjacentElement('afterend', wrap);
+
+    let expanded = false;
+
+    const render = () => {
+      const limit = mobileQuery.matches ? limits.mobile : limits.desktop;
+      const hiddenCount = Math.max(0, cards.length - limit);
+
+      cards.forEach((card, i) => {
+        const hide = !expanded && i >= limit;
+        card.classList.toggle('activity-extra-hidden', hide);
+        // Make sure newly revealed cards are not stuck at AOS's initial opacity 0
+        if (!hide && i >= limit) card.classList.add('aos-animate');
+      });
+
+      wrap.style.display = hiddenCount === 0 ? 'none' : '';
+      btn.setAttribute('aria-expanded', String(expanded));
+      btn.innerHTML = expanded
+        ? `${lessLabel} <i class="fas fa-chevron-up" aria-hidden="true"></i>`
+        : `${moreLabel} (${hiddenCount}) <i class="fas fa-chevron-down" aria-hidden="true"></i>`;
+
+      if (typeof AOS !== 'undefined' && AOS.refresh) AOS.refresh();
+    };
+
+    btn.addEventListener('click', () => {
+      expanded = !expanded;
+      render();
+      if (!expanded) {
+        // Bring the section heading back into view so the user is not left far below it
+        const section = document.getElementById('activities');
+        if (section) {
+          const top = section.getBoundingClientRect().top + window.pageYOffset - 70;
+          if (window.pageYOffset > top) window.scrollTo({ top, behavior: 'smooth' });
+        }
+      }
+    });
+
+    // Re-evaluate when crossing the mobile/desktop breakpoint (rotation, resize)
+    if (mobileQuery.addEventListener) mobileQuery.addEventListener('change', render);
+    else if (mobileQuery.addListener) mobileQuery.addListener(render);
+
+    render();
+  };
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+})();
