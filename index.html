@@ -1,1035 +1,1440 @@
 <!DOCTYPE html>
+
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aditya Prabhu</title>
-  <link rel="icon" type="image/jpg" href="images/Aditya.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="images/Aditya.png">
-  <meta name="theme-color" content="#0f0f1a" />
-  <meta name="description" content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio">
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" />
-  <meta property="og:description" content="Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte. Explore my projects, internships, and certificates." />
-  <meta property="og:image" content="images/aditya_profile1.png" />
-  <meta property="og:url" content="https://adityaprabhu.dev/" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" />
-  <meta name="twitter:description" content="Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte. Explore my projects, internships, and certificates." />
-  <meta name="twitter:image" content="images/aditya_profile1.png" />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://aditya-prabhu-portfolio.netlify.app/" />
-  <link rel="stylesheet" href="styles.css" />
-  <!-- AOS Animation Library -->
-  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-  <!-- Font Awesome for Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-</head>
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Aditya Prabhu</title>
+<link href="images/Aditya.png" rel="icon" type="image/png"/>
+<link href="images/Aditya.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="#f7f8f5" name="theme-color"/>
+<meta content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" property="og:title"/>
+<meta content="Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte. Explore my projects, internships, and certificates." property="og:description"/>
+<meta content="https://aditya-prabhu-portfolio.netlify.app/images/aditya_profile1.png" property="og:image">
+<meta content="https://aditya-prabhu-portfolio.netlify.app/" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" name="twitter:title"/>
+<meta content="Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte. Explore my projects, internships, and certificates." name="twitter:description"/>
+<meta content="https://aditya-prabhu-portfolio.netlify.app/images/aditya_profile1.png" name="twitter:image"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://aditya-prabhu-portfolio.netlify.app/" rel="canonical"/>
+<link href="styles.css" rel="stylesheet"/>
+<!-- AOS Animation Library -->
+<!-- Font Awesome for Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+</meta><link href="enhancements.css" rel="stylesheet"/><script src="theme.js"></script></head>
 <body id="top">
-
-  <!-- LOADING SCREEN -->
-  <div id="loadingScreen" class="loading-screen">
-    <div class="loader-container">
-      <div class="loader"></div>
-      <p class="loading-text">Loading Portfolio<span class="dots"></span></p>
-    </div>
-  </div>
-
-  <!-- NAVIGATION -->
-  <nav class="navbar">
-    <h1 class="logo">
-      <span class="name-full">Aditya Prabhu</span>
-      <span class="name-short">Aditya</span>
-    </h1>
-
-    <!-- Hamburger -->
-    <div class="menu-toggle" id="menuToggle">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-
-    <div class="nav-links" id="navLinks">
-      <a href="#intro" class="active">Home</a>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#internships">Internships</a>
-      <a href="#projects">Projects</a>
-      <a href="#certificates">Certificates</a>
-      <a href="#activities">Activities</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
-
-  <button onclick="window.location.href='index-kn.html'" class="translate-button" id="translateBtn">
-    <i class="fas fa-language"></i>
-    <span class="translate-button-text">
-      <strong>ಕನ್ನಡ</strong>
-      <small>Switch language</small>
-    </span>
-  </button>
-
-  <!-- HEADER with Particles -->
-  <header>
-    <div id="particles-js"></div>
-    <div class="header-content">
-      <div class="availability-wrap">
-        <a href="#contact" class="availability-badge">
-          <span class="availability-dot" aria-hidden="true"></span>
-          <span>Available for opportunities</span>
-        </a>
-      </div>
-      <h1 class="glitch" data-text="Namaste, I'm Aditya Prabhu">Namaste, <br>I'm Aditya Prabhu</h1>
-      <div id="typed-text" data-phrases="AI Enthusiast|B.Tech Student|Tech Explorer"></div>
-      <div class="header-buttons">
-        <button type="button" class="btn-primary popup-card" id="viewResumeBtn"
-          data-icon="fas fa-file-alt"
-          data-title="Resume"
-          data-subtitle="Aditya Prabhu"
-          data-body="<div class='resume-frame'><iframe src='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/preview' title='Aditya Prabhu Resume' loading='lazy' allow='autoplay'></iframe></div><p class='resume-fallback'>Preview not loading? <a href='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view' target='_blank' rel='noopener noreferrer'>Open it directly</a>.</p><a href='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view' target='_blank' rel='noopener noreferrer' class='btn-resume resume-download-btn'><i class='fas fa-download'></i> Download Resume</a>">
-          <i class="fas fa-file-alt"></i> View Resume
+<!-- LOADING SCREEN -->
+<!-- NAVIGATION -->
+<nav aria-label="Main navigation" class="navbar">
+<div class="logo">
+<span class="name-full">Aditya Prabhu</span>
+<span class="name-short">Aditya</span>
+</div>
+<!-- Hamburger -->
+<button aria-controls="navLinks" aria-expanded="false" aria-label="Menu" class="menu-toggle" id="menuToggle" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" id="navLinks">
+<a class="active" href="#intro">Home</a><a href="#projects">Projects</a><a href="#internships">Internships</a><a href="#about">About</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#activities">Activities</a><a href="#contact">Contact</a></div>
+<button aria-label="Change language / ಭಾಷೆ ಬದಲಿಸಿ" class="translate-button" id="translateBtn" type="button"><span class="language-option selected">EN</span><span class="language-option">ಕನ್ನಡ</span></button></nav>
+<!-- HEADER with Particles -->
+<main><header data-content="intro" id="intro">
+<div class="header-content">
+<div class="availability-wrap">
+<a class="availability-badge" href="#contact">
+<span aria-hidden="true" class="availability-dot"></span>
+<span>Available for opportunities</span>
+</a>
+</div>
+<p class="eyebrow">NAMASTE, I AM</p><h1>Aditya Prabhu</h1><p class="hero-role">Robotics &amp; Artificial Intelligence</p><p class="hero-description">Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte.</p>
+<div class="header-buttons"><a class="btn-primary" href="#projects">Explore projects</a>
+<button class="btn-secondary popup-card" data-body="&lt;div class='resume-frame'&gt;&lt;iframe src='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/preview' title='Aditya Prabhu Resume' loading='lazy' allow='autoplay'&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p class='resume-fallback'&gt;Preview not loading? &lt;a href='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view' target='_blank' rel='noopener noreferrer'&gt;Open it directly&lt;/a&gt;.&lt;/p&gt;&lt;a href='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view' target='_blank' rel='noopener noreferrer' class='btn-resume resume-download-btn'&gt;&lt;i class='fas fa-download'&gt;&lt;/i&gt; Download Resume&lt;/a&gt;" data-icon="fas fa-file-alt" data-subtitle="Aditya Prabhu" data-title="Resume" id="viewResumeBtn" type="button">
+<i class="fas fa-file-alt"></i> View Resume
         </button>
-        <a href="#contact" class="btn-secondary">Get In Touch</a>
-      </div>
-    </div>
-  </header>
-
-  <!-- STATS COUNTER -->
-  <section class="stats-section" data-aos="fade-up">
-    <div class="stats-container">
-      <div class="stat-item">
-        <div class="stat-icon-wrap"><i class="fas fa-project-diagram stat-icon"></i></div>
-        <div class="stat-number-wrap">
-          <span class="stat-number" data-count="6">0</span>
-        </div>
-        <p class="stat-label">Projects Built</p>
-      </div>
-      <div class="stat-item">
-        <div class="stat-icon-wrap"><i class="fas fa-award stat-icon"></i></div>
-        <div class="stat-number-wrap">
-          <span class="stat-number" data-count="10">0</span><span class="stat-suffix">+</span>
-        </div>
-        <p class="stat-label">Certificates</p>
-      </div>
-      <div class="stat-item">
-        <div class="stat-icon-wrap"><i class="fas fa-briefcase stat-icon"></i></div>
-        <div class="stat-number-wrap">
-          <span class="stat-number" data-count="2">0</span>
-        </div>
-        <p class="stat-label">Internships</p>
-      </div>
-      <div class="stat-item">
-        <div class="stat-icon-wrap"><i class="fas fa-graduation-cap stat-icon"></i></div>
-        <div class="stat-number-wrap">
-          <span class="stat-number" data-count="8.40" data-decimal="true">0.00</span>
-        </div>
-        <p class="stat-label">CGPA</p>
-      </div>
-      <div class="stat-item">
-        <div class="stat-icon-wrap"><i class="fas fa-tint stat-icon"></i></div>
-        <div class="stat-number-wrap">
-          <span class="stat-number" data-count="6">0</span>
-        </div>
-        <p class="stat-label">Blood Donations</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTRO SECTION -->
-  <section id="intro" class="intro-section" data-aos="fade-up">
-    <div class="intro-container">
-      <div class="intro-image-container">
-        <div class="image-glow"></div>
-        <img src="images/aditya_profile1.webp" data-fallback="images/aditya_profile1.png" alt="Aditya Prabhu" class="intro-image" />
-      </div>
-      <div class="intro-content">
-        <h2 class="intro-title">Quick Introduction</h2>
-        <ul class="intro-points">
-          <li><i class="fas fa-robot"></i> Robotics & AI</li>
-          <li><i class="fas fa-graduation-cap"></i> B.Tech @ Nitte University</li>
-          <li><i class="fas fa-lightbulb"></i> Passionate about AI and innovation</li>
-          <li><i class="fas fa-seedling"></i> Continuous learner & builder</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" data-aos="fade-up">
-    <h2><i class="fas fa-user"></i> About Me</h2>
-    <div class="about-content">
-      <p class="about-intro">
+<a class="text-link" href="#contact">Get In Touch</a>
+</div>
+</div>
+<div class="hero-visual"><img alt="Aditya Prabhu" class="hero-photo" data-fallback="images/aditya_profile1.png" decoding="async" src="images/aditya_profile1.webp"/><p class="photo-caption">Robotics &amp; AI • Nitte</p></div></header><section class="stats-section" data-content="stats">
+<div class="stats-container">
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-project-diagram stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="6">6</span>
+</div>
+<p class="stat-label">Projects Built</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-award stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="10">10</span><span class="stat-suffix">+</span>
+</div>
+<p class="stat-label">Certificates</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-briefcase stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="2">2</span>
+</div>
+<p class="stat-label">Internships</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-graduation-cap stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="8.40" data-decimal="true">8.40</span>
+</div>
+<p class="stat-label">CGPA</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-tint stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="6">6</span>
+</div>
+<p class="stat-label">Blood Donations</p>
+</div>
+</div>
+</section><section id="projects">
+<p class="section-kicker">01 / Selected work</p><h2><i class="fas fa-project-diagram"></i> My Projects</h2>
+<div class="projects-wrapper mini-grid"><button class="project-card-mini popup-project" data-date="Controlled pilot · 2026" data-fallback="images/projects/savyanta-logo.png" data-features="Crop sales: coconut by count, arecanut by kilograms and jasmine by date or date range; automatic sale totals and historical records with contributor details.|Custom crops: preset or custom names and measurement units, separate ledgers, graphs, filters and PDF exports.|Financial records: fertilizer expenses linked to crops, salary, scholarship and other income categories.|Analytics: weekly charts, monthly and lifetime totals, average prices, revenue and cost shares, and margins after recorded fertilizer expenses; not comprehensive net profit.|Record management: PDF reports, soft deletion, restoration and permanent deletion; custom crop removal requires administrator approval for ordinary members.|Family workspaces: group registration, invitations, shared records, role-based user administration and superadmin group management.|Communication: group chat, unread counts, timestamped notifications and crop deletion approval updates.|Account and interface: password recovery with configured SMTP, responsive Kannada-friendly labels and PWA metadata.|Engineering: feature-based Flask modules, shared JSON content, pooled PostgreSQL connections, database indexes, request limits and health endpoint; Render deployment with Gunicorn.|Siriva Market: Publish buying or selling listings with crop, quantity, location, expected or offered price, optional quality and contact details.|Siriva Market: Browse listings shared across signed-in families; search by crop or location and filter buying, selling, matched, own and saved listings.|Siriva Market: Sort listings by price and use optional phone or WhatsApp contact links to communicate directly.|Siriva Market: Edit own listings, delete according to ownership or superadmin permissions, and clear only your own listings.|Siriva Market: REST endpoints support listing retrieval, creation, editing and deletion with server-side validation and ownership checks.|Siriva Market: Shared account session and database with Siriva; marketplace data is separate from private family financial records." data-image="images/projects/siriva.webp" data-link="https://krishi-khate.onrender.com/" data-outcome="Designed for a controlled pilot of 10–20 families. Live adoption, security and performance at scale have not been independently verified. Implemented as a listing and contact platform for signed-in families, not an online payment or delivery service. Market activity and transaction volumes are not verified." data-problem="Farming families need a shared, accessible way to record crop sales, agricultural expenses and household income. Farmers and buyers need a simple way to discover agricultural buying and selling opportunities beyond their own family workspace." data-solution="I built a modular full-stack application with family-scoped ledgers, crop-specific calculations, reporting, group administration and integrated communication. Flask routes enforce authentication and group checks; PostgreSQL stores records, while Jinja, CSS and JavaScript provide the responsive interface. I built a marketplace board integrated with Siriva authentication and PostgreSQL. A dedicated Flask blueprint exposes listing APIs, while the responsive JavaScript interface supports discovery and listing management." data-tech="Python|Flask|PostgreSQL|Chart.js|PWA|REST API|JavaScript" data-title="Siriva — Farm Finance &amp; Marketplace" type="button"><div class="project-mini-image"><img alt="Siriva — Farm Finance &amp; Marketplace" data-fallback="images/projects/savyanta-logo.png" decoding="async" loading="lazy" src="images/projects/siriva.webp"/></div><div class="project-mini-title"><h3>Siriva — Farm Finance &amp; Marketplace</h3><p class="project-mini-date">Controlled pilot · 2026</p><p class="project-summary">Farming families need a shared, accessible way to record crop sales, agricultural expenses and household income. Farmers and buyers need a simple way to discover agricultural buying and selling opportunities beyond their own family workspace.</p><div class="project-tags"><span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Chart.js</span><span class="tech-tag">PWA</span><span class="tech-tag">REST API</span><span class="tech-tag">JavaScript</span></div><p class="project-mini-hint">Read case study</p></div></button><button class="project-card-mini popup-project" data-date="Ongoing" data-fallback="images/projects/udupi_mallige.png" data-features="Prepared 297 images (100 healthy, 197 diseased).|Used Grounding DINO and SAM 2.1 to isolate leaves.|Retained 1,946 leaf masks for downstream analysis.|Explored brown and dark regions as candidate symptoms; validation remains ongoing." data-image="images/projects/udupi_mallige.webp" data-link="" data-outcome="Research in progress: 297 source images and 1,946 retained leaf masks; no validated diagnostic accuracy claimed." data-problem="Identify visible disease symptoms in Udupi Mallige leaves." data-solution="Use text-guided leaf detection, segmentation and colour-based candidate symptom extraction." data-tech="Python|PyTorch|Grounding DINO|SAM 2.1|Computer Vision" data-title="Udupi Mallige Disease Detection" type="button"><div class="project-mini-image"><img alt="Udupi Mallige Disease Detection" data-fallback="images/projects/udupi_mallige.png" decoding="async" loading="lazy" src="images/projects/udupi_mallige.webp"/></div><div class="project-mini-title"><h3>Udupi Mallige Disease Detection</h3><p class="project-mini-date">Ongoing</p><p class="project-summary">Identify visible disease symptoms in Udupi Mallige leaves.</p><div class="project-tags"><span class="tech-tag">Python</span><span class="tech-tag">PyTorch</span><span class="tech-tag">Grounding DINO</span><span class="tech-tag">SAM 2.1</span><span class="tech-tag">Computer Vision</span></div><p class="project-mini-hint">Read case study</p></div></button><button class="project-card-mini popup-project" data-date="28 September, 2025" data-fallback="images/projects/schoint_finder.png" data-features="Designed to help students easily discover scholarships and internships from a single platform|It simplifies the search process and provides an admin controlled system to ensure only verified opportunities are published|Admins can approve scholarships and internships before they are listed on the platform|Users can view detailed information about each scholarship or internship, including requirements, benefits, and application links|Users can subscribe to a newsletter to get updates on new scholarships and internships" data-image="images/projects/schoint_finder.webp" data-link="https://schoint.onrender.com/" data-outcome="Implemented opportunity browsing and approval features; usage metrics are not reported." data-problem="Students need a single place to discover scholarships and internships." data-solution="Combine opportunity listings, administrator approval and newsletter updates." data-tech="Python (Flask)|HTML, CSS, JavaScript|SQLite" data-title="Schoint Finder" type="button"><div class="project-mini-image"><img alt="Schoint Finder" data-fallback="images/projects/schoint_finder.png" decoding="async" loading="lazy" src="images/projects/schoint_finder.webp"/></div><div class="project-mini-title"><h3>Schoint Finder</h3><p class="project-mini-date">28 September, 2025</p><p class="project-summary">Students need a single place to discover scholarships and internships.</p><div class="project-tags"><span class="tech-tag">Python (Flask)</span><span class="tech-tag">HTML, CSS, JavaScript</span><span class="tech-tag">SQLite</span></div><p class="project-mini-hint">Read case study</p></div></button><button class="project-card-mini popup-project" data-date="23 July, 2025" data-fallback="images/projects/telegram_bot.png" data-features="Developed with Python and aiogram library|Integrated OpenAI's GPT-3.5 Turbo model for human-like responses|Interacts with users on Telegram and replies to their messages in real time|Ensured secure API handling and optimized the bot for fast and reliable performance|Enhanced understanding of asynchronous programming" data-image="images/projects/telegram_bot.webp" data-link="https://drive.google.com/file/d/1b_9smdKjHH3WtDGfaIv8GS41-L6HbXhg/view?usp=sharing" data-outcome="Implemented real-time replies and gained asynchronous programming experience." data-problem="Provide conversational AI responses inside Telegram." data-solution="Connect Telegram messages to OpenAI using Python and aiogram." data-tech="Python|aiogram|OpenAI API" data-title="Telegram AI Bot" type="button"><div class="project-mini-image"><img alt="Telegram AI Bot" data-fallback="images/projects/telegram_bot.png" decoding="async" loading="lazy" src="images/projects/telegram_bot.webp"/></div><div class="project-mini-title"><h3>Telegram AI Bot</h3><p class="project-mini-date">23 July, 2025</p><p class="project-summary">Provide conversational AI responses inside Telegram.</p><div class="project-tags"><span class="tech-tag">Python</span><span class="tech-tag">aiogram</span><span class="tech-tag">OpenAI API</span></div><p class="project-mini-hint">Read case study</p></div></button><button class="project-card-mini popup-project" data-date="22 June, 2025" data-fallback="images/projects/recipe_generator.png" data-features="Web app built with Flask backend|Generates personalized recipes using OpenAI API|Outputs dish name, ingredients, instructions, and fun facts|Input validation for clean ingredient entry" data-image="images/projects/recipe_generator.webp" data-link="https://recipe-generator-qful.onrender.com/" data-outcome="Implemented recipe generation with ingredients and instructions." data-problem="Generate recipe suggestions from available ingredients." data-solution="Use a Flask web interface, input validation and OpenAI API." data-tech="Python (Flask)|HTML, CSS, JavaScript|OpenAI API" data-title="Recipe Generator" type="button"><div class="project-mini-image"><img alt="Recipe Generator" data-fallback="images/projects/recipe_generator.png" decoding="async" loading="lazy" src="images/projects/recipe_generator.webp"/></div><div class="project-mini-title"><h3>Recipe Generator</h3><p class="project-mini-date">22 June, 2025</p><p class="project-summary">Generate recipe suggestions from available ingredients.</p><div class="project-tags"><span class="tech-tag">Python (Flask)</span><span class="tech-tag">HTML, CSS, JavaScript</span><span class="tech-tag">OpenAI API</span></div><p class="project-mini-hint">Read case study</p></div></button><button class="project-card-mini popup-project" data-date="11 June, 2025" data-fallback="images/projects/aditya_website.png" data-features="Responsive bilingual portfolio with light and dark themes.|Interactive project case studies and credential galleries.|Centralized content and static site generation.|Deployed on Netlify." data-image="images/projects/aditya_website.webp" data-link="https://aditya-prabhu-portfolio.netlify.app/" data-outcome="Published on Netlify; visitor metrics are not reported." data-problem="Present professional work and credentials in an accessible online profile." data-solution="Build a responsive HTML, CSS and JavaScript portfolio with interactive cards." data-tech="HTML|CSS|JavaScript" data-title="Portfolio Website" type="button"><div class="project-mini-image"><img alt="Portfolio Website" data-fallback="images/projects/aditya_website.png" decoding="async" loading="lazy" src="images/projects/aditya_website.webp"/></div><div class="project-mini-title"><h3>Portfolio Website</h3><p class="project-mini-date">11 June, 2025</p><p class="project-summary">Present professional work and credentials in an accessible online profile.</p><div class="project-tags"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span></div><p class="project-mini-hint">Read case study</p></div></button></div>
+</section><section data-content="venture" id="venture"><p class="section-kicker">Entrepreneurial initiative</p><div class="venture-card"><div class="venture-logo"><img alt="Savyanta Solutions" src="images/projects/savyanta-logo.png"/></div><div><p class="venture-status">Early-stage initiative · Product development</p><h2>Savyanta Solutions</h2><h3>Founder &amp; product developer</h3><p>I founded Savyanta Solutions as an independent technology initiative focused on practical digital products. It is the parent brand behind Siriva, including its integrated Siriva Market feature, bringing product design, software engineering and agricultural use cases together.</p><p class="venture-note">The initiative is presented as a parent brand, not as a claim of legal incorporation or commercial traction.</p></div></div></section><section data-content="internships" id="internships">
+<p class="section-kicker">02 / Practical experience</p><h2><i class="fas fa-briefcase"></i> Internships</h2>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<button class="timeline-content internship-card popup-card" data-body="&lt;img src='images/internships/1.webp' data-fallback='images/internships/1.jpeg' alt='Giddly Internship Photo 1' class='modal-image'&gt; 
+          &lt;img src='images/internships/2.webp' data-fallback='images/internships/2.jpeg' alt='Giddly Internship Photo 2' class='modal-image'&gt; 
+          &lt;img src='images/internships/3.webp' data-fallback='images/internships/3.jpeg' alt='Giddly Internship Photo 3' class='modal-image'&gt; 
+          &lt;img src='images/internships/4.webp' data-fallback='images/internships/4.jpeg' alt='Giddly Internship Photo 4' class='modal-image'&gt; 
+          &lt;img src='images/internships/5.webp' data-fallback='images/internships/5.jpeg' alt='Giddly Internship Photo 5' class='modal-image'&gt; 
+          &lt;img src='images/internships/6.webp' data-fallback='images/internships/6.jpeg' alt='Giddly Internship Photo 6' class='modal-image'&gt; 
+          &lt;img src='images/internships/7.webp' data-fallback='images/internships/7.jpeg' alt='Giddly Internship Photo 7' class='modal-image'&gt; 
+          &lt;img src='images/internships/8.webp' data-fallback='images/internships/8.jpeg' alt='Giddly Internship Photo 8' class='modal-image'&gt; 
+          &lt;img src='images/internships/9.webp' data-fallback='images/internships/9.jpeg' alt='Giddly Internship Photo 9' class='modal-image'&gt; 
+          &lt;img src='images/internships/10.webp' data-fallback='images/internships/10.jpeg' alt='Giddly Internship Photo 10' class='modal-image'&gt; 
+          &lt;img src='images/internships/11.webp' data-fallback='images/internships/11.jpeg' alt='Giddly Internship Photo 11' class='modal-image'&gt; 
+          &lt;img src='images/internships/12.webp' data-fallback='images/internships/12.jpeg' alt='Giddly Internship Photo 12' class='modal-image'&gt; 
+          &lt;img src='images/internships/13.webp' data-fallback='images/internships/13.jpeg' alt='Giddly Internship Photo 13' class='modal-image'&gt; 
+          &lt;img src='images/certificates/intern_giddly.webp' data-fallback='images/certificates/intern_giddly.jpg' alt='Completion certificate' class='modal-image'&gt;" data-icon="fas fa-images" data-subtitle="Giddly.com • Feb 2026 - Apr 2026" data-title="Software Development Intern" type="button">
+<div class="timeline-date">Feb 2026 - Apr 2026</div>
+<h3>Software Development Intern</h3>
+<p><strong>Organization:</strong> Giddly.com</p>
+<p><strong>Duration:</strong> 2 months</p>
+<ul>
+<li>Built the login screen and a 5-tab navigation (Home, Assignment, Events, Messages, Settings) for the app using React Native.</li>
+<li>Built the complete assignment module for both students and teachers — listing, submission, and upload screens for students; and creation, editing, and submission review screens for teachers.</li>
+<li>Integrated multiple REST APIs to connect the app with backend data, testing each endpoint in Postman before wiring it into the UI.</li>
+<li>Worked with a teammate on GitHub, managing branches and resolving merge conflicts throughout development.</li>
+</ul>
+<p class="card-hint">Tap to view gallery <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 14 photos</span></p>
+</button>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<button class="timeline-content internship-card popup-card" data-body="&lt;img src='images/internships/int1.webp' data-fallback='images/internships/int1.jpeg' alt='AIC Internship Photo 1' class='modal-image'&gt; 
+          &lt;img src='images/internships/int2.webp' data-fallback='images/internships/int2.jpeg' alt='AIC Internship Photo 2' class='modal-image'&gt; 
+          &lt;img src='images/internships/int3.webp' data-fallback='images/internships/int3.jpeg' alt='AIC Internship Photo 3' class='modal-image'&gt;
+          &lt;img src='images/internships/int4.webp' data-fallback='images/internships/int4.jpeg' alt='AIC Internship Photo 4' class='modal-image'&gt; 
+          &lt;img src='images/internships/int5.webp' data-fallback='images/internships/int5.jpeg' alt='AIC Internship Photo 5' class='modal-image'&gt; 
+          &lt;img src='images/certificates/internship.webp' data-fallback='images/certificates/internship.jpg' alt='AIC Internship certificate' class='modal-image'&gt;" data-icon="fas fa-images" data-subtitle="Atal Incubation Centre (Nitte) • Nov 2023 - Mar 2024" data-title="IoT, VR, and 3D Scanning Internship" type="button">
+<div class="timeline-date">Nov 2023 - Mar 2024</div>
+<h3>IoT, VR, and 3D Scanning Internship</h3>
+<p><strong>Organization:</strong> Atal Incubation Centre (Nitte)</p>
+<p><strong>Duration:</strong> 80 hours</p>
+<ul>
+<li>Worked on IoT systems with Arduino, LCD screens and sensors like IR.</li>
+<li>Explored Virtual Reality development with VR headset.</li>
+<li>Gained knowledge in 3D scanning using Autodesk recap photo, Flashprints and photogrammetry.</li>
+<li>Collaborated with a team on the project 'Smart Parking System using IoT'.</li>
+</ul>
+<p class="card-hint">Tap to view gallery <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 6 photos</span></p>
+</button>
+</div>
+</div>
+</section><section data-content="about" id="about">
+<p class="section-kicker">03 / A little about me</p><h2><i class="fas fa-user"></i> About Me</h2>
+<div class="about-content">
+<p class="about-intro">
         Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte.
       </p>
-      <ul>
-        <li>Learning and building applications using Python, JavaScript, HTML, CSS, and modern web development tools.</li>
-        <li>Worked as a Software Development Intern at Giddly.com. Built the frontend of an educational app.</li>
-        <li>Interested in using AI to build useful tools with simple interfaces.</li>
-        <li>Open to opportunities or collaboration in AI and web development.</li>
-      </ul>
-    </div>
-
-    <div class="about-split-blocks">
-      <div class="info-box" data-aos="fade-right">
-        <h2><i class="fas fa-language"></i> Languages</h2>
-        <ul>
-          <li class="lang-item">English <span class="lang-badge">IELTS 7.0</span></li>
-          <li>Hindi</li>
-          <li>Kannada</li>
-          <li>Konkani</li>
-          <li>Tulu</li>
-        </ul>
-      </div>
-
-      <div class="info-box" data-aos="fade-left">
-        <h2><i class="fas fa-heart"></i> Hobbies</h2>
-        <ul>
-          <li>Explore AI tools</li>
-          <li>Writing stories</li>
-          <li>Listening to music</li>
-          <li>Playing Kabaddi (Sport)</li>
-          <li>Travelling</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Skills -->
-    <div id="skills" class="skills-wrapper" data-aos="fade-up">
-      <h2><i class="fas fa-code"></i> Technical Skills</h2>
-
-      <div class="skill-tags">
-        <div class="skill-item">
-          <span class="skill-name"><i class="fab fa-python"></i> Python</span>
-        </div>
-
-        <div class="skill-item">
-          <span class="skill-name"><i class="fas fa-globe"></i> HTML, CSS, JavaScript</span>
-        </div>
-
-        <div class="skill-item">
-          <span class="skill-name"><i class="fas fa-flask"></i> Flask</span>
-        </div>
-
-        <div class="skill-item">
-          <span class="skill-name"><i class="fab fa-github"></i> GitHub</span>
-        </div>
-
-        <div class="skill-item">
-          <span class="skill-name"><i class="fab fa-react"></i> React Native</span>
-        </div>
-
-        <div class="skill-item">
-          <span class="skill-name"><i class="fas fa-database"></i> PostgreSQL</span>
-        </div>
-
-        <div class="skill-item">
-          <span class="skill-name"><i class="fas fa-brain"></i> CNN / Deep Learning</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Courses -->
-    <div id="achievements" class="achievements-wrapper" data-aos="fade-up">
-      <h2><i class="fas fa-award"></i> Courses</h2>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in"
-        data-icon="fas fa-brain"
-        data-title="Introduction to Artificial Intelligence"
-        data-subtitle="LinkedIn Learning • January 11, 2025"
-        data-body="<img src='images/certificates/AI LinkedIn.webp' data-fallback='images/certificates/AI LinkedIn.jpg' alt='Introduction to Artificial Intelligence Certificate' class='modal-image'><p>Gained foundational knowledge of AI concepts, applications, and its potential for real-world innovation.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-brain"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Introduction to Artificial Intelligence</h3>
-          <p class="achievement-platform">LinkedIn Learning • January 11, 2025</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="100"
-        data-icon="fab fa-python"
-        data-title="Crash Course on Python"
-        data-subtitle="Coursera (Google) • June 14, 2025"
-        data-body="<img src='images/certificates/Python coursera.webp' data-fallback='images/certificates/Python coursera.jpg' alt='Crash Course on Python Certificate' class='modal-image'><p>Learned to write Python scripts using control flow and effectively manipulate strings, lists, and dictionaries to perform automated tasks.</p>">
-        <div class="achievement-icon">
-          <i class="fab fa-python"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Crash Course on Python</h3>
-          <p class="achievement-platform">Coursera (Google) • June 14, 2025</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="200"
-        data-icon="fas fa-chart-line"
-        data-title="Intermediate Python"
-        data-subtitle="DataCamp • April 03, 2025"
-        data-body="<img src='images/certificates/datacamp.webp' data-fallback='images/certificates/datacamp.jpg' alt='Intermediate Python Certificate' class='modal-image'><p>Improved Python proficiency with practical experience in control structures and data operations.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-chart-line"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Intermediate Python</h3>
-          <p class="achievement-platform">DataCamp • April 03, 2025</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education" data-aos="zoom-in-up">
-    <h2><i class="fas fa-graduation-cap"></i> Education</h2>
-
-    <div class="timeline">
-      <div class="timeline-item" data-aos="fade-right">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content education-card">
-          <div class="timeline-date">2023 - Present</div>
-          <h3>B.Tech in Robotics & AI</h3>
-          <p><strong>University:</strong> Nitte</p>
-          <p><strong>CGPA:</strong> 8.40 <span class="text-muted">(upto 6th sem)</span></p>
-          <p><strong>Description:</strong> Pursuing undergraduate degree specializing in Robotics and Artificial
+<ul>
+<li>Learning and building applications using Python, JavaScript, HTML, CSS, and modern web development tools.</li>
+<li>Worked as a Software Development Intern at Giddly.com. Built the frontend of an educational app.</li>
+<li>Interested in using AI to build useful tools with simple interfaces.</li>
+<li>Open to opportunities or collaboration in AI and web development.</li>
+</ul>
+<div class="intro-content">
+<h3 class="intro-title">Quick Introduction</h3>
+<ul class="intro-points">
+<li><i class="fas fa-robot"></i> Robotics &amp; AI</li>
+<li><i class="fas fa-graduation-cap"></i> B.Tech @ Nitte University</li>
+<li><i class="fas fa-lightbulb"></i> Passionate about AI and innovation</li>
+<li><i class="fas fa-seedling"></i> Continuous learner &amp; builder</li>
+</ul>
+</div></div>
+<div class="about-split-blocks">
+<div class="info-box">
+<h2><i class="fas fa-language"></i> Languages</h2>
+<ul>
+<li class="lang-item">English <span class="lang-badge">IELTS 7.0</span></li>
+<li>Hindi</li>
+<li>Kannada</li>
+<li>Konkani</li>
+<li>Tulu</li>
+</ul>
+</div>
+<div class="info-box">
+<h2><i class="fas fa-heart"></i> Hobbies</h2>
+<ul>
+<li>Explore AI tools</li>
+<li>Writing stories</li>
+<li>Listening to music</li>
+<li>Playing Kabaddi (Sport)</li>
+<li>Travelling</li>
+</ul>
+</div>
+</div>
+<!-- Skills -->
+<div class="skills-wrapper" id="skills">
+<h2><i class="fas fa-code"></i> Technical Skills</h2>
+<div class="skill-tags">
+<div class="skill-item">
+<span class="skill-name"><i class="fab fa-python"></i> Python</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-globe"></i> HTML, CSS, JavaScript</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-flask"></i> Flask</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fab fa-github"></i> GitHub</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fab fa-react"></i> React Native</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-database"></i> PostgreSQL</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-brain"></i> CNN / Deep Learning</span>
+</div>
+</div>
+</div>
+<!-- Courses -->
+<div class="achievements-wrapper" id="achievements">
+<h2><i class="fas fa-award"></i> Courses</h2>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/AI LinkedIn.webp' data-fallback='images/certificates/AI LinkedIn.jpg' alt='Introduction to Artificial Intelligence Certificate' class='modal-image'&gt;&lt;p&gt;Gained foundational knowledge of AI concepts, applications, and its potential for real-world innovation.&lt;/p&gt;" data-icon="fas fa-brain" data-subtitle="LinkedIn Learning • January 11, 2025" data-title="Introduction to Artificial Intelligence" type="button">
+<div class="achievement-icon">
+<i class="fas fa-brain"></i>
+</div>
+<div class="achievement-content">
+<h3>Introduction to Artificial Intelligence</h3>
+<p class="achievement-platform">LinkedIn Learning • January 11, 2025</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Python coursera.webp' data-fallback='images/certificates/Python coursera.jpg' alt='Crash Course on Python Certificate' class='modal-image'&gt;&lt;p&gt;Learned to write Python scripts using control flow and effectively manipulate strings, lists, and dictionaries to perform automated tasks.&lt;/p&gt;" data-icon="fab fa-python" data-subtitle="Coursera (Google) • June 14, 2025" data-title="Crash Course on Python" type="button">
+<div class="achievement-icon">
+<i class="fab fa-python"></i>
+</div>
+<div class="achievement-content">
+<h3>Crash Course on Python</h3>
+<p class="achievement-platform">Coursera (Google) • June 14, 2025</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/datacamp.webp' data-fallback='images/certificates/datacamp.jpg' alt='Intermediate Python Certificate' class='modal-image'&gt;&lt;p&gt;Improved Python proficiency with practical experience in control structures and data operations.&lt;/p&gt;" data-icon="fas fa-chart-line" data-subtitle="DataCamp • April 03, 2025" data-title="Intermediate Python" type="button">
+<div class="achievement-icon">
+<i class="fas fa-chart-line"></i>
+</div>
+<div class="achievement-content">
+<h3>Intermediate Python</h3>
+<p class="achievement-platform">DataCamp • April 03, 2025</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+</div>
+</section><section data-content="education" id="education">
+<p class="section-kicker">04 / Academic journey</p><h2><i class="fas fa-graduation-cap"></i> Education</h2>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content education-card">
+<div class="timeline-date">2023 - Present</div>
+<h3>B.Tech in Robotics &amp; AI</h3>
+<p><strong>University:</strong> Nitte</p>
+<p><strong>CGPA:</strong> 8.40 <span class="text-muted">(upto 6th sem)</span></p>
+<p><strong>Description:</strong> Pursuing undergraduate degree specializing in Robotics and Artificial
             Intelligence. Focused on AI algorithms, machine learning, and robot design.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item" data-aos="fade-left">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content education-card">
-          <div class="timeline-date">2023</div>
-          <h3>12th Grade (PCMC Stream)</h3>
-          <p><strong>Institute:</strong> Poornaprajna pre-university college, Udupi</p>
-          <p><strong>Percentage:</strong> 93.33%</p>
-          <p><strong>Details:</strong> Completed higher secondary education with Physics, Chemistry, Mathematics, and
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content education-card">
+<div class="timeline-date">2023</div>
+<h3>12th Grade (PCMC Stream)</h3>
+<p><strong>Institute:</strong> Poornaprajna pre-university college, Udupi</p>
+<p><strong>Percentage:</strong> 93.33%</p>
+<p><strong>Details:</strong> Completed higher secondary education with Physics, Chemistry, Mathematics, and
             Computer Science.</p>
-        </div>
-      </div>
-
-      <div class="timeline-item" data-aos="fade-right">
-        <div class="timeline-dot"></div>
-        <div class="timeline-content education-card">
-          <div class="timeline-date">2021</div>
-          <h3>10th Grade</h3>
-          <p><strong>School:</strong> Narayana e-tech no school, Bengaluru</p>
-          <p><strong>Percentage:</strong> 74.6%</p>
-          <p><strong>Details:</strong> Completed secondary education under the CBSE curriculum.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERNSHIPS -->
-  <section id="internships" data-aos="fade-up">
-    <h2><i class="fas fa-briefcase"></i> Internships</h2>
-
-    <div class="timeline">
-      <div class="timeline-item" data-aos="fade-right">
-        <div class="timeline-dot"></div>
-        <button type="button" class="timeline-content internship-card popup-card"
-          data-icon="fas fa-images"
-          data-title="Software Development Intern"
-          data-subtitle="Giddly.com • Feb 2026 - Apr 2026"
-          data-body="<img src='images/internships/1.webp' data-fallback='images/internships/1.jpeg' alt='Giddly Internship Photo 1' class='modal-image'> 
-          <img src='images/internships/2.webp' data-fallback='images/internships/2.jpeg' alt='Giddly Internship Photo 2' class='modal-image'> 
-          <img src='images/internships/3.webp' data-fallback='images/internships/3.jpeg' alt='Giddly Internship Photo 3' class='modal-image'> 
-          <img src='images/internships/4.webp' data-fallback='images/internships/4.jpeg' alt='Giddly Internship Photo 4' class='modal-image'> 
-          <img src='images/internships/5.webp' data-fallback='images/internships/5.jpeg' alt='Giddly Internship Photo 5' class='modal-image'> 
-          <img src='images/internships/6.webp' data-fallback='images/internships/6.jpeg' alt='Giddly Internship Photo 6' class='modal-image'> 
-          <img src='images/internships/7.webp' data-fallback='images/internships/7.jpeg' alt='Giddly Internship Photo 7' class='modal-image'> 
-          <img src='images/internships/8.webp' data-fallback='images/internships/8.jpeg' alt='Giddly Internship Photo 8' class='modal-image'> 
-          <img src='images/internships/9.webp' data-fallback='images/internships/9.jpeg' alt='Giddly Internship Photo 9' class='modal-image'> 
-          <img src='images/internships/10.webp' data-fallback='images/internships/10.jpeg' alt='Giddly Internship Photo 10' class='modal-image'> 
-          <img src='images/internships/11.webp' data-fallback='images/internships/11.jpeg' alt='Giddly Internship Photo 11' class='modal-image'> 
-          <img src='images/internships/12.webp' data-fallback='images/internships/12.jpeg' alt='Giddly Internship Photo 12' class='modal-image'> 
-          <img src='images/internships/13.webp' data-fallback='images/internships/13.jpeg' alt='Giddly Internship Photo 13' class='modal-image'> 
-          <img src='images/certificates/intern_giddly.webp' data-fallback='images/certificates/intern_giddly.jpg' alt='Completion certificate' class='modal-image'>">
-          <div class="timeline-date">Feb 2026 - Apr 2026</div>
-          <h3>Software Development Intern</h3>
-          <p><strong>Organization:</strong> Giddly.com</p>
-          <p><strong>Duration:</strong> 2 months</p>
-
-          <ul>
-            <li>Built the login screen and a 5-tab navigation (Home, Assignment, Events, Messages, Settings) for the app using React Native.</li>
-            <li>Built the complete assignment module for both students and teachers — listing, submission, and upload screens for students; and creation, editing, and submission review screens for teachers.</li>
-            <li>Integrated multiple REST APIs to connect the app with backend data, testing each endpoint in Postman before wiring it into the UI.</li>
-            <li>Worked with a teammate on GitHub, managing branches and resolving merge conflicts throughout development.</li>
-          </ul>
-          <p class="card-hint">Tap to view gallery <i class="fas fa-arrow-right"></i></p>
-        </button>
-      </div>
-
-      <div class="timeline-item" data-aos="fade-right">
-        <div class="timeline-dot"></div>
-        <button type="button" class="timeline-content internship-card popup-card"
-          data-icon="fas fa-images"
-          data-title="IoT, VR, and 3D Scanning Internship"
-          data-subtitle="Atal Incubation Centre (Nitte) • Nov 2023 - Mar 2024"
-          data-body="<img src='images/internships/int1.webp' data-fallback='images/internships/int1.jpeg' alt='AIC Internship Photo 1' class='modal-image'> 
-          <img src='images/internships/int2.webp' data-fallback='images/internships/int2.jpeg' alt='AIC Internship Photo 2' class='modal-image'> 
-          <img src='images/internships/int3.webp' data-fallback='images/internships/int3.jpeg' alt='AIC Internship Photo 3' class='modal-image'>
-          <img src='images/internships/int4.webp' data-fallback='images/internships/int4.jpeg' alt='AIC Internship Photo 4' class='modal-image'> 
-          <img src='images/internships/int5.webp' data-fallback='images/internships/int5.jpeg' alt='AIC Internship Photo 5' class='modal-image'> 
-          <img src='images/certificates/internship.webp' data-fallback='images/certificates/internship.jpg' alt='AIC Internship certificate' class='modal-image'>">
-          <div class="timeline-date">Nov 2023 - Mar 2024</div>
-          <h3>IoT, VR, and 3D Scanning Internship</h3>
-          <p><strong>Organization:</strong> Atal Incubation Centre (Nitte)</p>
-          <p><strong>Duration:</strong> 80 hours</p>
-          <ul>
-            <li>Worked on IoT systems with Arduino, LCD screens and sensors like IR.</li>
-            <li>Explored Virtual Reality development with VR headset.</li>
-            <li>Gained knowledge in 3D scanning using Autodesk recap photo, Flashprints and photogrammetry.</li>
-            <li>Collaborated with a team on the project 'Smart Parking System using IoT'.</li>
-          </ul>
-          <p class="card-hint">Tap to view gallery <i class="fas fa-arrow-right"></i></p>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" data-aos="zoom-in">
-    <h2><i class="fas fa-project-diagram"></i> My Projects</h2>
-
-    <div class="projects-wrapper mini-grid">
-      <!-- Project 1 -->
-      <button type="button" class="project-card-mini popup-project" data-aos="zoom-in"
-        data-image="images/projects/udupi_mallige.webp" data-fallback="images/projects/udupi_mallige.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Udupi+Mallige+Disease+Detection"
-        data-title="Udupi Mallige Disease Detection"
-        data-date="Ongoing"
-        data-link="https://comingsoonprojectt.netlify.app/"
-        data-tech="Python|CNN|Deep Learning"
-        data-features="Developing an image classification system to identify diseases affecting Udupi Mallige plants from leaf and flower images|Collecting and preparing image data and developing preprocessing and augmentation pipelines for deep learning|Exploring CNN-based approaches for automated disease classification and evaluation">
-        <div class="project-mini-image">
-          <img src="images/projects/udupi_mallige.webp" data-fallback="images/projects/udupi_mallige.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Udupi+Mallige+Disease+Detection" alt="Udupi Mallige Disease Detection" />
-          <div class="project-mini-overlay"><i class="fas fa-eye"></i></div>
-          <div class="project-mini-badge">In Progress</div>
-        </div>
-        <div class="project-mini-title">
-          <h3>Udupi Mallige Disease Detection</h3>
-          <p class="project-mini-date"><i class="far fa-calendar"></i> Ongoing</p>
-          <p class="project-mini-hint">Click to see more details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <!-- Project 2 -->
-      <button type="button" class="project-card-mini popup-project" data-aos="zoom-in" data-aos-delay="100"
-        data-image="images/projects/krishi.webp" data-fallback="images/projects/krishi.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Krishi"
-        data-title="Krishi"
-        data-date="5 September, 2026"
-        data-link="https://krishi-khate.onrender.com/"
-        data-tech="Flask|PostgreSQL|HTML, CSS, JavaScript|PWA"
-        data-features="Developed a digital farm management platform for maintaining family agricultural records, including income, expenses, and fertilizer costs|Implemented a shared family workspace with categorized ledgers and graphical summaries for easier record management|Implemented PWA functionality, allowing users to install and access the platform like an app across devices">
-        <div class="project-mini-image">
-          <img src="images/projects/krishi.webp" data-fallback="images/projects/krishi.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Krishi" alt="Krishi" />
-          <div class="project-mini-overlay"><i class="fas fa-eye"></i></div>
-        </div>
-        <div class="project-mini-title">
-          <h3>Krishi</h3>
-          <p class="project-mini-date"><i class="far fa-calendar"></i> 5 September, 2026</p>
-          <p class="project-mini-hint">Click to see more details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <!-- Project 3 -->
-      <button type="button" class="project-card-mini popup-project" data-aos="zoom-in" data-aos-delay="200"
-        data-image="images/projects/schoint_finder.webp" data-fallback="images/projects/schoint_finder.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Schoint+Finder"
-        data-title="Schoint Finder"
-        data-date="28 September, 2025"
-        data-link="https://schoint.onrender.com/"
-        data-tech="Python (Flask)|HTML, CSS, JavaScript|SQLite"
-        data-features="Designed to help students easily discover scholarships and internships from a single platform|It simplifies the search process and provides an admin controlled system to ensure only verified opportunities are published|Admins can approve scholarships and internships before they are listed on the platform|Users can view detailed information about each scholarship or internship, including requirements, benefits, and application links|Users can subscribe to a newsletter to get updates on new scholarships and internships">
-        <div class="project-mini-image">
-          <img src="images/projects/schoint_finder.webp" data-fallback="images/projects/schoint_finder.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Schoint+Finder" alt="Schoint Finder" />
-          <div class="project-mini-overlay"><i class="fas fa-eye"></i></div>
-        </div>
-        <div class="project-mini-title">
-          <h3>Schoint Finder</h3>
-          <p class="project-mini-date"><i class="far fa-calendar"></i> 28 September, 2025</p>
-          <p class="project-mini-hint">Click to see more details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <!-- Project 4 -->
-      <button type="button" class="project-card-mini popup-project" data-aos="zoom-in" data-aos-delay="300"
-        data-image="images/projects/telegram_bot.webp" data-fallback="images/projects/telegram_bot.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Telegram+Bot"
-        data-title="Telegram AI Bot"
-        data-date="23 July, 2025"
-        data-link="https://drive.google.com/file/d/1b_9smdKjHH3WtDGfaIv8GS41-L6HbXhg/view?usp=sharing"
-        data-tech="Python|aiogram|OpenAI API"
-        data-features="Developed with Python and aiogram library|Integrated OpenAI's GPT-3.5 Turbo model for human-like responses|Interacts with users on Telegram and replies to their messages in real time|Ensured secure API handling and optimized the bot for fast and reliable performance|Enhanced understanding of asynchronous programming">
-        <div class="project-mini-image">
-          <img src="images/projects/telegram_bot.webp" data-fallback="images/projects/telegram_bot.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Telegram+Bot" alt="Telegram Bot" />
-          <div class="project-mini-overlay"><i class="fas fa-eye"></i></div>
-        </div>
-        <div class="project-mini-title">
-          <h3>Telegram AI Bot</h3>
-          <p class="project-mini-date"><i class="far fa-calendar"></i> 23 July, 2025</p>
-          <p class="project-mini-hint">Click to see more details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <!-- Project 5 -->
-      <button type="button" class="project-card-mini popup-project" data-aos="zoom-in" data-aos-delay="400"
-        data-image="images/projects/recipe_generator.webp" data-fallback="images/projects/recipe_generator.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Recipe+Generator"
-        data-title="Recipe Generator"
-        data-date="22 June, 2025"
-        data-link="https://recipe-generator-qful.onrender.com/"
-        data-tech="Python (Flask)|HTML, CSS, JavaScript|OpenAI API"
-        data-features="Web app built with Flask backend|Generates personalized recipes using OpenAI API|Outputs dish name, ingredients, instructions, and fun facts|Input validation for clean ingredient entry">
-        <div class="project-mini-image">
-          <img src="images/projects/recipe_generator.webp" data-fallback="images/projects/recipe_generator.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Recipe+Generator" alt="Recipe Generator" />
-          <div class="project-mini-overlay"><i class="fas fa-eye"></i></div>
-        </div>
-        <div class="project-mini-title">
-          <h3>Recipe Generator</h3>
-          <p class="project-mini-date"><i class="far fa-calendar"></i> 22 June, 2025</p>
-          <p class="project-mini-hint">Click to see more details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <!-- Project 6 -->
-      <button type="button" class="project-card-mini popup-project" data-aos="zoom-in" data-aos-delay="500"
-        data-image="images/projects/aditya_website.webp" data-fallback="images/projects/aditya_website.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Portfolio+Website"
-        data-title="Portfolio Website"
-        data-date="11 June, 2025"
-        data-link="https://aditya-prabhu-portfolio.netlify.app/"
-        data-tech="HTML|CSS|JavaScript"
-        data-features="Built a fully responsive personal portfolio from scratch using HTML, CSS, and JavaScript|Added smooth-scroll navigation, section animations, and a typing-effect intro|Designed interactive project and certificate cards with hover previews|Deployed and maintained on Netlify">
-        <div class="project-mini-image">
-          <img src="images/projects/aditya_website.webp" data-fallback="images/projects/aditya_website.png|https://via.placeholder.com/400x250/1a1a2e/e963fd?text=Portfolio+Website" alt="Portfolio Website" />
-          <div class="project-mini-overlay"><i class="fas fa-eye"></i></div>
-        </div>
-        <div class="project-mini-title">
-          <h3>Portfolio Website</h3>
-          <p class="project-mini-date"><i class="far fa-calendar"></i> 11 June, 2025</p>
-          <p class="project-mini-hint">Click to see more details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-    </div>
-  </section>
-
-  <!-- CERTIFICATES -->
-  <section id="certificates" data-aos="zoom-in">
-    <h2><i class="fas fa-certificate"></i> Certificates</h2>
-    <div class="certificate-gallery">
-
-      <!-- Visible in main grid: Quiz Competition, Introduction to AI, Blood donation 1.
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content education-card">
+<div class="timeline-date">2021</div>
+<h3>10th Grade</h3>
+<p><strong>School:</strong> Narayana e-tech no school, Bengaluru</p>
+<p><strong>Percentage:</strong> 74.6%</p>
+<p><strong>Details:</strong> Completed secondary education under the CBSE curriculum.</p>
+</div>
+</div>
+</div>
+</section><section data-content="certificates" id="certificates">
+<p class="section-kicker">05 / Learning &amp; recognition</p><h2><i class="fas fa-certificate"></i> Certificates</h2>
+<div class="certificate-gallery">
+<!-- Visible in main grid: Quiz Competition, Introduction to AI, Blood donation 1.
            All certificates (visible + hidden) also appear inside the "More Certificates" popup. -->
-      <div class="certificate-item" data-aos="zoom-in">
-        <a href="#">
-          <img src="images/certificates/BIS quiz.webp" data-fallback="images/certificates/BIS quiz.jpg" alt="BIS Quiz" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Quiz Competition</h3>
-          <p class="cert-provider">Bureau of Indian Standards</p>
-        </a>
-      </div>
+<div class="certificate-item">
+<a href="#">
+<img alt="BIS Quiz" data-fallback="images/certificates/BIS quiz.jpg" decoding="async" loading="lazy" src="images/certificates/BIS quiz.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Quiz Competition</h3>
+<p class="cert-provider">Bureau of Indian Standards</p>
+</a>
+</div>
+<div class="certificate-item">
+<a href="#">
+<img alt="AI Course Certificate" data-fallback="images/certificates/AI LinkedIn.jpg" decoding="async" loading="lazy" src="images/certificates/AI LinkedIn.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Introduction to Artificial Intelligence</h3>
+<p class="cert-provider">LinkedIn Learning</p>
+</a>
+</div>
+<div class="certificate-item">
+<a href="#">
+<img alt="Blood donation 1" data-fallback="images/certificates/bd1.jpg" decoding="async" loading="lazy" src="images/certificates/bd1.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 1</h3>
+<p class="cert-provider">KMC Manipal</p>
+</a>
+</div>
+<!-- Hidden in main grid, still shown inside the "More Certificates" popup gallery. -->
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Python Certificate" data-fallback="images/certificates/Python coursera.jpg" decoding="async" loading="lazy" src="images/certificates/Python coursera.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Crash Course on Python</h3>
+<p class="cert-provider">Coursera (Google)</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Intermediate Python Certificate" data-fallback="images/certificates/datacamp.jpg" decoding="async" loading="lazy" src="images/certificates/datacamp.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Intermediate Python</h3>
+<p class="cert-provider">DataCamp</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="AIC Internship Certificate" data-fallback="images/certificates/internship.jpg" decoding="async" loading="lazy" src="images/certificates/internship.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>IoT, VR and 3D Scanning</h3>
+<p class="cert-provider">Internship Certificate</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Outreach Program" data-fallback="images/certificates/Outreach.jpg" decoding="async" loading="lazy" src="images/certificates/Outreach.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Outreach Program</h3>
+<p class="cert-provider">RISE &amp; Robotics club</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Career Connect" data-fallback="images/certificates/Career connect.jpg" decoding="async" loading="lazy" src="images/certificates/Career connect.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Career Connect</h3>
+<p class="cert-provider">NMAMIT</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Geomitra Competition" data-fallback="images/certificates/Geomitra.jpg" decoding="async" loading="lazy" src="images/certificates/Geomitra.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Geomitra Competition</h3>
+<p class="cert-provider">NMAMIT</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Brain Weave Certificate" data-fallback="images/certificates/Brain weave.jpg" decoding="async" loading="lazy" src="images/certificates/Brain weave.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Brain Weave</h3>
+<p class="cert-provider">NMAMIT</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 2" data-fallback="images/certificates/bd2.jpg" decoding="async" loading="lazy" src="images/certificates/bd2.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 2</h3>
+<p class="cert-provider">KMC Manipal</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 3" data-fallback="images/certificates/bd3.jpg" decoding="async" loading="lazy" src="images/certificates/bd3.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 3</h3>
+<p class="cert-provider">District Hospital Udupi</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 4" data-fallback="images/certificates/bd4.jpg" decoding="async" loading="lazy" src="images/certificates/bd4.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 4</h3>
+<p class="cert-provider">District Hospital Udupi</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 5" data-fallback="images/certificates/bd5.jpg" decoding="async" loading="lazy" src="images/certificates/bd5.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 5</h3>
+<p class="cert-provider">KMC Manipal</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 6" data-fallback="images/certificates/bd6.jpg" decoding="async" loading="lazy" src="images/certificates/bd6.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 6</h3>
+<p class="cert-provider">Nagarika Seva Samithi, Bantakal</p>
+</a>
+</div>
+<button class="certificate-more-tile" id="moreCertificatesCard" type="button">
+<div class="certificate-more-inner">
+<i class="fas fa-layer-group"></i>
+<h3>More Certificates</h3>
+<p>View full gallery</p>
+</div>
+</button>
+</div>
+</section><section data-content="activities" id="activities">
+<p class="section-kicker">06 / Beyond academics</p><h2><i class="fas fa-hands-helping"></i> Activities</h2>
+<div class="activities-grid" data-less-label="Show less" data-more-label="Show more">
+<button class="achievement-card popup-card" data-body="&lt;img src='images/outreach1.webp' data-fallback='images/outreach1.jpg' alt='Outreach Program' class='modal-image'&gt;
+        &lt;img src='images/outreach2.webp' data-fallback='images/outreach2.jpg' alt='Outreach Program' class='modal-image'&gt;
+        &lt;img src='images/certificates/outreach.webp' data-fallback='images/certificates/outreach.jpg' alt='Outreach Program' class='modal-image'&gt;
+        &lt;p&gt;Took part in an outreach program organized by the RISE &amp; Robotics Club at NSAM PU College, Nitte. Spent the day interacting with students and introducing them to basic STEM concepts through simple activities and discussions, aimed at building early interest in science and technology.&lt;/p&gt;" data-icon="fas fa-users" data-subtitle="RISE &amp; Robotics Club (Nitte) • September 11, 2024" data-title="Outreach Program" type="button">
+<div class="achievement-icon">
+<i class="fas fa-users"></i>
+</div>
+<div class="achievement-content">
+<h3>Outreach Program</h3>
+<p class="achievement-platform">RISE &amp; Robotics Club (Nitte) • September 11, 2024</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 3 photos</span></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/bis1.webp' data-fallback='images/bis1.jpg' alt='Quiz Competition' class='modal-image'&gt;
+        &lt;img src='images/certificates/BIS quiz.webp' data-fallback='images/certificates/BIS quiz.jpg' alt='Quiz Competition' class='modal-image'&gt;
+        &lt;p&gt;Secured Second Place in a Bureau of Indian Standards (BIS) quiz competition, demonstrating knowledge of national and international standards, quality assurance, and the role of standardization in ensuring product safety, reliability, and industrial excellence.&lt;/p&gt;" data-icon="fas fa-question-circle" data-subtitle="Bureau of Indian Standards (BIS) • February 06, 2026" data-title="2nd place in Quiz Competition" type="button">
+<div class="achievement-icon">
+<i class="fas fa-question-circle"></i>
+</div>
+<div class="achievement-content">
+<h3>Quiz Competition (2nd place)</h3>
+<p class="achievement-platform">Bureau of Indian Standards (BIS) • February 06, 2026</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 2 photos</span></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Brain weave.webp' data-fallback='images/certificates/Brain weave.jpg' alt='Brain Weave' class='modal-image'&gt;&lt;p&gt;Participated in Brain Weave, an inter-departmental technical and aptitude event at NMAMIT, testing problem-solving speed and analytical thinking alongside students from other branches.&lt;/p&gt;" data-icon="fas fa-brain" data-subtitle="NMAMIT • November 15, 2025" data-title="Brain Weave" type="button">
+<div class="achievement-icon">
+<i class="fas fa-brain"></i>
+</div>
+<div class="achievement-content">
+<h3>Brain Weave</h3>
+<p class="achievement-platform">NMAMIT • November 15, 2025</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Career connect.webp' data-fallback='images/certificates/Career connect.jpg' alt='Career Connect' class='modal-image'&gt;&lt;p&gt;Attended Career Connect, a session organized by the CSI Student Chapter at NMAMIT connecting students with industry professionals to discuss career paths, interview preparation, and the skills expected in the tech industry.&lt;/p&gt;" data-icon="fas fa-handshake" data-subtitle="CSI Student Chapter, NMAMIT • November 11, 2023" data-title="Career Connect" type="button">
+<div class="achievement-icon">
+<i class="fas fa-handshake"></i>
+</div>
+<div class="achievement-content">
+<h3>Career Connect</h3>
+<p class="achievement-platform">CSI Student Chapter, NMAMIT • November 11, 2023</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/BMS event.webp' data-fallback='images/BMS event.jpeg' alt='Campus to Corporate Connect' class='modal-image'&gt;&lt;p&gt;Attended the Burns &amp; McDonnell Campus to Corporate Connect Program at BMS College of Engineering, Bengaluru, gaining insights into industry expectations, engineering career opportunities, essential professional skills, and real-world experiences shared by industry experts during an engaging panel discussion.&lt;/p&gt;" data-icon="fas fa-university" data-subtitle="Burns and McDonnell • June 19, 2026" data-title="Campus to Corporate Connect" type="button">
+<div class="achievement-icon">
+<i class="fas fa-university"></i>
+</div>
+<div class="achievement-content">
+<h3>Campus to Corporate Connect</h3>
+<p class="achievement-platform">Burns and McDonnell • June 19, 2026</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Geomitra.webp' data-fallback='images/certificates/Geomitra.jpg' alt='Geomitra Competition' class='modal-image'&gt;&lt;p&gt;Participated in GEOMITRA, an inter-department competition organized by the Department of Electrical &amp; Electronics Engineering at NMAM Institute of Technology, where teams solved a series of logical and mathematical challenges to uncover clues. The clues were plotted on a graph sheet to reveal the outline of the college campus through connected coordinates, testing analytical thinking, problem-solving, and teamwork.&lt;/p&gt;" data-icon="fas fa-map-marked-alt" data-subtitle="NMAMIT • March 22, 2025" data-title="Geomitra Competition" type="button">
+<div class="achievement-icon">
+<i class="fas fa-map-marked-alt"></i>
+</div>
+<div class="achievement-content">
+<h3>Geomitra Competition</h3>
+<p class="achievement-platform">NMAMIT • March 22, 2025</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/volunteer/Amruth1.webp' data-fallback='images/volunteer/Amruth1.jpeg' alt='Volunteering at the Amruth Diagnostic Centre free health checkup camp, Shirva' class='modal-image'&gt;
+        &lt;img src='images/volunteer/Amruth2.webp' data-fallback='images/volunteer/Amruth2.jpeg' alt='Volunteering at the Amruth Diagnostic Centre free health checkup camp, Shirva' class='modal-image'&gt;
+        &lt;img src='images/volunteer/Amruth3.webp' data-fallback='images/volunteer/Amruth3.jpeg' alt='Volunteering at the Amruth Diagnostic Centre free health checkup camp, Shirva' class='modal-image'&gt;
+        &lt;p&gt;Volunteered at a free health checkup camp organized by Amruth Diagnostic Centre in Shirva. The centre, whose main branch is in Bengaluru, has recently opened new branches in Udupi and Belman, and came to Shirva to serve the public by offering several health tests free of charge. Around 150 people attended, and I helped with the smooth running of the camp as a volunteer.&lt;/p&gt;" data-icon="fas fa-heartbeat" data-subtitle="Amruth Diagnostic Centre • Shirva" data-title="Free Health Checkup Camp (Volunteer)" type="button">
+<div class="achievement-icon">
+<i class="fas fa-heartbeat"></i>
+</div>
+<div class="achievement-content">
+<h3>Free Health Checkup Camp (Volunteer)</h3>
+<p class="achievement-platform">Amruth Diagnostic Centre • Shirva</p>
+<p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 3 photos</span></p>
+</div>
+</button>
+<button class="achievement-card popup-card blood-card" data-body="
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;Donation 1&lt;/strong&gt; — Kasturba Hospital Blood Centre, Manipal • November 26, 2023&lt;/p&gt;
+            &lt;img src='images/certificates/bd1.webp' data-fallback='images/certificates/bd1.jpg' alt='Donation 1' class='modal-image'&gt;
+          &lt;/div&gt;
 
-      <div class="certificate-item" data-aos="zoom-in" data-aos-delay="50">
-        <a href="#">
-          <img src="images/certificates/AI LinkedIn.webp" data-fallback="images/certificates/AI LinkedIn.jpg" alt="AI Course Certificate" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Introduction to Artificial Intelligence</h3>
-          <p class="cert-provider">LinkedIn Learning</p>
-        </a>
-      </div>
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;Donation 2&lt;/strong&gt; — Kasturba Hospital Blood Centre, Manipal • July 27, 2024&lt;/p&gt;
+            &lt;img src='images/certificates/bd2.webp' data-fallback='images/certificates/bd2.jpg' alt='Donation 2' class='modal-image'&gt;
+          &lt;/div&gt;
 
-      <div class="certificate-item" data-aos="zoom-in" data-aos-delay="100">
-        <a href="#">
-          <img src="images/certificates/bd1.webp" data-fallback="images/certificates/bd1.jpg" alt="Blood donation 1" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Blood donation 1</h3>
-          <p class="cert-provider">KMC Manipal</p>
-        </a>
-      </div>
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;Donation 3&lt;/strong&gt; — District Hospital Udupi Blood Bank • November 08, 2024&lt;/p&gt;
+            &lt;img src='images/certificates/bd3.webp' data-fallback='images/certificates/bd3.jpg' alt='Donation 3' class='modal-image'&gt;
+          &lt;/div&gt;
 
-      <!-- Hidden in main grid, still shown inside the "More Certificates" popup gallery. -->
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/Python coursera.webp" data-fallback="images/certificates/Python coursera.jpg" alt="Python Certificate" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Crash Course on Python</h3>
-          <p class="cert-provider">Coursera (Google)</p>
-        </a>
-      </div>
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;Donation 4&lt;/strong&gt; — District Hospital Udupi Blood Centre • February 04, 2026&lt;/p&gt;
+            &lt;img src='images/certificates/bd4.webp' data-fallback='images/certificates/bd4.jpg' alt='Donation 4' class='modal-image'&gt;
+          &lt;/div&gt;
 
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/datacamp.webp" data-fallback="images/certificates/datacamp.jpg" alt="Intermediate Python Certificate" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Intermediate Python</h3>
-          <p class="cert-provider">DataCamp</p>
-        </a>
-      </div>
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;Donation 5&lt;/strong&gt; — Kasturba Hospital Blood Centre, Manipal • May 27, 2026&lt;/p&gt;
+            &lt;img src='images/certificates/bd5.webp' data-fallback='images/certificates/bd5.jpg' alt='Donation 5' class='modal-image'&gt;
+          &lt;/div&gt;
 
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/internship.webp" data-fallback="images/certificates/internship.jpg" alt="AIC Internship Certificate" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>IoT, VR and 3D Scanning</h3>
-          <p class="cert-provider">Internship Certificate</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/Outreach.webp" data-fallback="images/certificates/Outreach.jpg" alt="Outreach Program" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Outreach Program</h3>
-          <p class="cert-provider">RISE & Robotics club</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/Career connect.webp" data-fallback="images/certificates/Career connect.jpg" alt="Career Connect" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Career Connect</h3>
-          <p class="cert-provider">NMAMIT</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/Geomitra.webp" data-fallback="images/certificates/Geomitra.jpg" alt="Geomitra Competition" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Geomitra Competition</h3>
-          <p class="cert-provider">NMAMIT</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/Brain weave.webp" data-fallback="images/certificates/Brain weave.jpg" alt="Brain Weave Certificate" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Brain Weave</h3>
-          <p class="cert-provider">NMAMIT</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/bd2.webp" data-fallback="images/certificates/bd2.jpg" alt="Blood donation 2" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Blood donation 2</h3>
-          <p class="cert-provider">KMC Manipal</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/bd3.webp" data-fallback="images/certificates/bd3.jpg" alt="Blood donation 3" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Blood donation 3</h3>
-          <p class="cert-provider">District Hospital Udupi</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/bd4.webp" data-fallback="images/certificates/bd4.jpg" alt="Blood donation 4" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Blood donation 4</h3>
-          <p class="cert-provider">District Hospital Udupi</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/bd5.webp" data-fallback="images/certificates/bd5.jpg" alt="Blood donation 5" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Blood donation 5</h3>
-          <p class="cert-provider">KMC Manipal</p>
-        </a>
-      </div>
-
-      <div class="certificate-item" style="display:none">
-        <a href="#">
-          <img src="images/certificates/bd6.webp" data-fallback="images/certificates/bd6.jpg" alt="Blood donation 6" loading="lazy" />
-          <div class="certificate-overlay">
-            <i class="fas fa-search-plus"></i>
-          </div>
-          <h3>Blood donation 6</h3>
-          <p class="cert-provider">Nagarika Seva Samithi, Bantakal</p>
-        </a>
-      </div>
-
-      <button type="button" class="certificate-more-tile" id="moreCertificatesCard" data-aos="zoom-in" data-aos-delay="450">
-        <div class="certificate-more-inner">
-          <i class="fas fa-layer-group"></i>
-          <h3>More Certificates</h3>
-          <p>View full gallery</p>
-        </div>
-      </button>
-    </div>
-  </section>
-
-
-  <!-- Activities -->
-  <section id="activities" data-aos="fade-up">
-    <h2><i class="fas fa-hands-helping"></i> Activities</h2>
-
-    <div class="activities-grid" data-more-label="Show more" data-less-label="Show less">
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in"
-        data-icon="fas fa-users"
-        data-title="Outreach Program"
-        data-subtitle="RISE & Robotics Club (Nitte) • September 11, 2024"
-        data-body="<img src='images/outreach1.webp' data-fallback='images/outreach1.jpg' alt='Outreach Program' class='modal-image'>
-        <img src='images/outreach2.webp' data-fallback='images/outreach2.jpg' alt='Outreach Program' class='modal-image'>
-        <img src='images/certificates/outreach.webp' data-fallback='images/certificates/outreach.jpg' alt='Outreach Program' class='modal-image'>
-        <p>Took part in an outreach program organized by the RISE & Robotics Club at NSAM PU College, Nitte. Spent the day interacting with students and introducing them to basic STEM concepts through simple activities and discussions, aimed at building early interest in science and technology.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-users"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Outreach Program</h3>
-          <p class="achievement-platform">RISE & Robotics Club (Nitte) • September 11, 2024</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="100"
-        data-icon="fas fa-question-circle"
-        data-title="2nd place in Quiz Competition"
-        data-subtitle="Bureau of Indian Standards (BIS) • February 06, 2026"
-        data-body="<img src='images/bis1.webp' data-fallback='images/bis1.jpg' alt='Quiz Competition' class='modal-image'>
-        <img src='images/certificates/BIS quiz.webp' data-fallback='images/certificates/BIS quiz.jpg' alt='Quiz Competition' class='modal-image'>
-        <p>Secured Second Place in a Bureau of Indian Standards (BIS) quiz competition, demonstrating knowledge of national and international standards, quality assurance, and the role of standardization in ensuring product safety, reliability, and industrial excellence.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-question-circle"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Quiz Competition (2nd place)</h3>
-          <p class="achievement-platform">Bureau of Indian Standards (BIS) • February 06, 2026</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="150"
-        data-icon="fas fa-brain"
-        data-title="Brain Weave"
-        data-subtitle="NMAMIT • November 15, 2025"
-        data-body="<img src='images/certificates/Brain weave.webp' data-fallback='images/certificates/Brain weave.jpg' alt='Brain Weave' class='modal-image'><p>Participated in Brain Weave, an inter-departmental technical and aptitude event at NMAMIT, testing problem-solving speed and analytical thinking alongside students from other branches.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-brain"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Brain Weave</h3>
-          <p class="achievement-platform">NMAMIT • November 15, 2025</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="200"
-        data-icon="fas fa-handshake"
-        data-title="Career Connect"
-        data-subtitle="CSI Student Chapter, NMAMIT • November 11, 2023"
-        data-body="<img src='images/certificates/Career connect.webp' data-fallback='images/certificates/Career connect.jpg' alt='Career Connect' class='modal-image'><p>Attended Career Connect, a session organized by the CSI Student Chapter at NMAMIT connecting students with industry professionals to discuss career paths, interview preparation, and the skills expected in the tech industry.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-handshake"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Career Connect</h3>
-          <p class="achievement-platform">CSI Student Chapter, NMAMIT • November 11, 2023</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="250"
-        data-icon="fas fa-university"
-        data-title="Campus to Corporate Connect"
-        data-subtitle="Burns and McDonnell • June 19, 2026"
-        data-body="<img src='images/BMS event.webp' data-fallback='images/BMS event.jpeg' alt='Campus to Corporate Connect' class='modal-image'><p>Attended the Burns & McDonnell Campus to Corporate Connect Program at BMS College of Engineering, Bengaluru, gaining insights into industry expectations, engineering career opportunities, essential professional skills, and real-world experiences shared by industry experts during an engaging panel discussion.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-university"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Campus to Corporate Connect</h3>
-          <p class="achievement-platform">Burns and McDonnell • June 19, 2026</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="275"
-        data-icon="fas fa-map-marked-alt"
-        data-title="Geomitra Competition"
-        data-subtitle="NMAMIT • March 22, 2025"
-        data-body="<img src='images/certificates/Geomitra.webp' data-fallback='images/certificates/Geomitra.jpg' alt='Geomitra Competition' class='modal-image'><p>Participated in GEOMITRA, an inter-department competition organized by the Department of Electrical & Electronics Engineering at NMAM Institute of Technology, where teams solved a series of logical and mathematical challenges to uncover clues. The clues were plotted on a graph sheet to reveal the outline of the college campus through connected coordinates, testing analytical thinking, problem-solving, and teamwork.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-map-marked-alt"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Geomitra Competition</h3>
-          <p class="achievement-platform">NMAMIT • March 22, 2025</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card" data-aos="zoom-in" data-aos-delay="300"
-        data-icon="fas fa-heartbeat"
-        data-title="Free Health Checkup Camp (Volunteer)"
-        data-subtitle="Amruth Diagnostic Centre • Shirva"
-        data-body="<img src='images/volunteer/Amruth1.webp' data-fallback='images/volunteer/Amruth1.jpeg' alt='Volunteering at the Amruth Diagnostic Centre free health checkup camp, Shirva' class='modal-image'>
-        <img src='images/volunteer/Amruth2.webp' data-fallback='images/volunteer/Amruth2.jpeg' alt='Volunteering at the Amruth Diagnostic Centre free health checkup camp, Shirva' class='modal-image'>
-        <img src='images/volunteer/Amruth3.webp' data-fallback='images/volunteer/Amruth3.jpeg' alt='Volunteering at the Amruth Diagnostic Centre free health checkup camp, Shirva' class='modal-image'>
-        <p>Volunteered at a free health checkup camp organized by Amruth Diagnostic Centre in Shirva. The centre, whose main branch is in Bengaluru, has recently opened new branches in Udupi and Belman, and came to Shirva to serve the public by offering several health tests free of charge. Around 150 people attended, and I helped with the smooth running of the camp as a volunteer.</p>">
-        <div class="achievement-icon">
-          <i class="fas fa-heartbeat"></i>
-        </div>
-        <div class="achievement-content">
-          <h3>Free Health Checkup Camp (Volunteer)</h3>
-          <p class="achievement-platform">Amruth Diagnostic Centre • Shirva</p>
-          <p class="card-hint">Tap to view details <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-
-      <button type="button" class="achievement-card popup-card blood-card" data-aos="zoom-in" data-aos-delay="300"
-        data-icon="fas fa-tint"
-        data-title="Blood Donation"
-        data-subtitle="6 Donations • Since November 2023"
-        data-body="
-          <div class='donation-entry'>
-            <p><strong>Donation 1</strong> — Kasturba Hospital Blood Centre, Manipal • November 26, 2023</p>
-            <img src='images/certificates/bd1.webp' data-fallback='images/certificates/bd1.jpg' alt='Donation 1' class='modal-image'>
-          </div>
-
-          <div class='donation-entry'>
-            <p><strong>Donation 2</strong> — Kasturba Hospital Blood Centre, Manipal • July 27, 2024</p>
-            <img src='images/certificates/bd2.webp' data-fallback='images/certificates/bd2.jpg' alt='Donation 2' class='modal-image'>
-          </div>
-
-          <div class='donation-entry'>
-            <p><strong>Donation 3</strong> — District Hospital Udupi Blood Bank • November 08, 2024</p>
-            <img src='images/certificates/bd3.webp' data-fallback='images/certificates/bd3.jpg' alt='Donation 3' class='modal-image'>
-          </div>
-
-          <div class='donation-entry'>
-            <p><strong>Donation 4</strong> — District Hospital Udupi Blood Centre • February 04, 2026</p>
-            <img src='images/certificates/bd4.webp' data-fallback='images/certificates/bd4.jpg' alt='Donation 4' class='modal-image'>
-          </div>
-
-          <div class='donation-entry'>
-            <p><strong>Donation 5</strong> — Kasturba Hospital Blood Centre, Manipal • May 27, 2026</p>
-            <img src='images/certificates/bd5.webp' data-fallback='images/certificates/bd5.jpg' alt='Donation 5' class='modal-image'>
-          </div>
-
-          <div class='donation-entry'>
-            <p><strong>Donation 6</strong> — Gandhi Namana and Raktha Neravu 2026 Mega Blood Donation Camp, Bantakal • October 02, 2026</p>
-            <div class='donation-highlight'>
-              <i class='fas fa-star'></i>
-              <p><strong>One of my proudest moments.</strong> This camp was held on Gandhi Jayanthi, October 2, 2026, under the auspices of Nagarika Seva Samithi (R.), Bantakal, in cooperation with the Blood Bank Unit of KMC Hospital, Manipal, and in collaboration with local organisations. I was felicitated on stage with a shawl and a gift kit.</p>
-            </div>
-            <img src='images/certificates/bd6.webp' data-fallback='images/certificates/bd6.jpg' alt='Donation 6 certificate' class='modal-image'>
-            <img src='images/blood donation image 06.webp' data-fallback='images/blood donation image 06.jpeg' alt='Receiving the certificate on stage at the Gandhi Jayanthi blood donation camp' class='modal-image'>
-          </div>">
-
-        <div class="achievement-icon">
-          <i class="fas fa-tint"></i>
-        </div>
-
-        <div class="achievement-content">
-          <h3>Blood Donation <span class="badge-count">x6</span></h3>
-          <p class="achievement-platform">Regular voluntary donor since 2023</p>
-          <p class="card-hint">Tap to view all 6 donations <i class="fas fa-arrow-right"></i></p>
-        </div>
-      </button>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section" data-aos="fade-up">
-    <h2><i class="fas fa-comments"></i> Get In Touch</h2>
-    <p class="contact-intro">Feel free to reach out to me via the following platforms or send me a message!</p>
-
-    <div class="contact-container">
-      <!-- Contact Info -->
-      <div class="contact-info" data-aos="fade-right">
-        <div class="contact-item">
-          <i class="fas fa-envelope"></i>
-          <div>
-            <h4>Email</h4>
-            <a href="mailto:aditya.prabhu0910@gmail.com">aditya.prabhu0910@gmail.com</a>
-          </div>
-        </div>
-
-        <div class="contact-item">
-          <i class="fas fa-map-marker-alt"></i>
-          <div>
-            <h4>Location</h4>
-            <p>Udupi, Karnataka, India</p>
-          </div>
-        </div>
-
-        <div class="contact-social">
-          <a href="https://wa.me/918217755440" target="_blank" aria-label="WhatsApp" class="social-icon whatsapp">
-            <i class="fab fa-whatsapp"></i>
-          </a>
-          <a href="https://github.com/aditya-prabhu-udupi" target="_blank" aria-label="GitHub"
-            class="social-icon github">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/aditya-prabhu-056825290/" target="_blank" aria-label="LinkedIn"
-            class="social-icon linkedin">
-            <i class="fab fa-linkedin"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Contact Form -->
-      <div class="contact-form-container" data-aos="fade-left">
-        <form class="contact-form" id="contactForm" action="https://formspree.io/f/xreagdjk" method="POST">
-          <div class="form-group">
-            <input type="text" id="name" name="name" required>
-            <label for="name">Your Name</label>
-          </div>
-
-          <div class="form-group">
-            <input type="email" id="email" name="email" required>
-            <label for="email">Your Email</label>
-          </div>
-
-          <div class="form-group">
-            <textarea id="message" name="message" rows="5" required></textarea>
-            <label for="message">Your Message</label>
-          </div>
-
-          <!-- Honeypot field for spam protection -->
-          <input type="text" name="_gotcha" style="display:none">
-
-          <!-- Hidden field to customize subject -->
-          <input type="hidden" name="_subject" value="New message from Portfolio Website!">
-
-          <button type="submit" class="btn-submit">
-            <span>Send Message</span>
-            <i class="fas fa-paper-plane"></i>
-          </button>
-
-          <div class="form-status" id="formStatus"></div>
-        </form>
-      </div>
-    </div>
-
-    <div class="action-buttons">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSfsBQtJuZxlVzj1OQNgkFFjWz5_I7t-nvXUd3tO-4XKb9jQuQ/viewform?usp=header"
-        target="_blank" class="btn-resume">
-        <i class="fas fa-question-circle"></i> Any Queries?
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;Donation 6&lt;/strong&gt; — Gandhi Namana and Raktha Neravu 2026 Mega Blood Donation Camp, Bantakal • October 02, 2026&lt;/p&gt;
+            &lt;div class='donation-highlight'&gt;
+              &lt;i class='fas fa-star'&gt;&lt;/i&gt;
+              &lt;p&gt;&lt;strong&gt;One of my proudest moments.&lt;/strong&gt; This camp was held on Gandhi Jayanthi, October 2, 2026, under the auspices of Nagarika Seva Samithi (R.), Bantakal, in cooperation with the Blood Bank Unit of KMC Hospital, Manipal, and in collaboration with local organisations. I was felicitated on stage with a shawl and a gift kit.&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;img src='images/certificates/bd6.webp' data-fallback='images/certificates/bd6.jpg' alt='Donation 6 certificate' class='modal-image'&gt;
+            &lt;img src='images/blood donation image 06.webp' data-fallback='images/blood donation image 06.jpeg' alt='Receiving the certificate on stage at the Gandhi Jayanthi blood donation camp' class='modal-image'&gt;
+          &lt;/div&gt;" data-icon="fas fa-tint" data-subtitle="6 Donations • Since November 2023" data-title="Blood Donation" type="button">
+<div class="achievement-icon">
+<i class="fas fa-tint"></i>
+</div>
+<div class="achievement-content">
+<h3>Blood Donation <span class="badge-count">x6</span></h3>
+<p class="achievement-platform">Regular voluntary donor since 2023</p>
+<p class="card-hint">Tap to view all 6 donations <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 7 photos</span></p>
+</div>
+</button>
+</div>
+</section><section class="section" data-content="contact" id="contact">
+<p class="section-kicker">07 / Let’s connect</p><h2><i class="fas fa-comments"></i> Get In Touch</h2>
+<p class="contact-intro">Feel free to reach out to me via the following platforms or send me a message!</p>
+<div class="contact-container">
+<!-- Contact Info -->
+<div class="contact-info">
+<div class="contact-item">
+<i class="fas fa-envelope"></i>
+<div>
+<h4>Email</h4>
+<a href="mailto:aditya.prabhu0910@gmail.com">aditya.prabhu0910@gmail.com</a>
+</div>
+</div>
+<div class="contact-item">
+<i class="fas fa-map-marker-alt"></i>
+<div>
+<h4>Location</h4>
+<p>Udupi, Karnataka, India</p>
+</div>
+</div>
+<div class="contact-social">
+<a aria-label="WhatsApp" class="social-icon whatsapp" href="https://wa.me/918217755440" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+<a aria-label="GitHub" class="social-icon github" href="https://github.com/aditya-prabhu-udupi" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+<a aria-label="LinkedIn" class="social-icon linkedin" href="https://www.linkedin.com/in/aditya-prabhu-056825290/" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="contact-form-container">
+<form action="https://formspree.io/f/xreagdjk" class="contact-form" id="contactForm" method="POST">
+<div class="form-group"><label for="name">Your Name</label>
+<input id="name" name="name" required="" type="text"/>
+</div>
+<div class="form-group"><label for="email">Your Email</label>
+<input id="email" name="email" required="" type="email"/>
+</div>
+<div class="form-group"><label for="message">Your Message</label>
+<textarea id="message" name="message" required="" rows="5"></textarea>
+</div>
+<!-- Honeypot field for spam protection -->
+<input name="_gotcha" style="display:none" type="text"/>
+<!-- Hidden field to customize subject -->
+<input name="_subject" type="hidden" value="New message from Portfolio Website!"/>
+<button class="btn-submit" type="submit">
+<span>Send Message</span>
+<i class="fas fa-paper-plane"></i>
+</button>
+<div aria-live="polite" class="form-status" id="formStatus" role="status"></div>
+</form>
+</div>
+</div>
+<div class="action-buttons">
+<a class="btn-resume" href="https://docs.google.com/forms/d/e/1FAIpQLSfsBQtJuZxlVzj1OQNgkFFjWz5_I7t-nvXUd3tO-4XKb9jQuQ/viewform?usp=header" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-question-circle"></i> Any Queries?
       </a>
-      <a href="https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view" target="_blank"
-        class="btn-resume">
-        <i class="fas fa-download"></i> Download Resume
+<a class="btn-resume" href="https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-download"></i> Download Resume
       </a>
-    </div>
-  </section>
+</div>
+</section></main>
+<!-- STATS COUNTER -->
+<!-- INTRO SECTION -->
+<!-- ABOUT -->
+<!-- EDUCATION -->
+<!-- INTERNSHIPS -->
+<!-- PROJECTS -->
+<!-- CERTIFICATES -->
+<!-- Activities -->
+<!-- CONTACT -->
+<!-- FOOTER -->
+<footer>
+<div class="footer-content">
+<p><strong>Made with <i class="fas fa-heart"></i> by Aditya Prabhu</strong></p>
+<p>© <span id="year"></span> All rights reserved.</p>
+</div>
+</footer>
+<!-- Go to Top Button -->
+<a aria-label="Scroll to top" class="go-top-btn" href="#top" id="goTopBtn" title="Go to Top">
+<i class="fas fa-arrow-up"></i>
+</a>
+<!-- Progress Bar -->
+<div class="progress-bar" id="progressBar"></div>
+<!-- Scripts -->
+<!-- Particles.js -->
+<!-- AOS Animation -->
+<!-- Detail Popup Modal -->
+<div class="detail-modal-overlay" id="detailModalOverlay">
+<div aria-labelledby="detailModalTitle" aria-modal="true" class="detail-modal-box" id="detailModalBox" role="dialog">
+<button aria-label="Close" class="detail-modal-close" id="detailModalClose">×</button>
+<div class="detail-modal-icon" id="detailModalIcon"><i class="fas fa-info-circle"></i></div>
+<h3 class="detail-modal-title" id="detailModalTitle"></h3>
+<p class="detail-modal-subtitle" id="detailModalSubtitle"></p>
+<div class="detail-modal-body" id="detailModalBody"></div>
+</div>
+</div>
+<!-- Project Detail Modal -->
+<div class="project-modal-overlay" id="projectModalOverlay">
+<div aria-labelledby="projectModalTitle" aria-modal="true" class="project-modal-box" id="projectModalBox" role="dialog">
+<button aria-label="Close" class="project-modal-close" id="projectModalClose">×</button>
+<div class="project-modal-image">
+<img alt="" decoding="async" id="projectModalImage" loading="lazy" src=""/>
+</div>
+<div class="project-modal-body">
+<h3 class="project-modal-title" id="projectModalTitle"></h3>
+<p class="project-modal-date" id="projectModalDate"><i class="far fa-calendar"></i> <span></span></p>
+<div class="project-modal-tech" id="projectModalTech"></div>
+<ul class="project-modal-features" id="projectModalFeatures"></ul>
+<a class="project-modal-link" href="#" id="projectModalLink" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-external-link-alt"></i> <span id="projectModalLinkText">Visit Project</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Certificate Lightbox (single certificate image, in-page) -->
+<div class="cert-lightbox-overlay" id="certLightboxOverlay">
+<div aria-labelledby="certLightboxTitle" aria-modal="true" class="cert-lightbox-box" id="certLightboxBox" role="dialog">
+<button aria-label="Close" class="cert-lightbox-close" id="certLightboxClose">×</button>
+<img alt="" decoding="async" id="certLightboxImage" loading="lazy" src=""/>
+<div class="cert-lightbox-caption">
+<h3 id="certLightboxTitle"></h3>
+<p id="certLightboxProvider"></p>
+</div>
+</div>
+</div>
+<!-- Certificate Gallery Modal (all certificates) -->
+<div class="cert-gallery-overlay" id="certGalleryOverlay">
+<div aria-labelledby="certGalleryBoxTitle" aria-modal="true" class="cert-gallery-box" id="certGalleryBox" role="dialog">
+<button aria-label="Close" class="cert-gallery-close" id="certGalleryClose">×</button>
+<h3 class="cert-gallery-title" id="certGalleryBoxTitle"><i class="fas fa-certificate"></i> All Certificates</h3>
+<div class="cert-gallery-grid" id="certGalleryGrid"></div>
+</div>
+</div>
+<!-- Custom Scripts -->
+<template id="kannadaContent">
+<!-- LOADING SCREEN -->
+<!-- NAVIGATION -->
+<nav aria-label="ಮುಖ್ಯ ಸಂಚರಣೆ" class="navbar">
+<div class="logo">
+<span class="name-full">ಆದಿತ್ಯ ಪ್ರಭು</span>
+<span class="name-short">ಆದಿತ್ಯ</span>
+</div>
+<!-- Hamburger -->
+<button aria-controls="navLinks" aria-expanded="false" aria-label="Menu" class="menu-toggle" id="menuToggle" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" id="navLinks">
+<a class="active" href="#intro">ಮುಖಪುಟ</a><a href="#projects">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</a><a href="#internships">ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು</a><a href="#about">ಸ್ವ-ವಿವರ</a><a href="#education">ಶಿಕ್ಷಣ</a><a href="#certificates">ಪ್ರಮಾಣಪತ್ರಗಳು</a><a href="#activities">ಚಟುವಟಿಕೆಗಳು</a><a href="#contact">ಸಂಪರ್ಕಿಸಿ</a></div>
+<button aria-label="Change language / ಭಾಷೆ ಬದಲಿಸಿ" class="translate-button" id="translateBtn" type="button"><span class="language-option">EN</span><span class="language-option selected">ಕನ್ನಡ</span></button></nav>
+<!-- Manual translation notice: popup shown on entry -->
+<div class="translation-popup-overlay" id="translationPopupOverlay">
+<div aria-labelledby="translationPopupTitle" aria-modal="true" class="translation-popup-box" id="translationPopupBox" role="dialog">
+<button aria-label="ಮುಚ್ಚಿ / Close" class="translation-popup-close" id="translationPopupClose" type="button">×</button>
+<span aria-hidden="true" class="translation-popup-icon">ℹ️</span>
+<h2 id="translationPopupTitle">ಕನ್ನಡ ಆವೃತ್ತಿಯ ಕುರಿತು</h2>
+<p>ಈ ಜಾಲತಾಣದ ಕನ್ನಡ ಆವೃತ್ತಿಯನ್ನು ಮೂಲ ಅರ್ಥ ಮತ್ತು ಭಾಷೆಯ ಸೊಗಡನ್ನು ಉಳಿಸಿಕೊಂಡು ಸಾಧ್ಯವಾದಷ್ಟು ನಿಖರವಾಗಿ ರೂಪಿಸಲಾಗಿದೆ. ಆದರೂ, ಯಾವುದೇ ಭಾಷಾ ದೋಷಗಳು ಅಥವಾ ಅನುವಾದದ ಲೋಪಗಳು ಕಂಡುಬಂದಲ್ಲಿ ದಯವಿಟ್ಟು ನನ್ನನ್ನು ಸಂಪರ್ಕಿಸಿ. ನಿಮ್ಮ ಸಲಹೆಗಳಿಗೆ ಸದಾ ಸ್ವಾಗತ.</p>
+<a class="btn-primary translation-contact" href="#contact">ನನ್ನನ್ನು ಸಂಪರ್ಕಿಸಿ</a>
+</div>
+</div>
+<!-- Small floating icon to reopen the translation notice at any time -->
+<button aria-label="ಅನುವಾದ ಮಾಹಿತಿ ತೋರಿಸಿ / Show translation info" class="translation-float-btn" id="translationFloatBtn" type="button">
+<span class="translation-notice-icon">ℹ️</span>
+</button>
+<!-- HEADER with Particles -->
+<main><header data-content="intro" id="intro">
+<div class="header-content">
+<div class="availability-wrap">
+<a class="availability-badge" href="#contact">
+<span aria-hidden="true" class="availability-dot"></span>
+<span>ಅವಕಾಶಗಳಿಗೆ ಲಭ್ಯನಿದ್ದೇನೆ</span>
+</a>
+</div>
+<p class="eyebrow">ನಮಸ್ಕಾರ, ನಾನು</p><h1>ಆದಿತ್ಯ ಪ್ರಭು</h1><p class="hero-role">ರೋಬೋಟಿಕ್ಸ್ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ</p><p class="hero-description">ನಿಟ್ಟೆಯ NMAM ತಾಂತ್ರಿಕ ಮಹಾವಿದ್ಯಾಲಯದಲ್ಲಿ ಯಂತ್ರಮಾನವಶಾಸ್ತ್ರ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ವಿಭಾಗದ ಅಂತಿಮ ವರ್ಷದ ಬಿ.ಟೆಕ್ ವಿದ್ಯಾರ್ಥಿ.</p>
+<div class="header-buttons"><a class="btn-primary" href="#projects">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ನೋಡಿ</a>
+<button class="btn-secondary popup-card" data-body="&lt;div class='resume-frame'&gt;&lt;iframe src='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/preview' title='ಆದಿತ್ಯ ಪ್ರಭು ರೆಸ್ಯೂಮೇ' loading='lazy' allow='autoplay'&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;p class='resume-fallback'&gt;ಪೂರ್ವವೀಕ್ಷಣೆ ಲೋಡ್ ಆಗುತ್ತಿಲ್ಲವೇ? &lt;a href='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view' target='_blank' rel='noopener noreferrer'&gt;ನೇರವಾಗಿ ತೆರೆಯಿರಿ&lt;/a&gt;.&lt;/p&gt;&lt;a href='https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view' target='_blank' rel='noopener noreferrer' class='btn-resume resume-download-btn'&gt;&lt;i class='fas fa-download'&gt;&lt;/i&gt; ರೆಸ್ಯೂಮೇ ಡೌನ್‌ಲೋಡ್&lt;/a&gt;" data-icon="fas fa-file-alt" data-subtitle="ಆದಿತ್ಯ ಪ್ರಭು" data-title="ರೆಸ್ಯೂಮೇ" id="viewResumeBtn" type="button">
+<i class="fas fa-file-alt"></i> ರೆಸ್ಯೂಮೇ ವೀಕ್ಷಿಸಿ
+        </button>
+<a class="text-link" href="#contact">ಸಂಪರ್ಕ ಹೊಂದಿರಿ</a>
+</div>
+</div>
+<div class="hero-visual"><img alt="ಆದಿತ್ಯ ಪ್ರಭು" class="hero-photo" data-fallback="images/aditya_profile1.png" decoding="async" src="images/aditya_profile1.webp"/><p class="photo-caption">ರೋಬೋಟಿಕ್ಸ್ ಮತ್ತು AI • ನಿಟ್ಟೆ</p></div></header><section class="stats-section" data-content="stats">
+<div class="stats-container">
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-project-diagram stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="6">6</span>
+</div>
+<p class="stat-label">ಪ್ರಾಜೆಕ್ಟ್‌</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-award stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="10">10</span><span class="stat-suffix">+</span>
+</div>
+<p class="stat-label">ಪ್ರಮಾಣಪತ್ರ</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-briefcase stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="2">2</span>
+</div>
+<p class="stat-label">ಇಂಟರ್ನ್‌ಶಿಪ್‌</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-graduation-cap stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="8.40" data-decimal="true">8.40</span>
+</div>
+<p class="stat-label">CGPA</p>
+</div>
+<div class="stat-item">
+<div class="stat-icon-wrap"><i class="fas fa-tint stat-icon"></i></div>
+<div class="stat-number-wrap">
+<span class="stat-number" data-count="6">6</span>
+</div>
+<p class="stat-label">ರಕ್ತದಾನ</p>
+</div>
+</div>
+</section><section id="projects">
+<p class="section-kicker">01 / ಆಯ್ದ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</p><h2><i class="fas fa-project-diagram"></i> ನನ್ನ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</h2>
+<div class="projects-wrapper mini-grid"><button class="project-card-mini popup-project" data-date="ಸೀಮಿತ ಪ್ರಾಯೋಗಿಕ ಬಳಕೆ · 2026" data-fallback="images/projects/savyanta-logo.png" data-features="ತೆಂಗಿನಕಾಯಿ ಸಂಖ್ಯೆ, ಅಡಿಕೆ ತೂಕ ಮತ್ತು ಮಲ್ಲಿಗೆ ದಿನಾಂಕದ ಆಧಾರದಲ್ಲಿ ಮಾರಾಟ ದಾಖಲೆ ಹಾಗೂ ಸ್ವಯಂಚಾಲಿತ ಮೊತ್ತ.|ಹೊಸ ಬೆಳೆ ಮತ್ತು ಅಳತೆಯ ಘಟಕ ಸೇರಿಸುವಿಕೆ, ಪ್ರತ್ಯೇಕ ಲೆಕ್ಕಪತ್ರ, ಗ್ರಾಫ್, ಫಿಲ್ಟರ್ ಮತ್ತು PDF ವರದಿ.|ಗೊಬ್ಬರ ವೆಚ್ಚ, ಸಂಬಳ, ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಇತರ ಆದಾಯದ ದಾಖಲೆ.|ವಾರದ ಗ್ರಾಫ್, ಮಾಸಿಕ ಮತ್ತು ಒಟ್ಟು ಆದಾಯ, ಸರಾಸರಿ ಬೆಲೆ ಹಾಗೂ ಗೊಬ್ಬರ ವೆಚ್ಚದ ನಂತರದ ಉಳಿಕೆ; ಇದು ಸಂಪೂರ್ಣ ನಿವ್ವಳ ಲಾಭವಲ್ಲ.|ಅಳಿಸಿದ ದಾಖಲೆಗಳ ಮರುಸ್ಥಾಪನೆ, ಶಾಶ್ವತ ಅಳಿಸುವಿಕೆ ಮತ್ತು ಬೆಳೆ ಅಳಿಸುವ ಅನುಮೋದನೆ.|ಕುಟುಂಬ ಗುಂಪು, ಆಹ್ವಾನ, ಹಂಚಿಕೆಯ ದಾಖಲೆ ಮತ್ತು ಪಾತ್ರ ಆಧಾರಿತ ನಿರ್ವಹಣೆ.|ಗುಂಪು ಚಾಟ್, ಓದದ ಸಂದೇಶಗಳ ಸಂಖ್ಯೆ ಮತ್ತು ಸಮಯಸಹಿತ ಅಧಿಸೂಚನೆ.|SMTP ಸಂರಚನೆಯೊಂದಿಗೆ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಕೆ, ಕನ್ನಡ ಸ್ನೇಹಿ ವಿನ್ಯಾಸ ಮತ್ತು PWA ಮೆಟಾಡೇಟಾ.|ಮಾಡ್ಯುಲರ್ Flask ವಿನ್ಯಾಸ, JSON ವಿಷಯ ನಿರ್ವಹಣೆ, PostgreSQL ಸಂಪರ್ಕ ಪೂಲ್, ಇಂಡೆಕ್ಸ್ ಮತ್ತು Render ನಿಯೋಜನೆ.|ಸಿರಿವ ಮಾರುಕಟ್ಟೆ: ಬೆಳೆ, ಪ್ರಮಾಣ, ಸ್ಥಳ, ಬೆಲೆ, ಗುಣಮಟ್ಟ ಮತ್ತು ಸಂಪರ್ಕ ವಿವರಗಳೊಂದಿಗೆ ಖರೀದಿ ಅಥವಾ ಮಾರಾಟ ಪ್ರಕಟಣೆ.|ಸಿರಿವ ಮಾರುಕಟ್ಟೆ: ಬೆಳೆ ಅಥವಾ ಸ್ಥಳದ ಮೂಲಕ ಹುಡುಕಾಟ, ಖರೀದಿ, ಮಾರಾಟ, ಹೊಂದಾಣಿಕೆ, ಸ್ವಂತ ಮತ್ತು ಉಳಿಸಿದ ಪ್ರಕಟಣೆಗಳ ಫಿಲ್ಟರ್.|ಸಿರಿವ ಮಾರುಕಟ್ಟೆ: ಬೆಲೆ ಆಧಾರಿತ ವಿಂಗಡಣೆ ಮತ್ತು ಐಚ್ಛಿಕ ಕರೆ ಅಥವಾ WhatsApp ಸಂಪರ್ಕ.|ಸಿರಿವ ಮಾರುಕಟ್ಟೆ: ಸ್ವಂತ ಪ್ರಕಟಣೆ ತಿದ್ದುಪಡಿ ಮತ್ತು ಅನುಮತಿ ಆಧಾರಿತ ಅಳಿಸುವಿಕೆ.|ಸಿರಿವ ಮಾರುಕಟ್ಟೆ: REST API ಮೂಲಕ ಪ್ರಕಟಣೆ ನಿರ್ವಹಣೆ, ಸರ್ವರ್ ಪರಿಶೀಲನೆ ಮತ್ತು ಮಾಲೀಕತ್ವ ನಿಯಂತ್ರಣ.|ಸಿರಿವ ಮಾರುಕಟ್ಟೆ: ಸಿರಿವದೊಂದಿಗೆ ಹಂಚಿಕೆಯ ಲಾಗಿನ್ ಮತ್ತು ಡೇಟಾಬೇಸ್; ಖಾಸಗಿ ಕುಟುಂಬ ಲೆಕ್ಕಪತ್ರದಿಂದ ಪ್ರತ್ಯೇಕ ಮಾರುಕಟ್ಟೆ ದಾಖಲೆ." data-image="images/projects/siriva.webp" data-link="https://krishi-khate.onrender.com/" data-outcome="10–20 ಕುಟುಂಬಗಳ ಸೀಮಿತ ಪ್ರಾಯೋಗಿಕ ಬಳಕೆಗೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ. ವ್ಯಾಪಕ ಬಳಕೆ ಮತ್ತು ಭದ್ರತೆಯನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ಪರಿಶೀಲಿಸಿಲ್ಲ. ಇದು ಪ್ರಕಟಣೆ ಮತ್ತು ಸಂಪರ್ಕ ವೇದಿಕೆ; ಆನ್‌ಲೈನ್ ಪಾವತಿ ಅಥವಾ ವಿತರಣಾ ಸೇವೆಯಲ್ಲ. ವ್ಯವಹಾರದ ಪ್ರಮಾಣ ಪರಿಶೀಲಿಸಿಲ್ಲ." data-problem="ಕೃಷಿಕ ಕುಟುಂಬಗಳಿಗೆ ಬೆಳೆ ಮಾರಾಟ, ಕೃಷಿ ವೆಚ್ಚ ಮತ್ತು ಕುಟುಂಬ ಆದಾಯ ದಾಖಲಿಸಲು ಹಂಚಿಕೆಯ ವೇದಿಕೆಯ ಅಗತ್ಯವಿದೆ. ಕೃಷಿಕರು ಮತ್ತು ಖರೀದಿದಾರರಿಗೆ ಕೃಷಿ ಉತ್ಪನ್ನಗಳ ಖರೀದಿ ಮತ್ತು ಮಾರಾಟ ಅವಕಾಶಗಳನ್ನು ಹುಡುಕಲು ಸರಳ ವೇದಿಕೆ ಬೇಕಾಗಿದೆ." data-solution="Flask ಮತ್ತು PostgreSQL ಬಳಸಿ ಕುಟುಂಬವಾರು ಲೆಕ್ಕಪತ್ರ, ಬೆಳೆವಾರು ಲೆಕ್ಕಾಚಾರ, ವರದಿ, ಬಳಕೆದಾರ ನಿರ್ವಹಣೆ ಮತ್ತು ಸಂವಹನ ವ್ಯವಸ್ಥೆಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ್ದೇನೆ. Jinja, CSS ಮತ್ತು JavaScript ಮೂಲಕ ಸ್ಪಂದನಶೀಲ ವಿನ್ಯಾಸ ಒದಗಿಸಲಾಗಿದೆ. ಸಿರಿವದ ಲಾಗಿನ್ ಮತ್ತು PostgreSQL ಜೊತೆ ಸಂಯೋಜಿತ ಮಾರುಕಟ್ಟೆಯನ್ನು Flask Blueprint ಮತ್ತು JavaScript ಬಳಸಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ್ದೇನೆ." data-tech="Python|Flask|PostgreSQL|Chart.js|PWA|REST API|JavaScript" data-title="ಸಿರಿವ — ಕೃಷಿ ಲೆಕ್ಕಪತ್ರ ಮತ್ತು ಮಾರುಕಟ್ಟೆ" type="button"><div class="project-mini-image"><img alt="ಸಿರಿವ — ಕೃಷಿ ಲೆಕ್ಕಪತ್ರ ಮತ್ತು ಮಾರುಕಟ್ಟೆ" data-fallback="images/projects/savyanta-logo.png" decoding="async" loading="lazy" src="images/projects/siriva.webp"/></div><div class="project-mini-title"><h3>ಸಿರಿವ — ಕೃಷಿ ಲೆಕ್ಕಪತ್ರ ಮತ್ತು ಮಾರುಕಟ್ಟೆ</h3><p class="project-mini-date">ಸೀಮಿತ ಪ್ರಾಯೋಗಿಕ ಬಳಕೆ · 2026</p><p class="project-summary">ಕೃಷಿಕ ಕುಟುಂಬಗಳಿಗೆ ಬೆಳೆ ಮಾರಾಟ, ಕೃಷಿ ವೆಚ್ಚ ಮತ್ತು ಕುಟುಂಬ ಆದಾಯ ದಾಖಲಿಸಲು ಹಂಚಿಕೆಯ ವೇದಿಕೆಯ ಅಗತ್ಯವಿದೆ. ಕೃಷಿಕರು ಮತ್ತು ಖರೀದಿದಾರರಿಗೆ ಕೃಷಿ ಉತ್ಪನ್ನಗಳ ಖರೀದಿ ಮತ್ತು ಮಾರಾಟ ಅವಕಾಶಗಳನ್ನು ಹುಡುಕಲು ಸರಳ ವೇದಿಕೆ ಬೇಕಾಗಿದೆ.</p><div class="project-tags"><span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Chart.js</span><span class="tech-tag">PWA</span><span class="tech-tag">REST API</span><span class="tech-tag">JavaScript</span></div><p class="project-mini-hint">ಯೋಜನೆಯ ವಿವರಗಳು</p></div></button><button class="project-card-mini popup-project" data-date="ಚಾಲ್ತಿಯಲ್ಲಿದೆ" data-fallback="images/projects/udupi_mallige.png" data-features="297 ಚಿತ್ರಗಳ ಸಂಗ್ರಹ (100 ಆರೋಗ್ಯಕರ, 197 ರೋಗಪೀಡಿತ).|Grounding DINO ಮತ್ತು SAM 2.1 ಬಳಸಿ ಎಲೆಗಳ ವಿಭಜನೆ.|ಮುಂದಿನ ವಿಶ್ಲೇಷಣೆಗೆ 1,946 ಎಲೆ ಮಾಸ್ಕ್‌ಗಳು.|ಕಂದು ಮತ್ತು ಗಾಢ ಬಣ್ಣದ ಪ್ರದೇಶಗಳ ವಿಶ್ಲೇಷಣೆ; ದೃಢೀಕರಣ ನಡೆಯುತ್ತಿದೆ." data-image="images/projects/udupi_mallige.webp" data-link="" data-outcome="ಸಂಶೋಧನೆ ನಡೆಯುತ್ತಿದೆ: 297 ಮೂಲ ಚಿತ್ರಗಳು ಮತ್ತು 1,946 ಎಲೆ ಮಾಸ್ಕ್‌ಗಳು; ದೃಢೀಕೃತ ರೋಗನಿರ್ಣಯ ನಿಖರತೆ ಇನ್ನೂ ಲಭ್ಯವಿಲ್ಲ." data-problem="ಉಡುಪಿ ಮಲ್ಲಿಗೆ ಎಲೆಗಳ ರೋಗ ಲಕ್ಷಣಗಳನ್ನು ಗುರುತಿಸುವುದು." data-solution="ಎಲೆ ಪತ್ತೆ, ವಿಭಜನೆ ಮತ್ತು ಬಣ್ಣ ಆಧಾರಿತ ರೋಗ ಲಕ್ಷಣಗಳ ವಿಶ್ಲೇಷಣೆ." data-tech="Python|PyTorch|Grounding DINO|SAM 2.1|Computer Vision" data-title="ಉಡುಪಿ ಮಲ್ಲಿಗೆ ರೋಗ ಪತ್ತೆ" type="button"><div class="project-mini-image"><img alt="ಉಡುಪಿ ಮಲ್ಲಿಗೆ ರೋಗ ಪತ್ತೆ" data-fallback="images/projects/udupi_mallige.png" decoding="async" loading="lazy" src="images/projects/udupi_mallige.webp"/></div><div class="project-mini-title"><h3>ಉಡುಪಿ ಮಲ್ಲಿಗೆ ರೋಗ ಪತ್ತೆ</h3><p class="project-mini-date">ಚಾಲ್ತಿಯಲ್ಲಿದೆ</p><p class="project-summary">ಉಡುಪಿ ಮಲ್ಲಿಗೆ ಎಲೆಗಳ ರೋಗ ಲಕ್ಷಣಗಳನ್ನು ಗುರುತಿಸುವುದು.</p><div class="project-tags"><span class="tech-tag">Python</span><span class="tech-tag">PyTorch</span><span class="tech-tag">Grounding DINO</span><span class="tech-tag">SAM 2.1</span><span class="tech-tag">Computer Vision</span></div><p class="project-mini-hint">ಯೋಜನೆಯ ವಿವರಗಳು</p></div></button><button class="project-card-mini popup-project" data-date="28 ಸೆಪ್ಟೆಂಬರ್, 2025" data-fallback="images/projects/schoint_finder.png" data-features="ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು ಮತ್ತು ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳನ್ನು ಸುಲಭವಾಗಿ ಹುಡುಕಲು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸಹಾಯ ಮಾಡಲು ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ|ಹುಡುಕಾಟ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಸರಳಗೊಳಿಸಿ, ಪರಿಶೀಲಿತ ಅವಕಾಶಗಳಷ್ಟೇ ಪ್ರಕಟವಾಗುವಂತೆ ನಿರ್ವಾಹಕ ನಿಯಂತ್ರಿತ ವ್ಯವಸ್ಥೆಯನ್ನು ಒದಗಿಸಲಾಗಿದೆ|ವೇದಿಕೆಯಲ್ಲಿ ಪಟ್ಟಿ ಆಗುವ ಮೊದಲೇ ನಿರ್ವಾಹಕರು ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು ಮತ್ತು ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳನ್ನು ಅನುಮೋದಿಸಬಹುದು|ಪ್ರತಿಯೊಂದು ವಿದ್ಯಾರ್ಥಿವೇತನ ಅಥವಾ ಇಂಟರ್ನ್‌ಶಿಪ್‌ ಕುರಿತು ಅವಶ್ಯಕತೆ, ಪ್ರಯೋಜನ ಮತ್ತು ಅರ್ಜಿ ಲಿಂಕ್‌ಗಳನ್ನು ಒಳಗೊಂಡ ವಿವರವಾದ ಮಾಹಿತಿಯನ್ನು ಬಳಕೆದಾರರು ವೀಕ್ಷಿಸಬಹುದು|ಹೊಸ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು ಮತ್ತು ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳ ಮಾಹಿತಿ ಪಡೆಯಲು ಬಳಕೆದಾರರು ನ್ಯೂಸ್‌ಲೆಟರ್‌ಗೆ ಚಂದಾದಾರರಾಗಬಹುದು" data-image="images/projects/schoint_finder.webp" data-link="https://schoint.onrender.com/" data-outcome="ಹುಡುಕಾಟ ಮತ್ತು ಅನುಮೋದನೆ ಸೌಲಭ್ಯ ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಗಿದೆ." data-problem="ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಇಂಟರ್ನ್‌ಶಿಪ್ ಹುಡುಕಾಟ ಸುಲಭಗೊಳಿಸುವುದು." data-solution="ಅವಕಾಶಗಳ ಪಟ್ಟಿ, ನಿರ್ವಾಹಕರ ಅನುಮೋದನೆ ಮತ್ತು ಸುದ್ದಿಪತ್ರ." data-tech="ಪೈಥಾನ್ (ಫ್ಲಾಸ್ಕ್)|HTML, CSS, ಜಾವಸ್ಕ್ರಿಪ್ಟ್|SQLite" data-title="ಸ್ಕಾಯ್ಂಟ್ ಫೈಂಡರ್" type="button"><div class="project-mini-image"><img alt="ಸ್ಕಾಯ್ಂಟ್ ಫೈಂಡರ್" data-fallback="images/projects/schoint_finder.png" decoding="async" loading="lazy" src="images/projects/schoint_finder.webp"/></div><div class="project-mini-title"><h3>ಸ್ಕಾಯ್ಂಟ್ ಫೈಂಡರ್</h3><p class="project-mini-date">28 ಸೆಪ್ಟೆಂಬರ್, 2025</p><p class="project-summary">ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಇಂಟರ್ನ್‌ಶಿಪ್ ಹುಡುಕಾಟ ಸುಲಭಗೊಳಿಸುವುದು.</p><div class="project-tags"><span class="tech-tag">ಪೈಥಾನ್ (ಫ್ಲಾಸ್ಕ್)</span><span class="tech-tag">HTML, CSS, ಜಾವಸ್ಕ್ರಿಪ್ಟ್</span><span class="tech-tag">SQLite</span></div><p class="project-mini-hint">ಯೋಜನೆಯ ವಿವರಗಳು</p></div></button><button class="project-card-mini popup-project" data-date="23 ಜುಲೈ, 2025" data-fallback="images/projects/telegram_bot.png" data-features="ಪೈಥಾನ್ ಹಾಗೂ ಎಐಓಗ್ರಾಂ ಲೈಬ್ರರಿ ಬಳಸಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಗಿದೆ|ಮಾನವನಂತ ಪ್ರತಿಕ್ರಿಯೆಗಳನ್ನು ನೀಡಲು OpenAI ನ GPT-3.5 Turbo ಮಾದರಿಯನ್ನು ಏಕೀಕರಿಸಲಾಗಿದೆ|ಟೆಲಿಗ್ರಾಂನಲ್ಲಿ ಬಳಕೆದಾರರೊಂದಿಗೆ ಸಂವಹನ ಮಾಡಿ ಅವರ ಸಂದೇಶಗಳಿಗೆ ತಕ್ಷಣ (ರಿಯಲ್-ಟೈಮ್) ಪ್ರತಿಕ್ರಿಯಿಸುತ್ತದೆ|API ಗಳ ಸುರಕ್ಷಿತ ನಿರ್ವಹಣೆಯನ್ನು ಖಚಿತಪಡಿಸಿ, ಬಾಟ್ ಅನ್ನು ವೇಗವಾದ ಹಾಗೂ ವಿಶ್ವಾಸಾರ್ಹ ಕಾರ್ಯಕ್ಷಮತೆಗಾಗಿ ಸುಧಾರಿಸಲಾಗಿದೆ|ಅಸಮಕಾಲಿಕ ಪ್ರೋಗ್ರಾಮಿಂಗ್ (ಅಸಿಂಕ್ರೋನಸ್) ಕುರಿತು ಅರಿವು ಪಡೆದುಕೊಂಡೆ" data-image="images/projects/telegram_bot.webp" data-link="https://drive.google.com/file/d/1b_9smdKjHH3WtDGfaIv8GS41-L6HbXhg/view?usp=sharing" data-outcome="ತಕ್ಷಣದ ಪ್ರತಿಕ್ರಿಯೆ ಸೌಲಭ್ಯ ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಗಿದೆ." data-problem="ಟೆಲಿಗ್ರಾಮ್‌ನಲ್ಲಿ AI ಸಂಭಾಷಣೆ ಒದಗಿಸುವುದು." data-solution="Python, aiogram ಮತ್ತು OpenAI API ಸಂಯೋಜನೆ." data-tech="ಪೈಥಾನ್|ಏಐಓಗ್ರಾಮ್|OpenAI API" data-title="ಟೆಲಿಗ್ರಾಮ್ AI ಬಾಟ್" type="button"><div class="project-mini-image"><img alt="ಟೆಲಿಗ್ರಾಮ್ AI ಬಾಟ್" data-fallback="images/projects/telegram_bot.png" decoding="async" loading="lazy" src="images/projects/telegram_bot.webp"/></div><div class="project-mini-title"><h3>ಟೆಲಿಗ್ರಾಮ್ AI ಬಾಟ್</h3><p class="project-mini-date">23 ಜುಲೈ, 2025</p><p class="project-summary">ಟೆಲಿಗ್ರಾಮ್‌ನಲ್ಲಿ AI ಸಂಭಾಷಣೆ ಒದಗಿಸುವುದು.</p><div class="project-tags"><span class="tech-tag">ಪೈಥಾನ್</span><span class="tech-tag">ಏಐಓಗ್ರಾಮ್</span><span class="tech-tag">OpenAI API</span></div><p class="project-mini-hint">ಯೋಜನೆಯ ವಿವರಗಳು</p></div></button><button class="project-card-mini popup-project" data-date="22 ಜೂನ್, 2025" data-fallback="images/projects/recipe_generator.png" data-features="ಫ್ಲಾಸ್ಕ್ ಬ್ಯಾಕ್‌ಎಂಡ್ ಬಳಸಿ ನಿರ್ಮಿಸಿದ ವೆಬ್ ಆ್ಯಪ್|ವೈಯಕ್ತಿಕೃತ ಅಡುಗೆ ಪದಾರ್ಥಗಳನ್ನು ರಚಿಸಲು OpenAI API ಅನ್ನು ಬಳಸಲಾಗಿದೆ|ಅಡುಗೆಯ ಹೆಸರು, ಪದಾರ್ಥ ಪಟ್ಟಿ, ಅಡುಗೆ ವಿಧಾನ ಮತ್ತು ಕುತೂಹಲಕಾರಿ ಸಂಗತಿಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ|ಸ್ವಚ್ಛವಾದ ಪದಾರ್ಥ ನಮೂದಿಗಾಗಿ ಇನ್‌ಪುಟ್ ಮೌಲ್ಯೀಕರಣ" data-image="images/projects/recipe_generator.webp" data-link="https://recipe-generator-qful.onrender.com/" data-outcome="ಪಾಕವಿಧಾನ ರಚನೆ ಸೌಲಭ್ಯ ಅಭಿವೃದ್ಧಿಪಡಿಸಲಾಗಿದೆ." data-problem="ಲಭ್ಯ ಪದಾರ್ಥಗಳಿಂದ ಪಾಕವಿಧಾನ ಸೂಚಿಸುವುದು." data-solution="Flask ಮತ್ತು OpenAI API ಬಳಸಿ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್." data-tech="ಪೈಥಾನ್ (ಫ್ಲಾಸ್ಕ್)|HTML, CSS, ಜಾವಸ್ಕ್ರಿಪ್ಟ್|OpenAI API" data-title="ರೆಸಿಪಿ ಜನರೇಟರ್" type="button"><div class="project-mini-image"><img alt="ರೆಸಿಪಿ ಜನರೇಟರ್" data-fallback="images/projects/recipe_generator.png" decoding="async" loading="lazy" src="images/projects/recipe_generator.webp"/></div><div class="project-mini-title"><h3>ರೆಸಿಪಿ ಜನರೇಟರ್</h3><p class="project-mini-date">22 ಜೂನ್, 2025</p><p class="project-summary">ಲಭ್ಯ ಪದಾರ್ಥಗಳಿಂದ ಪಾಕವಿಧಾನ ಸೂಚಿಸುವುದು.</p><div class="project-tags"><span class="tech-tag">ಪೈಥಾನ್ (ಫ್ಲಾಸ್ಕ್)</span><span class="tech-tag">HTML, CSS, ಜಾವಸ್ಕ್ರಿಪ್ಟ್</span><span class="tech-tag">OpenAI API</span></div><p class="project-mini-hint">ಯೋಜನೆಯ ವಿವರಗಳು</p></div></button><button class="project-card-mini popup-project" data-date="11 ಜೂನ್, 2025" data-fallback="images/projects/aditya_website.png" data-features="ಬೆಳಕು ಮತ್ತು ಕತ್ತಲೆ ಥೀಮ್‌ಗಳೊಂದಿಗೆ ದ್ವಿಭಾಷಾ ಪೋರ್ಟ್‌ಫೋಲಿಯೋ.|ಯೋಜನೆಗಳ ವಿವರಗಳು ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ ಗ್ಯಾಲರಿ.|ಕೇಂದ್ರೀಕೃತ ವಿಷಯ ನಿರ್ವಹಣೆ.|Netlify ನಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗಿದೆ." data-image="images/projects/aditya_website.webp" data-link="https://aditya-prabhu-portfolio.netlify.app/" data-outcome="Netlify ನಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗಿದೆ." data-problem="ವೃತ್ತಿಪರ ಕೆಲಸ ಮತ್ತು ಸಾಧನೆಗಳನ್ನು ಪ್ರದರ್ಶಿಸುವುದು." data-solution="HTML, CSS ಮತ್ತು JavaScript ಬಳಸಿ ಪ್ರತಿಕ್ರಿಯಾಶೀಲ ವೆಬ್‌ಸೈಟ್." data-tech="HTML|CSS|ಜಾವಸ್ಕ್ರಿಪ್ಟ್" data-title="ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ವೆಬ್‌ಸೈಟ್" type="button"><div class="project-mini-image"><img alt="ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ವೆಬ್‌ಸೈಟ್" data-fallback="images/projects/aditya_website.png" decoding="async" loading="lazy" src="images/projects/aditya_website.webp"/></div><div class="project-mini-title"><h3>ಪೋರ್ಟ್‌ಫೋಲಿಯೋ ವೆಬ್‌ಸೈಟ್</h3><p class="project-mini-date">11 ಜೂನ್, 2025</p><p class="project-summary">ವೃತ್ತಿಪರ ಕೆಲಸ ಮತ್ತು ಸಾಧನೆಗಳನ್ನು ಪ್ರದರ್ಶಿಸುವುದು.</p><div class="project-tags"><span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">ಜಾವಸ್ಕ್ರಿಪ್ಟ್</span></div><p class="project-mini-hint">ಯೋಜನೆಯ ವಿವರಗಳು</p></div></button></div>
+</section><section data-content="venture" id="venture"><p class="section-kicker">ಉದ್ಯಮಶೀಲ ಉಪಕ್ರಮ</p><div class="venture-card"><div class="venture-logo"><img alt="Savyanta Solutions" src="images/projects/savyanta-logo.png"/></div><div><p class="venture-status">ಆರಂಭಿಕ ಹಂತ · ಉತ್ಪನ್ನ ಅಭಿವೃದ್ಧಿ</p><h2>Savyanta Solutions</h2><h3>ಸ್ಥಾಪಕ ಮತ್ತು ಉತ್ಪನ್ನ ಅಭಿವೃದ್ಧಿಪಡಿಸುವವರು</h3><p>ಪ್ರಾಯೋಗಿಕ ಡಿಜಿಟಲ್ ಉತ್ಪನ್ನಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು Savyanta Solutions ಅನ್ನು ಸ್ಥಾಪಿಸಿದ್ದೇನೆ. ಇದು ಸಿರಿವ ಮತ್ತು ಅದರ ಸಂಯೋಜಿತ ಮಾರುಕಟ್ಟೆಯ ಮೂಲ ಬ್ರ್ಯಾಂಡ್ ಆಗಿದೆ.</p><p class="venture-note">ಕಾನೂನುಬದ್ಧ ಕಂಪನಿ ನೋಂದಣಿ ಅಥವಾ ವಾಣಿಜ್ಯ ಯಶಸ್ಸಿನ ಬಗ್ಗೆ ಇಲ್ಲಿ ಹೇಳಿಕೆ ನೀಡಿಲ್ಲ.</p></div></div></section><section data-content="internships" id="internships">
+<p class="section-kicker">02 / ಪ್ರಾಯೋಗಿಕ ಅನುಭವ</p><h2><i class="fas fa-briefcase"></i> ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು</h2>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<button class="timeline-content internship-card popup-card" data-body="&lt;img src='images/internships/1.webp' data-fallback='images/internships/1.jpeg' alt='Giddly Internship Photo 1' class='modal-image'&gt; 
+          &lt;img src='images/internships/2.webp' data-fallback='images/internships/2.jpeg' alt='Giddly Internship Photo 2' class='modal-image'&gt; 
+          &lt;img src='images/internships/3.webp' data-fallback='images/internships/3.jpeg' alt='Giddly Internship Photo 3' class='modal-image'&gt; 
+          &lt;img src='images/internships/4.webp' data-fallback='images/internships/4.jpeg' alt='Giddly Internship Photo 4' class='modal-image'&gt; 
+          &lt;img src='images/internships/5.webp' data-fallback='images/internships/5.jpeg' alt='Giddly Internship Photo 5' class='modal-image'&gt; 
+          &lt;img src='images/internships/6.webp' data-fallback='images/internships/6.jpeg' alt='Giddly Internship Photo 6' class='modal-image'&gt; 
+          &lt;img src='images/internships/7.webp' data-fallback='images/internships/7.jpeg' alt='Giddly Internship Photo 7' class='modal-image'&gt; 
+          &lt;img src='images/internships/8.webp' data-fallback='images/internships/8.jpeg' alt='Giddly Internship Photo 8' class='modal-image'&gt; 
+          &lt;img src='images/internships/9.webp' data-fallback='images/internships/9.jpeg' alt='Giddly Internship Photo 9' class='modal-image'&gt; 
+          &lt;img src='images/internships/10.webp' data-fallback='images/internships/10.jpeg' alt='Giddly Internship Photo 10' class='modal-image'&gt; 
+          &lt;img src='images/internships/11.webp' data-fallback='images/internships/11.jpeg' alt='Giddly Internship Photo 11' class='modal-image'&gt; 
+          &lt;img src='images/internships/12.webp' data-fallback='images/internships/12.jpeg' alt='Giddly Internship Photo 12' class='modal-image'&gt; 
+          &lt;img src='images/internships/13.webp' data-fallback='images/internships/13.jpeg' alt='Giddly Internship Photo 13' class='modal-image'&gt; 
+          &lt;img src='images/certificates/intern_giddly.webp' data-fallback='images/certificates/intern_giddly.jpg' alt='Completion certificate' class='modal-image'&gt;" data-icon="fas fa-images" data-subtitle="Giddly.com • ಫೆಬ್ರವರಿ 2026 - ಏಪ್ರಿಲ್ 2026" data-title="ಸಾಫ್ಟ್‌ವೇರ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಇಂಟರ್ನ್" type="button">
+<div class="timeline-date">ಫೆಬ್ರವರಿ 2026 - ಏಪ್ರಿಲ್ 2026</div>
+<h3>ಸಾಫ್ಟ್‌ವೇರ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಇಂಟರ್ನ್</h3>
+<p><strong>ಸಂಸ್ಥೆ:</strong> Giddly.com</p>
+<p><strong>ಕಾಲಾವಧಿ:</strong> 2 ತಿಂಗಳುಗಳು</p>
+<ul>
+<li>ರಿಯಾಕ್ಟ್ ನೇಟಿವ್ ಬಳಸಿ ಲಾಗಿನ್ ಸ್ಕ್ರೀನ್ ಮತ್ತು 5-ಟ್ಯಾಬ್ ನ್ಯಾವಿಗೇಶನ್ (ಹೋಂ, ಅಸೈನ್‌ಮೆಂಟ್, ಈವೆಂಟ್ಸ್, ಮೆಸೇಜಸ್, ಸೆಟ್ಟಿಂಗ್ಸ್)
+              ನಿರ್ಮಿಸಿದೆ.</li>
+<li>ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಶಿಕ್ಷಕರಿಬ್ಬರಿಗೂ ಸಂಪೂರ್ಣ ಅಸೈನ್‌ಮೆಂಟ್ ಮಾಡ್ಯೂಲ್ ನಿರ್ಮಿಸಿದೆ — ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪಟ್ಟಿ, ಸಲ್ಲಿಕೆ ಮತ್ತು
+              ಅಪ್ಲೋಡ್ ಸ್ಕ್ರೀನ್‌ಗಳು; ಶಿಕ್ಷಕರಿಗೆ ರಚನೆ, ಸಂಪಾದನೆ ಮತ್ತು ಸಲ್ಲಿಕೆ ಪರಿಶೀಲನಾ ಸ್ಕ್ರೀನ್‌ಗಳು.</li>
+<li>ಅಪ್ಲಿಕೇಷನನ್ನು ಬ್ಯಾಕ್‌ಎಂಡ್ ದತ್ತಾಂಶದೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಲು ಹಲವಾರು REST API ಗಳನ್ನು ಏಕೀಕರಿಸಿ, UI ಗೆ ಜೋಡಿಸುವ ಮೊದಲು ಪ್ರತಿ
+              ಎಂಡ್‌ಪಾಯಿಂಟ್ ಅನ್ನು Postman ನಲ್ಲಿ ಪರೀಕ್ಷಿಸಿದೆ.</li>
+<li>ಅಭಿವೃದ್ಧಿಯುದ್ದಕ್ಕೂ ಸಹೋದ್ಯೋಗಿಯೊಂದಿಗೆ ಗಿಟ್‌ಹಬ್ ನಲ್ಲಿ ಕೆಲಸ ಮಾಡಿ, ಬ್ರ್ಯಾಂಚ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮರ್ಜ್ ಕಾನ್‌ಫ್ಲಿಕ್ಟ್‌ಗಳನ್ನು ಪರಿಹರಿಸಿದೆ.</li>
+</ul>
+<p class="card-hint">ಗ್ಯಾಲರಿ ವೀಕ್ಷಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 14 ಚಿತ್ರಗಳು</span></p>
+</button>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<button class="timeline-content internship-card popup-card" data-body="&lt;img src='images/internships/int1.webp' data-fallback='images/internships/int1.jpeg' alt='AIC Internship Photo 1' class='modal-image'&gt; 
+          &lt;img src='images/internships/int2.webp' data-fallback='images/internships/int2.jpeg' alt='AIC Internship Photo 2' class='modal-image'&gt; 
+          &lt;img src='images/internships/int3.webp' data-fallback='images/internships/int3.jpeg' alt='AIC Internship Photo 3' class='modal-image'&gt;
+          &lt;img src='images/internships/int4.webp' data-fallback='images/internships/int4.jpeg' alt='AIC Internship Photo 4' class='modal-image'&gt; 
+          &lt;img src='images/internships/int5.webp' data-fallback='images/internships/int5.jpeg' alt='AIC Internship Photo 5' class='modal-image'&gt; 
+          &lt;img src='images/certificates/internship.webp' data-fallback='images/certificates/internship.jpg' alt='AIC Internship certificate' class='modal-image'&gt;" data-icon="fas fa-images" data-subtitle="ಅಟಲ್ ಇನ್ಕುಬೇಷನ್ ಸೆಂಟರ್ (ನಿಟ್ಟೆ) • ನವೆಂಬರ್ 2023 - ಮಾರ್ಚ್ 2024" data-title="IoT, VR, ಮತ್ತು 3D ಸ್ಕ್ಯಾನಿಂಗ್ ಇಂಟರ್ನ್‌ಶಿಪ್" type="button">
+<div class="timeline-date">ನವೆಂಬರ್ 2023 - ಮಾರ್ಚ್ 2024</div>
+<h3>IoT, VR, ಮತ್ತು 3D ಸ್ಕ್ಯಾನಿಂಗ್ ಇಂಟರ್ನ್‌ಶಿಪ್</h3>
+<p><strong>ಸಂಸ್ಥೆ:</strong> ಅಟಲ್ ಇನ್ಕುಬೇಷನ್ ಸೆಂಟರ್ (ನಿಟ್ಟೆ)</p>
+<p><strong>ಕಾಲಾವಧಿ:</strong> 80 ಗಂಟೆಗಳು</p>
+<ul>
+<li>ಆರ್ಡಿನೋ, ಎಲ್.ಸಿ.ಡಿ ಸ್ಕ್ರೀನ್‌ ಮತ್ತು ಐ.ಆರ್ ಸಂವೇದಕಗಳನ್ನು ಬಳಸಿ IoT ವ್ಯವಸ್ಥೆಗಳ ಜೊತೆಗೆ ಕೆಲಸ ಮಾಡಿದೆ.</li>
+<li>ವಿ.ಆರ್ ಹೆಡ್‌ಸೆಟ್ ಬಳಸಿ ವರ್ಚುವಲ್ ರಿಯಾಲಿಟಿ ಅಭಿವೃದ್ಧಿಯನ್ನು ವಿಚಾರಿಸಿದೆ.</li>
+<li>ಆಟೋಡೆಸ್ಕ್ ರಿಕ್ಯಾಪ್ ಫೋಟೋ, ಫ್ಲ್ಯಾಶ್‌ಪ್ರಿಂಟ್ ಹಾಗೂ ಫೋಟೋಗ್ರಾಮೆಟ್ರಿ ಬಳಸಿ 3D ಸ್ಕ್ಯಾನಿಂಗ್ ಕುರಿತು ಜ್ಞಾನ ಪಡೆದುಕೊಂಡೆ.</li>
+<li>'IoT ಆಧಾರಿತ ಸ್ಮಾರ್ಟ್ ಪಾರ್ಕಿಂಗ್ ಸಿಸ್ಟಮ್' ಯೋಜನೆಯಲ್ಲಿ ತಂಡದೊಂದಿಗೆ ಸಹಕರಿಸಿದೆ.</li>
+</ul>
+<p class="card-hint">ಗ್ಯಾಲರಿ ವೀಕ್ಷಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 6 ಚಿತ್ರಗಳು</span></p>
+</button>
+</div>
+</div>
+</section><section data-content="about" id="about">
+<p class="section-kicker">03 / ನನ್ನ ಬಗ್ಗೆ</p><h2><i class="fas fa-user"></i> ಸ್ವ-ವಿವರ</h2>
+<div class="about-content">
+<p class="about-intro">
+        ನಿಟ್ಟೆಯ NMAM ತಾಂತ್ರಿಕ ಮಹಾವಿದ್ಯಾಲಯದಲ್ಲಿ ಯಂತ್ರಮಾನವಶಾಸ್ತ್ರ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ವಿಭಾಗದ ಅಂತಿಮ ವರ್ಷದ ಬಿ.ಟೆಕ್ ವಿದ್ಯಾರ್ಥಿ.
+      </p>
+<ul>
+<li>ಪೈಥಾನ್, ಜಾವಸ್ಕ್ರಿಪ್ಟ್, HTML, CSS ಮತ್ತು ಆಧುನಿಕ ವೆಬ್ ಅಭಿವೃದ್ಧಿ ಪರಿಕರಗಳೊಂದಿಗೆ ಅಪ್ಲಿಕೇಷನ್ ಕಲಿಕೆ ಮತ್ತು ನಿರ್ಮಾಣ.</li>
+<li>Giddly.com ನಲ್ಲಿ ಸಾಫ್ಟ್‌ವೇರ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಇಂಟರ್ನ್ ಆಗಿ ಶೈಕ್ಷಣಿಕ ಅಪ್ಲಿಕೇಷನ್‌ನ ಫ್ರಂಟ್‌ಎಂಡ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದೆ. </li>
+<li>AI ಬಳಸಿ ಉಪಯುಕ್ತ ಮತ್ತು ಸರಳ ಇಂಟರ್ಫೇಸ್ ಉಪಕರಣಗಳ ನಿರ್ಮಾಣದ ಆಸಕ್ತಿ.</li>
+<li>AI ಮತ್ತು ವೆಬ್ ಅಭಿವೃದ್ಧಿ ಕ್ಷೇತ್ರಕ್ಕೆ ಕೊಡುಗೆ ನೀಡಲು ಸಿದ್ಧ.</li>
+</ul>
+<div class="intro-content">
+<h3 class="intro-title">ನನ್ನ ಕಿರು ಪರಿಚಯ</h3>
+<ul class="intro-points">
+<li><i class="fas fa-robot"></i> ಯಂತ್ರಮಾನವಶಾಸ್ತ್ರ &amp; ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ</li>
+<li><i class="fas fa-graduation-cap"></i> ಅಭಿಯಂತ್ರಿಕೆ @ ನಿಟ್ಟೆ ವಿಶ್ವವಿದ್ಯಾಲಯ</li>
+<li><i class="fas fa-lightbulb"></i> AI ಮತ್ತು ನಾವೀನ್ಯತೆಯಲ್ಲಿ ಆಸಕ್ತಿ</li>
+<li><i class="fas fa-seedling"></i> ನಿರಂತರ ಕಲಿಕೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಆಸಕ್ತಿ</li>
+</ul>
+</div></div>
+<div class="about-split-blocks">
+<div class="info-box">
+<h2><i class="fas fa-language"></i> ಭಾಷೆಗಳು</h2>
+<ul>
+<li class="lang-item">ಇಂಗ್ಲೀಶ್ <span class="lang-badge">IELTS 7.0</span></li>
+<li>ಹಿಂದಿ</li>
+<li>ಕನ್ನಡ</li>
+<li>ಕೊಂಕಣಿ</li>
+<li>ತುಳು</li>
+</ul>
+</div>
+<div class="info-box">
+<h2><i class="fas fa-heart"></i> ಹವ್ಯಾಸಗಳು</h2>
+<ul>
+<li>AI ಸಾಧನಗಳ ಅನ್ವೇಷಣೆ</li>
+<li>ಕಥೆ ಬರವಣಿಗೆ</li>
+<li>ಸಂಗೀತ ಆಲಿಸುವುದು</li>
+<li>ಕಬಡ್ಡಿ ಆಡುವುದು (ಕ್ರೀಡೆ)</li>
+<li>ಪ್ರವಾಸ</li>
+</ul>
+</div>
+</div>
+<!-- Skills -->
+<div class="skills-wrapper" id="skills">
+<h2><i class="fas fa-code"></i> ತಾಂತ್ರಿಕ ಕೌಶಲ್ಯಗಳು</h2>
+<div class="skill-tags">
+<div class="skill-item">
+<span class="skill-name"><i class="fab fa-python"></i> ಪೈಥಾನ್</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-globe"></i> HTML, CSS, ಜಾವಸ್ಕ್ರಿಪ್ಟ್</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-flask"></i> ಫ್ಲಾಸ್ಕ್ (ಪೈಥಾನ್ ಲೈಬ್ರರಿ)</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fab fa-github"></i> ಗಿಟ್‌ಹಬ್</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fab fa-react"></i> ರಿಯಾಕ್ಟ್ ನೇಟಿವ್</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-database"></i> PostgreSQL</span>
+</div>
+<div class="skill-item">
+<span class="skill-name"><i class="fas fa-brain"></i> CNN / ಡೀಪ್ ಲರ್ನಿಂಗ್</span>
+</div>
+</div>
+</div>
+<!-- Courses -->
+<div class="achievements-wrapper" id="achievements">
+<h2><i class="fas fa-award"></i> ಆನ್‌ಲೈನ್ ಪಾಠ್ಯಕ್ರಮಗಳು</h2>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/AI LinkedIn.webp' data-fallback='images/certificates/AI LinkedIn.jpg' alt='Introduction to Artificial Intelligence Certificate' class='modal-image'&gt;&lt;p&gt;AI ಪರಿಕಲ್ಪನೆಗಳು, ಅನ್ವಯಗಳು ಮತ್ತು ನೈಜ ಜಗತ್ತಿನ ನಾವೀನ್ಯತೆಗೆ ಅದರ ಸಾಧ್ಯತೆಗಳ ಬಗ್ಗೆ ತಳಪಾಯದ ಜ್ಞಾನ ಪಡೆದುಕೊಂಡೆ.&lt;/p&gt;" data-icon="fas fa-brain" data-subtitle="ಲಿಂಕ್ಡ್ಇನ್ ಲರ್ನಿಂಗ್ • ಜನವರಿ 11, 2025" data-title="ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಪರಿಚಯ" type="button">
+<div class="achievement-icon">
+<i class="fas fa-brain"></i>
+</div>
+<div class="achievement-content">
+<h3>ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಪರಿಚಯ</h3>
+<p class="achievement-platform">ಲಿಂಕ್ಡ್ಇನ್ ಲರ್ನಿಂಗ್ • ಜನವರಿ 11, 2025</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಒತ್ತಿ<i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Python coursera.webp' data-fallback='images/certificates/Python coursera.jpg' alt='Crash Course on Python Certificate' class='modal-image'&gt;&lt;p&gt;ಕಂಟ್ರೋಲ್ ಫ್ಲೋ ಬಳಸಿ ಪೈಥಾನ್ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಬರೆಯುವುದು ಮತ್ತು ಸ್ವಯಂಚಾಲಿತ ಕಾರ್ಯಗಳಿಗಾಗಿ ಸ್ಟ್ರಿಂಗ್, ಲಿಸ್ಟ್ ಮತ್ತು ಡಿಕ್ಷನರಿಗಳನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ನಿರ್ವಹಿಸುವುದನ್ನು ಕಲಿತೆ.&lt;/p&gt;" data-icon="fab fa-python" data-subtitle="ಕೋರ್ಸೆರ (ಗೂಗಲ್) • ಜೂನ್ 14, 2025" data-title="ಪೈಥಾನ್ ಭಾಷೆಯ ಕ್ರ್ಯಾಶ್ ಕೋರ್ಸ್" type="button">
+<div class="achievement-icon">
+<i class="fab fa-python"></i>
+</div>
+<div class="achievement-content">
+<h3>ಪೈಥಾನ್ ಭಾಷೆಯ ಕ್ರ್ಯಾಶ್ ಕೋರ್ಸ್</h3>
+<p class="achievement-platform">ಕೋರ್ಸೆರ (ಗೂಗಲ್) • ಜೂನ್ 14, 2025</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಒತ್ತಿ <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/datacamp.webp' data-fallback='images/certificates/datacamp.jpg' alt='Intermediate Python Certificate' class='modal-image'&gt;&lt;p&gt;ಕಂಟ್ರೋಲ್ ಸ್ಟ್ರಕ್ಚರ್‌ಗಳು ಮತ್ತು ಡೇಟಾ ಆಪರೇಶನ್‌ಗಳಲ್ಲಿ ಪ್ರಾಯೋಗಿಕ ಅನುಭವದ ಮೂಲಕ ಪೈಥಾನ್ ನಿಪುಣತೆಯನ್ನು ವೃದ್ಧಿಸಿಕೊಂಡೆ.&lt;/p&gt;" data-icon="fas fa-chart-line" data-subtitle="ಡಾಟಾಕ್ಯಾಂಪ್ • ಏಪ್ರಿಲ್ 03, 2025" data-title="ಇಂಟರ್ಮೀಡಿಯಟ್ ಪೈಥಾನ್" type="button">
+<div class="achievement-icon">
+<i class="fas fa-chart-line"></i>
+</div>
+<div class="achievement-content">
+<h3>ಇಂಟರ್ಮೀಡಿಯಟ್ ಪೈಥಾನ್</h3>
+<p class="achievement-platform">ಡಾಟಾಕ್ಯಾಂಪ್ • ಏಪ್ರಿಲ್ 03, 2025</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಒತ್ತಿ <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+</div>
+</section><section data-content="education" id="education">
+<p class="section-kicker">04 / ಶೈಕ್ಷಣಿಕ ಪಯಣ</p><h2><i class="fas fa-graduation-cap"></i> ಶಿಕ್ಷಣ</h2>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content education-card">
+<div class="timeline-date">2023 - ಪ್ರಸ್ತುತ</div>
+<h3>ಬಿ.ಟೆಕ್ - ಯಂತ್ರಮಾನವಶಾಸ್ತ್ರ &amp; ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ</h3>
+<p><strong>ವಿಶ್ವವಿದ್ಯಾಲಯ:</strong> ನಿಟ್ಟೆ</p>
+<p><strong>CGPA:</strong> 8.40 <span class="text-muted">(6ನೇ ಸೆಮ್ ತನಕ)</span></p>
+<p><strong>ವಿವರಣೆ:</strong> ಯಂತ್ರಮಾನವಶಾಸ್ತ್ರ ಮತ್ತು ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ವಿಭಾಗದೊಂದಿಗೆ ಪದವಿ ಶಿಕ್ಷಣ. AI ಅಲ್ಗೊರಿದಮ್‌ಗಳು, ಯಂತ್ರ ಕಲಿಕೆ
+            ಮತ್ತು ಯಂತ್ರಮಾನವ ವಿನ್ಯಾಸದ ಮೇಲೆ ಕೇಂದ್ರೀಕರಣ.</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content education-card">
+<div class="timeline-date">2023</div>
+<h3>12ನೇ ತರಗತಿ (PCMC ವಿಭಾಗ)</h3>
+<p><strong>ಶಿಕ್ಷಣ ಸಂಸ್ಥೆ:</strong> ಪೂರ್ಣಪ್ರಜ್ಞ ಪದವಿ-ಪೂರ್ವ ಕಾಲೇಜ್, ಉಡುಪಿ</p>
+<p><strong>ಪ್ರತಿಶತ:</strong> 93.33%</p>
+<p><strong>ವಿವರಣೆ:</strong> ಭೌತಶಾಸ್ತ್ರ, ರಸಾಯನಶಾಸ್ತ್ರ, ಗಣಿತ ಮತ್ತು ಗಣಕವಿಜ್ಞಾನ ವಿಷಯಗಳೊಂದಿಗೆ ಪದವಿ-ಪೂರ್ವ ಶಿಕ್ಷಣ
+            ಪೂರ್ಣಗೊಳಿಸಿದ್ದೇನೆ.</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-dot"></div>
+<div class="timeline-content education-card">
+<div class="timeline-date">2021</div>
+<h3>10ನೇ ತರಗತಿ</h3>
+<p><strong>ಶಾಲೆ:</strong> ನಾರಾಯಣ ಇ-ಟೆಕ್ ನೋ ಶಾಲೆ, ಬೆಂಗಳೂರು</p>
+<p><strong>ಪ್ರತಿಶತ:</strong> 74.6%</p>
+<p><strong>ವಿವರಣೆ:</strong> ಸಿ.ಬಿ.ಎಸ್.ಇ ಪಠ್ಯಕ್ರಮದ ಅಡಿಯಲ್ಲಿ ಮಾಧ್ಯಮಿಕ ಶಿಕ್ಷಣ ಪೂರ್ಣಗೊಳಿಸಿದ್ದೇನೆ.</p>
+</div>
+</div>
+</div>
+</section><section data-content="certificates" id="certificates">
+<p class="section-kicker">05 / ಕಲಿಕೆ ಮತ್ತು ಮಾನ್ಯತೆ</p><h2><i class="fas fa-certificate"></i> ಪ್ರಮಾಣಪತ್ರಗಳು</h2>
+<div class="certificate-gallery">
+<!-- Visible in main grid: Quiz Competition, Introduction to AI, Blood donation 1.
+           All certificates (visible + hidden) also appear inside the "More Certificates" popup. -->
+<div class="certificate-item">
+<a href="#">
+<img alt="BIS Quiz" data-fallback="images/certificates/BIS quiz.jpg" decoding="async" loading="lazy" src="images/certificates/BIS quiz.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Quiz Competition</h3>
+<p class="cert-provider">Bureau of Indian Standards</p>
+</a>
+</div>
+<div class="certificate-item">
+<a href="#">
+<img alt="AI Course Certificate" data-fallback="images/certificates/AI LinkedIn.jpg" decoding="async" loading="lazy" src="images/certificates/AI LinkedIn.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Introduction to Artificial Intelligence</h3>
+<p class="cert-provider">LinkedIn Learning</p>
+</a>
+</div>
+<div class="certificate-item">
+<a href="#">
+<img alt="Blood donation 1" data-fallback="images/certificates/bd1.jpg" decoding="async" loading="lazy" src="images/certificates/bd1.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 1</h3>
+<p class="cert-provider">KMC Manipal</p>
+</a>
+</div>
+<!-- Hidden in main grid, still shown inside the "More Certificates" popup gallery. -->
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Python Certificate" data-fallback="images/certificates/Python coursera.jpg" decoding="async" loading="lazy" src="images/certificates/Python coursera.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Crash Course on Python</h3>
+<p class="cert-provider">Coursera (Google)</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Intermediate Python Certificate" data-fallback="images/certificates/datacamp.jpg" decoding="async" loading="lazy" src="images/certificates/datacamp.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Intermediate Python</h3>
+<p class="cert-provider">DataCamp</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="AIC Internship Certificate" data-fallback="images/certificates/internship.jpg" decoding="async" loading="lazy" src="images/certificates/internship.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>IoT, VR and 3D Scanning</h3>
+<p class="cert-provider">Internship Certificate</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Outreach Program" data-fallback="images/certificates/Outreach.jpg" decoding="async" loading="lazy" src="images/certificates/Outreach.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Outreach Program</h3>
+<p class="cert-provider">RISE &amp; Robotics club</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Career Connect" data-fallback="images/certificates/Career connect.jpg" decoding="async" loading="lazy" src="images/certificates/Career connect.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Career Connect</h3>
+<p class="cert-provider">NMAMIT</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Geomitra Competition" data-fallback="images/certificates/Geomitra.jpg" decoding="async" loading="lazy" src="images/certificates/Geomitra.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Geomitra Competition</h3>
+<p class="cert-provider">NMAMIT</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Brain Weave Certificate" data-fallback="images/certificates/Brain weave.jpg" decoding="async" loading="lazy" src="images/certificates/Brain weave.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Brain Weave</h3>
+<p class="cert-provider">NMAMIT</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 2" data-fallback="images/certificates/bd2.jpg" decoding="async" loading="lazy" src="images/certificates/bd2.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 2</h3>
+<p class="cert-provider">KMC Manipal</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 3" data-fallback="images/certificates/bd3.jpg" decoding="async" loading="lazy" src="images/certificates/bd3.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 3</h3>
+<p class="cert-provider">District Hospital Udupi</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 4" data-fallback="images/certificates/bd4.jpg" decoding="async" loading="lazy" src="images/certificates/bd4.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 4</h3>
+<p class="cert-provider">District Hospital Udupi</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 5" data-fallback="images/certificates/bd5.jpg" decoding="async" loading="lazy" src="images/certificates/bd5.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 5</h3>
+<p class="cert-provider">KMC Manipal</p>
+</a>
+</div>
+<div class="certificate-item" style="display:none">
+<a href="#">
+<img alt="Blood donation 6" data-fallback="images/certificates/bd6.jpg" decoding="async" loading="lazy" src="images/certificates/bd6.webp"/>
+<div class="certificate-overlay">
+<i class="fas fa-search-plus"></i>
+</div>
+<h3>Blood donation 6</h3>
+<p class="cert-provider">ನಾಗರಿಕ ಸೇವಾ ಸಮಿತಿ, ಬಂಟಕಲ್ಲು</p>
+</a>
+</div>
+<button class="certificate-more-tile" id="moreCertificatesCard" type="button">
+<div class="certificate-more-inner">
+<i class="fas fa-layer-group"></i>
+<h3>ಇನ್ನಷ್ಟು ಪ್ರಮಾಣಪತ್ರಗಳು</h3>
+<p>ಸಂಪೂರ್ಣ ಗ್ಯಾಲರಿ ವೀಕ್ಷಿಸಿ</p>
+</div>
+</button>
+</div>
+</section><section data-content="activities" id="activities">
+<p class="section-kicker">06 / ಶಿಕ್ಷಣದ ಹೊರತಾಗಿ</p><h2><i class="fas fa-hands-helping"></i> ಚಟುವಟಿಕೆಗಳು</h2>
+<div class="activities-grid" data-less-label="ಕಡಿಮೆ ನೋಡಿ" data-more-label="ಇನ್ನಷ್ಟು ನೋಡಿ">
+<button class="achievement-card popup-card" data-body="&lt;img src='images/outreach1.webp' data-fallback='images/outreach1.jpg' alt='Outreach Program' class='modal-image'&gt;
+        &lt;img src='images/outreach2.webp' data-fallback='images/outreach2.jpg' alt='Outreach Program' class='modal-image'&gt;
+        &lt;img src='images/certificates/outreach.webp' data-fallback='images/certificates/outreach.jpg' alt='Outreach Program' class='modal-image'&gt;
+        &lt;p&gt;ನಿಟ್ಟೆಯ NSAM ಪದವಿ-ಪೂರ್ವ ಕಾಲೇಜಿನಲ್ಲಿ RISE ಹಾಗೂ ರೋಬೋಟಿಕ್ಸ್ ಕ್ಲಬ್ ವತಿಯಿಂದ ಆಯೋಜಿಸಲಾದ ಜಾಗೃತಿ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಭಾಗವಹಿಸಿದೆ. ವಿಜ್ಞಾನ ಮತ್ತು ತಂತ್ರಜ್ಞಾನದಲ್ಲಿ ಆರಂಭಿಕ ಆಸಕ್ತಿ ಮೂಡಿಸುವ ಉದ್ದೇಶದಿಂದ, ಸರಳ ಚಟುವಟಿಕೆಗಳು ಮತ್ತು ಚರ್ಚೆಗಳ ಮೂಲಕ ವಿದ್ಯಾರ್ಥಿಗಳೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಿ STEM ಪರಿಕಲ್ಪನೆಗಳ ಪರಿಚಯ ಮಾಡಿಕೊಟ್ಟಿದ್ದೇನೆ.&lt;/p&gt;" data-icon="fas fa-users" data-subtitle="RISE &amp; ರೋಬೋಟಿಕ್ಸ್ ಕ್ಲಬ್ (ನಿಟ್ಟೆ) • ಸೆಪ್ಟೆಂಬರ್ 11, 2024" data-title="ಜಾಗೃತಿ ಕಾರ್ಯಕ್ರಮ" type="button">
+<div class="achievement-icon">
+<i class="fas fa-users"></i>
+</div>
+<div class="achievement-content">
+<h3>ಜಾಗೃತಿ ಕಾರ್ಯಕ್ರಮ</h3>
+<p class="achievement-platform">RISE &amp; ರೋಬೋಟಿಕ್ಸ್ ಕ್ಲಬ್ (ನಿಟ್ಟೆ) • ಸೆಪ್ಟೆಂಬರ್ 11, 2024</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 3 ಚಿತ್ರಗಳು</span></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/bis1.webp' data-fallback='images/bis1.jpg' alt='Quiz Competition' class='modal-image'&gt;
+        &lt;img src='images/certificates/BIS quiz.webp' data-fallback='images/certificates/BIS quiz.jpg' alt='Quiz Competition' class='modal-image'&gt;
+        &lt;p&gt;ಭಾರತೀಯ ಮಾನಕ ಬ್ಯೂರೋ (BIS) ಆಯೋಜಿಸಿದ ಪ್ರಶ್ನೋತ್ತರ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಎರಡನೇ ಸ್ಥಾನ ಗಳಿಸಿ, ರಾಷ್ಟ್ರೀಯ ಮತ್ತು ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಾನದಂಡಗಳು, ಗುಣಮಟ್ಟ ಖಾತರಿ ಮತ್ತು ಉತ್ಪನ್ನಗಳ ಸುರಕ್ಷತೆ, ವಿಶ್ವಾಸಾರ್ಹತೆ ಹಾಗೂ ಕೈಗಾರಿಕಾ ಉತ್ಕೃಷ್ಟತೆಯನ್ನು ಖಚಿತಪಡಿಸುವಲ್ಲಿ ಮಾನಕೀಕರಣದ ಪಾತ್ರದ ಅರಿವನ್ನು ಪ್ರದರ್ಶಿಸಿದೆ.&lt;/p&gt;" data-icon="fas fa-question-circle" data-subtitle="ಭಾರತೀಯ ಮಾನಕ ಬ್ಯೂರೋ (BIS) • ಫೆಬ್ರವರಿ 06, 2026" data-title="ಪ್ರಶ್ನೋತ್ತರ ಸ್ಪರ್ಧೆಯಲ್ಲಿ 2ನೇ ಸ್ಥಾನ" type="button">
+<div class="achievement-icon">
+<i class="fas fa-question-circle"></i>
+</div>
+<div class="achievement-content">
+<h3>ಪ್ರಶ್ನೋತ್ತರ ಸ್ಪರ್ಧೆ (2ನೇ ಸ್ಥಾನ)</h3>
+<p class="achievement-platform">ಭಾರತೀಯ ಮಾನಕ ಬ್ಯೂರೋ (BIS) • ಫೆಬ್ರವರಿ 06, 2026</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 2 ಚಿತ್ರಗಳು</span></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Brain weave.webp' data-fallback='images/certificates/Brain weave.jpg' alt='Brain Weave' class='modal-image'&gt;&lt;p&gt;NMAMIT ನಲ್ಲಿ ನಡೆದ ಅಂತರ-ವಿಭಾಗೀಯ ತಾಂತ್ರಿಕ ಮತ್ತು ಬುದ್ಧಿಮತ್ತಾ ಪರೀಕ್ಷಾ ಕಾರ್ಯಕ್ರಮ 'ಬ್ರೈನ್ ವೀವ್' ನಲ್ಲಿ ಭಾಗವಹಿಸಿ, ಇತರ ವಿಭಾಗಗಳ ವಿದ್ಯಾರ್ಥಿಗಳೊಂದಿಗೆ ಸಮಸ್ಯೆ ಪರಿಹಾರ ವೇಗ ಮತ್ತು ವಿಶ್ಲೇಷಣಾತ್ಮಕ ಚಿಂತನೆಯನ್ನು ಪರೀಕ್ಷಿಸಿಕೊಂಡೆ.&lt;/p&gt;" data-icon="fas fa-brain" data-subtitle="NMAMIT • ನವೆಂಬರ್ 15, 2025" data-title="ಬ್ರೈನ್ ವೀವ್" type="button">
+<div class="achievement-icon">
+<i class="fas fa-brain"></i>
+</div>
+<div class="achievement-content">
+<h3>ಬ್ರೈನ್ ವೀವ್</h3>
+<p class="achievement-platform">NMAMIT • ನವೆಂಬರ್ 15, 2025</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Career connect.webp' data-fallback='images/certificates/Career connect.jpg' alt='Career Connect' class='modal-image'&gt;&lt;p&gt;NMAMIT ನ CSI ಸ್ಟೂಡೆಂಟ್ ಚಾಪ್ಟರ್ ಆಯೋಜಿಸಿದ 'ಕೆರಿಯರ್ ಕನೆಕ್ಟ್' ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಭಾಗವಹಿಸಿ, ಉದ್ಯಮ ವೃತ್ತಿಪರರೊಂದಿಗೆ ವೃತ್ತಿ ಮಾರ್ಗಗಳು, ಸಂದರ್ಶನ ಸಿದ್ಧತೆ ಮತ್ತು ಟೆಕ್ ಕ್ಷೇತ್ರದಲ್ಲಿ ನಿರೀಕ್ಷಿತ ಕೌಶಲ್ಯಗಳ ಕುರಿತು ಚರ್ಚಿಸಿದೆ.&lt;/p&gt;" data-icon="fas fa-handshake" data-subtitle="CSI ಸ್ಟೂಡೆಂಟ್ ಚಾಪ್ಟರ್, NMAMIT • ನವೆಂಬರ್ 11, 2023" data-title="ಕೆರಿಯರ್ ಕನೆಕ್ಟ್" type="button">
+<div class="achievement-icon">
+<i class="fas fa-handshake"></i>
+</div>
+<div class="achievement-content">
+<h3>ಕೆರಿಯರ್ ಕನೆಕ್ಟ್</h3>
+<p class="achievement-platform">CSI ಸ್ಟೂಡೆಂಟ್ ಚಾಪ್ಟರ್, NMAMIT • ನವೆಂಬರ್ 11, 2023</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/BMS event.webp' data-fallback='images/BMS event.jpeg' alt='Campus to Corporate Connect' class='modal-image'&gt;&lt;p&gt;ಬೆಂಗಳೂರಿನ BMS ಎಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜಿನಲ್ಲಿ ನಡೆದ ಬರ್ನ್ಸ್ &amp; ಮ್ಯಾಕ್‌ಡೊನೆಲ್ ಕ್ಯಾಂಪಸ್ ಟು ಕಾರ್ಪೊರೇಟ್ ಕನೆಕ್ಟ್ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಭಾಗವಹಿಸಿ, ಉದ್ಯಮ ನಿರೀಕ್ಷೆಗಳು, ಎಂಜಿನಿಯರಿಂಗ್ ವೃತ್ತಿ ಅವಕಾಶಗಳು, ಅಗತ್ಯ ವೃತ್ತಿಪರ ಕೌಶಲ್ಯಗಳು ಮತ್ತು ಪ್ಯಾನಲ್ ಚರ್ಚೆಯಲ್ಲಿ ಉದ್ಯಮ ತಜ್ಞರು ಹಂಚಿಕೊಂಡ ನೈಜ ಅನುಭವಗಳ ಒಳನೋಟ ಪಡೆದುಕೊಂಡೆ.&lt;/p&gt;" data-icon="fas fa-university" data-subtitle="ಬರ್ನ್ಸ್ ಅಂಡ್ ಮ್ಯಾಕ್‌ಡೊನೆಲ್ • ಜೂನ್ 19, 2026" data-title="ಕ್ಯಾಂಪಸ್ ಟು ಕಾರ್ಪೊರೇಟ್ ಕನೆಕ್ಟ್" type="button">
+<div class="achievement-icon">
+<i class="fas fa-university"></i>
+</div>
+<div class="achievement-content">
+<h3>ಕ್ಯಾಂಪಸ್ ಟು ಕಾರ್ಪೊರೇಟ್ ಕನೆಕ್ಟ್</h3>
+<p class="achievement-platform">ಬರ್ನ್ಸ್ ಅಂಡ್ ಮ್ಯಾಕ್‌ಡೊನೆಲ್ • ಜೂನ್ 19, 2026</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/certificates/Geomitra.webp' data-fallback='images/certificates/Geomitra.jpg' alt='Geomitra Competition' class='modal-image'&gt;&lt;p&gt;NMAM ಇನ್ಸ್ಟಿಟ್ಯೂಟ್ ಆಫ್ ಟೆಕ್ನಾಲಜಿಯ ಎಲೆಕ್ಟ್ರಿಕಲ್ &amp; ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಎಂಜಿನಿಯರಿಂಗ್ ವಿಭಾಗ ಆಯೋಜಿಸಿದ ಅಂತರ-ವಿಭಾಗೀಯ ಸ್ಪರ್ಧೆ 'ಜಿಯೋಮಿತ್ರ' ದಲ್ಲಿ ಭಾಗವಹಿಸಿದೆ. ತಂಡಗಳು ತಾರ್ಕಿಕ ಮತ್ತು ಗಣಿತದ ಸವಾಲುಗಳನ್ನು ಬಿಡಿಸಿ ಸುಳಿವುಗಳನ್ನು ಪಡೆಯಬೇಕಿತ್ತು, ಈ ಸುಳಿವುಗಳನ್ನು ಗ್ರಾಫ್ ಶೀಟ್‌ನಲ್ಲಿ ಗುರುತಿಸಿ ಕಾಲೇಜು ಕ್ಯಾಂಪಸ್‌ನ ಆಕೃತಿಯನ್ನು ಸಂಪರ್ಕಿತ ನಿರ್ದೇಶಾಂಕಗಳ ಮೂಲಕ ಬಿಚ್ಚಿಡಬೇಕಿತ್ತು, ಇದು ವಿಶ್ಲೇಷಣಾತ್ಮಕ ಚಿಂತನೆ, ಸಮಸ್ಯೆ ಪರಿಹಾರ ಮತ್ತು ತಂಡಕಾರ್ಯವನ್ನು ಪರೀಕ್ಷಿಸಿತು.&lt;/p&gt;" data-icon="fas fa-map-marked-alt" data-subtitle="NMAMIT • ಮಾರ್ಚ್ 22, 2025" data-title="ಜಿಯೋಮಿತ್ರ ಸ್ಪರ್ಧೆ" type="button">
+<div class="achievement-icon">
+<i class="fas fa-map-marked-alt"></i>
+</div>
+<div class="achievement-content">
+<h3>ಜಿಯೋಮಿತ್ರ ಸ್ಪರ್ಧೆ</h3>
+<p class="achievement-platform">NMAMIT • ಮಾರ್ಚ್ 22, 2025</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i></p>
+</div>
+</button>
+<button class="achievement-card popup-card" data-body="&lt;img src='images/volunteer/Amruth1.webp' data-fallback='images/volunteer/Amruth1.jpeg' alt='ಶಿರ್ವದಲ್ಲಿ ಅಮೃತ್ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ ಸೆಂಟರ್‌ನ ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಶಿಬಿರದಲ್ಲಿ ಸ್ವಯಂಸೇವೆ' class='modal-image'&gt;
+        &lt;img src='images/volunteer/Amruth2.webp' data-fallback='images/volunteer/Amruth2.jpeg' alt='ಶಿರ್ವದಲ್ಲಿ ಅಮೃತ್ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ ಸೆಂಟರ್‌ನ ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಶಿಬಿರದಲ್ಲಿ ಸ್ವಯಂಸೇವೆ' class='modal-image'&gt;
+        &lt;img src='images/volunteer/Amruth3.webp' data-fallback='images/volunteer/Amruth3.jpeg' alt='ಶಿರ್ವದಲ್ಲಿ ಅಮೃತ್ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ ಸೆಂಟರ್‌ನ ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಶಿಬಿರದಲ್ಲಿ ಸ್ವಯಂಸೇವೆ' class='modal-image'&gt;
+        &lt;p&gt;ಶಿರ್ವದಲ್ಲಿ ಅಮೃತ್ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ ಸೆಂಟರ್ ಆಯೋಜಿಸಿದ್ದ ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಶಿಬಿರದಲ್ಲಿ ಸ್ವಯಂಸೇವಕನಾಗಿ ಭಾಗವಹಿಸಿದೆ. ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮುಖ್ಯ ಶಾಖೆಯನ್ನು ಹೊಂದಿರುವ ಈ ಕೇಂದ್ರವು ಇತ್ತೀಚೆಗೆ ಉಡುಪಿ ಮತ್ತು ಬೆಳ್ಮಣ್‌ನಲ್ಲಿ ಹೊಸ ಶಾಖೆಗಳನ್ನು ಆರಂಭಿಸಿದ್ದು, ಸಾರ್ವಜನಿಕರ ಸೇವೆಗಾಗಿ ಶಿರ್ವಕ್ಕೆ ಬಂದು ಹಲವು ಆರೋಗ್ಯ ಪರೀಕ್ಷೆಗಳನ್ನು ಉಚಿತವಾಗಿ ನೀಡಿತು. ಸುಮಾರು 150 ಜನರು ಪಾಲ್ಗೊಂಡಿದ್ದರು, ಶಿಬಿರ ಸುಗಮವಾಗಿ ನಡೆಯಲು ನಾನು ಸ್ವಯಂಸೇವಕನಾಗಿ ಸಹಕರಿಸಿದೆ.&lt;/p&gt;" data-icon="fas fa-heartbeat" data-subtitle="ಅಮೃತ್ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ ಸೆಂಟರ್ • ಶಿರ್ವ" data-title="ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಶಿಬಿರ (ಸ್ವಯಂಸೇವಕ)" type="button">
+<div class="achievement-icon">
+<i class="fas fa-heartbeat"></i>
+</div>
+<div class="achievement-content">
+<h3>ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಶಿಬಿರ (ಸ್ವಯಂಸೇವಕ)</h3>
+<p class="achievement-platform">ಅಮೃತ್ ಡಯಾಗ್ನೋಸ್ಟಿಕ್ ಸೆಂಟರ್ • ಶಿರ್ವ</p>
+<p class="card-hint">ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗೆ ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 3 ಚಿತ್ರಗಳು</span></p>
+</div>
+</button>
+<button class="achievement-card popup-card blood-card" data-body="
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;ರಕ್ತದಾನ 1&lt;/strong&gt; — ಕಸ್ತೂರ್ಬಾ ಆಸ್ಪತ್ರೆ ರಕ್ತ ನಿಧಿ, ಮಣಿಪಾಲ • ನವೆಂಬರ್ 26, 2023&lt;/p&gt;
+            &lt;img src='images/certificates/bd1.webp' data-fallback='images/certificates/bd1.jpg' alt='Donation 1' class='modal-image'&gt;
+          &lt;/div&gt;
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-content">
-      <p><strong>Made with <i class="fas fa-heart"></i> by Aditya Prabhu</strong></p>
-      <p>&copy; <span id="year"></span> All rights reserved.</p>
-    </div>
-  </footer>
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;ರಕ್ತದಾನ 2&lt;/strong&gt; — ಕಸ್ತೂರ್ಬಾ ಆಸ್ಪತ್ರೆ ರಕ್ತ ನಿಧಿ, ಮಣಿಪಾಲ • ಜುಲೈ 27, 2024&lt;/p&gt;
+            &lt;img src='images/certificates/bd2.webp' data-fallback='images/certificates/bd2.jpg' alt='Donation 2' class='modal-image'&gt;
+          &lt;/div&gt;
 
-  <!-- Go to Top Button -->
-  <a href="#top" class="go-top-btn" id="goTopBtn" title="Go to Top" aria-label="Scroll to top">
-    <i class="fas fa-arrow-up"></i>
-  </a>
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;ರಕ್ತದಾನ 3&lt;/strong&gt; — ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ ಉಡುಪಿ ರಕ್ತ ನಿಧಿ • ನವೆಂಬರ್ 08, 2024&lt;/p&gt;
+            &lt;img src='images/certificates/bd3.webp' data-fallback='images/certificates/bd3.jpg' alt='Donation 3' class='modal-image'&gt;
+          &lt;/div&gt;
 
-  <!-- Progress Bar -->
-  <div class="progress-bar" id="progressBar"></div>
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;ರಕ್ತದಾನ 4&lt;/strong&gt; — ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆ ಉಡುಪಿ ರಕ್ತ ನಿಧಿ • ಫೆಬ್ರವರಿ 04, 2026&lt;/p&gt;
+            &lt;img src='images/certificates/bd4.webp' data-fallback='images/certificates/bd4.jpg' alt='Donation 4' class='modal-image'&gt;
+          &lt;/div&gt;
 
-  <!-- Scripts -->
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;ರಕ್ತದಾನ 5&lt;/strong&gt; — ಕಸ್ತೂರ್ಬಾ ಆಸ್ಪತ್ರೆ ರಕ್ತ ನಿಧಿ, ಮಣಿಪಾಲ • ಮೇ 27, 2026&lt;/p&gt;
+            &lt;img src='images/certificates/bd5.webp' data-fallback='images/certificates/bd5.jpg' alt='Donation 5' class='modal-image'&gt;
+          &lt;/div&gt;
 
-  <!-- Particles.js -->
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-
-  <!-- AOS Animation -->
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-
-  <!-- Detail Popup Modal -->
-  <div class="detail-modal-overlay" id="detailModalOverlay">
-    <div class="detail-modal-box" id="detailModalBox" role="dialog" aria-modal="true">
-      <button class="detail-modal-close" id="detailModalClose" aria-label="Close">&times;</button>
-      <div class="detail-modal-icon" id="detailModalIcon"><i class="fas fa-info-circle"></i></div>
-      <h3 class="detail-modal-title" id="detailModalTitle"></h3>
-      <p class="detail-modal-subtitle" id="detailModalSubtitle"></p>
-      <div class="detail-modal-body" id="detailModalBody"></div>
-    </div>
-  </div>
-
-  <!-- Project Detail Modal -->
-  <div class="project-modal-overlay" id="projectModalOverlay">
-    <div class="project-modal-box" id="projectModalBox" role="dialog" aria-modal="true">
-      <button class="project-modal-close" id="projectModalClose" aria-label="Close">&times;</button>
-      <div class="project-modal-image">
-        <img id="projectModalImage" src="" alt="" />
-      </div>
-      <div class="project-modal-body">
-        <h3 class="project-modal-title" id="projectModalTitle"></h3>
-        <p class="project-modal-date" id="projectModalDate"><i class="far fa-calendar"></i> <span></span></p>
-        <div class="project-modal-tech" id="projectModalTech"></div>
-        <ul class="project-modal-features" id="projectModalFeatures"></ul>
-        <a href="#" target="_blank" rel="noopener" class="project-modal-link" id="projectModalLink">
-          <i class="fas fa-external-link-alt"></i> <span id="projectModalLinkText">Visit Project</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Certificate Lightbox (single certificate image, in-page) -->
-  <div class="cert-lightbox-overlay" id="certLightboxOverlay">
-    <div class="cert-lightbox-box" id="certLightboxBox" role="dialog" aria-modal="true">
-      <button class="cert-lightbox-close" id="certLightboxClose" aria-label="Close">&times;</button>
-      <img id="certLightboxImage" src="" alt="" />
-      <div class="cert-lightbox-caption">
-        <h3 id="certLightboxTitle"></h3>
-        <p id="certLightboxProvider"></p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Certificate Gallery Modal (all certificates) -->
-  <div class="cert-gallery-overlay" id="certGalleryOverlay">
-    <div class="cert-gallery-box" id="certGalleryBox" role="dialog" aria-modal="true">
-      <button class="cert-gallery-close" id="certGalleryClose" aria-label="Close">&times;</button>
-      <h3 class="cert-gallery-title"><i class="fas fa-certificate"></i> All Certificates</h3>
-      <div class="cert-gallery-grid" id="certGalleryGrid"></div>
-    </div>
-  </div>
-
-  <!-- Custom Scripts -->
-  <script src="script.js"></script>
-</body>
-
+          &lt;div class='donation-entry'&gt;
+            &lt;p&gt;&lt;strong&gt;ರಕ್ತದಾನ 6&lt;/strong&gt; — ಗಾಂಧಿ ನಮನ ಹಾಗೂ ರಕ್ತ ನೆರವು 2026 ಬೃಹತ್ ರಕ್ತದಾನ ಶಿಬಿರ, ಬಂಟಕಲ್ಲು • ಅಕ್ಟೋಬರ್ 02, 2026&lt;/p&gt;
+            &lt;div class='donation-highlight'&gt;
+              &lt;i class='fas fa-star'&gt;&lt;/i&gt;
+              &lt;p&gt;&lt;strong&gt;ನನ್ನ ಜೀವನದ ಹೆಮ್ಮೆಯ ಕ್ಷಣಗಳಲ್ಲಿ ಒಂದು.&lt;/strong&gt; ಗಾಂಧಿ ಜಯಂತಿಯಂದು, ಅಕ್ಟೋಬರ್ 2, 2026 ರಂದು ನಾಗರಿಕ ಸೇವಾ ಸಮಿತಿ (ರಿ.) ಬಂಟಕಲ್ಲು ಇವರ ಆಶ್ರಯದಲ್ಲಿ, ಮಣಿಪಾಲ ಕೆಎಂಸಿ ಆಸ್ಪತ್ರೆಯ ರಕ್ತ ನಿಧಿ ಘಟಕದವರ ಸಹಕಾರದೊಂದಿಗೆ ಹಾಗೂ ಸ್ಥಳೀಯ ಸಂಘ ಸಂಸ್ಥೆಗಳ ಸಹಯೋಗದೊಂದಿಗೆ ಈ ಶಿಬಿರ ನಡೆಯಿತು. ವೇದಿಕೆಯ ಮೇಲೆ ನನಗೆ ಶಾಲು ಹೊದಿಸಿ ಉಡುಗೊರೆ ಕಿಟ್ ನೀಡಿ ಗೌರವಿಸಲಾಯಿತು.&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;img src='images/certificates/bd6.webp' data-fallback='images/certificates/bd6.jpg' alt='Donation 6 certificate' class='modal-image'&gt;
+            &lt;img src='images/blood donation image 06.webp' data-fallback='images/blood donation image 06.jpeg' alt='Receiving the certificate on stage' class='modal-image'&gt;
+          &lt;/div&gt;" data-icon="fas fa-tint" data-subtitle="6 ಬಾರಿ ರಕ್ತದಾನ • ನವೆಂಬರ್ 2023 ರಿಂದ" data-title="ರಕ್ತದಾನ" type="button">
+<div class="achievement-icon">
+<i class="fas fa-tint"></i>
+</div>
+<div class="achievement-content">
+<h3>ರಕ್ತದಾನ <span class="badge-count">x6</span></h3>
+<p class="achievement-platform">2023 ರಿಂದ ಸ್ವಯಂಪ್ರೇರಿತ ದಾನಿ</p>
+<p class="card-hint">ಎಲ್ಲಾ 6 ರಕ್ತದಾನಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ <i class="fas fa-arrow-right"></i> <span class="photo-count"> · 7 ಚಿತ್ರಗಳು</span></p>
+</div>
+</button>
+</div>
+</section><section class="section" data-content="contact" id="contact">
+<p class="section-kicker">07 / ಸಂಪರ್ಕಿಸೋಣ</p><h2><i class="fas fa-comments"></i> ಸಂಪರ್ಕ ಹೊಂದಿರಿ</h2>
+<p class="contact-intro">ನನ್ನೊಂದಿಗೆ ಸಂಪರ್ಕ ಹೊಂದಲು ಕೆಳಗಿನ ವೇದಿಕೆಗಳನ್ನು ಬಳಸಿ ಅಥವಾ ನೇರವಾಗಿ ಸಂದೇಶ ಕಳುಹಿಸಿ!</p>
+<div class="contact-container">
+<!-- Contact Info -->
+<div class="contact-info">
+<div class="contact-item">
+<i class="fas fa-envelope"></i>
+<div>
+<h4>ಇಮೇಲ್</h4>
+<a href="mailto:aditya.prabhu0910@gmail.com">aditya.prabhu0910@gmail.com</a>
+</div>
+</div>
+<div class="contact-item">
+<i class="fas fa-map-marker-alt"></i>
+<div>
+<h4>ಸ್ಥಳ</h4>
+<p>ಉಡುಪಿ, ಕರ್ನಾಟಕ, ಭಾರತ</p>
+</div>
+</div>
+<div class="contact-social">
+<a aria-label="WhatsApp" class="social-icon whatsapp" href="https://wa.me/918217755440" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+<a aria-label="GitHub" class="social-icon github" href="https://github.com/aditya-prabhu-udupi" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-github"></i>
+</a>
+<a aria-label="LinkedIn" class="social-icon linkedin" href="https://www.linkedin.com/in/aditya-prabhu-056825290/" rel="noopener noreferrer" target="_blank">
+<i class="fab fa-linkedin"></i>
+</a>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="contact-form-container">
+<form action="https://formspree.io/f/xreagdjk" class="contact-form" id="contactForm" method="POST">
+<div class="form-group"><label for="name">ನಿಮ್ಮ ಹೆಸರು</label>
+<input id="name" name="name" required="" type="text"/>
+</div>
+<div class="form-group"><label for="email">ನಿಮ್ಮ ಇಮೇಲ್</label>
+<input id="email" name="email" required="" type="email"/>
+</div>
+<div class="form-group"><label for="message">ನಿಮ್ಮ ಸಂದೇಶ</label>
+<textarea id="message" name="message" required="" rows="5"></textarea>
+</div>
+<!-- Honeypot field for spam protection -->
+<input name="_gotcha" style="display:none" type="text"/>
+<!-- Hidden field to customize subject -->
+<input name="_subject" type="hidden" value="ಜಾಲತಾಣದಿಂದ ಹೊಸ ಸಂದೇಶ!"/>
+<button class="btn-submit" type="submit">
+<span>ಸಂದೇಶ ಕಳುಹಿಸಿ</span>
+<i class="fas fa-paper-plane"></i>
+</button>
+<div aria-live="polite" class="form-status" id="formStatus" role="status"></div>
+</form>
+</div>
+</div>
+<div class="action-buttons">
+<a class="btn-resume" href="https://docs.google.com/forms/d/e/1FAIpQLScsjrf9hB4uGPDmCY1u1Op0Q4Ped9f3G0hgqCWrU6R8y9uBUg/viewform?usp=header" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-question-circle"></i> ಪ್ರಶ್ನೆ ಇದೆಯೇ?
+      </a>
+<a class="btn-resume" href="https://drive.google.com/file/d/1NWU7ZGL6yKfpOTNciemlyQEYfrn2ugod/view" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-download"></i> ರೆಸ್ಯೂಮೇ ಡೌನ್‌ಲೋಡ್
+      </a>
+</div>
+</section></main>
+<!-- STATS COUNTER -->
+<!-- INTRO SECTION -->
+<!-- ABOUT -->
+<!-- EDUCATION -->
+<!-- INTERNSHIPS -->
+<!-- PROJECTS -->
+<!-- CERTIFICATES -->
+<!-- Activities -->
+<!-- CONTACT -->
+<!-- FOOTER -->
+<footer>
+<div class="footer-content">
+<p><strong><i class="fas fa-heart"></i> ಆದಿತ್ಯ ಪ್ರಭು ಅವರಿಂದ ರಚಿಸಲ್ಪಟ್ಟಿದೆ <i class="fas fa-heart"></i></strong></p>
+<p>© <span id="year"></span> ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</p>
+</div>
+</footer>
+<!-- Go to Top Button -->
+<a aria-label="Scroll to top" class="go-top-btn" href="#top" id="goTopBtn" title="ಮೇಲಕ್ಕೆ ಹೋಗಿ">
+<i class="fas fa-arrow-up"></i>
+</a>
+<!-- Progress Bar -->
+<div class="progress-bar" id="progressBar"></div>
+<!-- Scripts -->
+<!-- Particles.js -->
+<!-- AOS Animation -->
+<!-- Detail Popup Modal -->
+<div class="detail-modal-overlay" id="detailModalOverlay">
+<div aria-labelledby="detailModalTitle" aria-modal="true" class="detail-modal-box" id="detailModalBox" role="dialog">
+<button aria-label="Close" class="detail-modal-close" id="detailModalClose">×</button>
+<div class="detail-modal-icon" id="detailModalIcon"><i class="fas fa-info-circle"></i></div>
+<h3 class="detail-modal-title" id="detailModalTitle"></h3>
+<p class="detail-modal-subtitle" id="detailModalSubtitle"></p>
+<div class="detail-modal-body" id="detailModalBody"></div>
+</div>
+</div>
+<!-- Project Detail Modal -->
+<div class="project-modal-overlay" id="projectModalOverlay">
+<div aria-labelledby="projectModalTitle" aria-modal="true" class="project-modal-box" id="projectModalBox" role="dialog">
+<button aria-label="Close" class="project-modal-close" id="projectModalClose">×</button>
+<div class="project-modal-image">
+<img alt="" decoding="async" id="projectModalImage" loading="lazy" src=""/>
+</div>
+<div class="project-modal-body">
+<h3 class="project-modal-title" id="projectModalTitle"></h3>
+<p class="project-modal-date" id="projectModalDate"><i class="far fa-calendar"></i> <span></span></p>
+<div class="project-modal-tech" id="projectModalTech"></div>
+<ul class="project-modal-features" id="projectModalFeatures"></ul>
+<a class="project-modal-link" href="#" id="projectModalLink" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-external-link-alt"></i> <span id="projectModalLinkText">ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Certificate Lightbox (single certificate image, in-page) -->
+<div class="cert-lightbox-overlay" id="certLightboxOverlay">
+<div aria-labelledby="certLightboxTitle" aria-modal="true" class="cert-lightbox-box" id="certLightboxBox" role="dialog">
+<button aria-label="Close" class="cert-lightbox-close" id="certLightboxClose">×</button>
+<img alt="" decoding="async" id="certLightboxImage" loading="lazy" src=""/>
+<div class="cert-lightbox-caption">
+<h3 id="certLightboxTitle"></h3>
+<p id="certLightboxProvider"></p>
+</div>
+</div>
+</div>
+<!-- Certificate Gallery Modal (all certificates) -->
+<div class="cert-gallery-overlay" id="certGalleryOverlay">
+<div aria-labelledby="certGalleryBoxTitle" aria-modal="true" class="cert-gallery-box" id="certGalleryBox" role="dialog">
+<button aria-label="Close" class="cert-gallery-close" id="certGalleryClose">×</button>
+<h3 class="cert-gallery-title" id="certGalleryBoxTitle"><i class="fas fa-certificate"></i> ಎಲ್ಲಾ ಪ್ರಮಾಣಪತ್ರಗಳು</h3>
+<div class="cert-gallery-grid" id="certGalleryGrid"></div>
+</div>
+</div>
+<!-- Custom Scripts -->
+</template><script src="content/public.js"></script><script src="language.js"></script><script src="script.js"></script><script src="gallery.js"></script><script src="enhancements.js"></script></body>
 </html>

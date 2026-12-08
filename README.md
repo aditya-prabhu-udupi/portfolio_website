@@ -1,119 +1,31 @@
-# Aditya Prabhu — Portfolio Website
+# Aditya Prabhu — Portfolio
 
-Welcome to my personal portfolio website repository.
-This project showcases my background, skills, education, internships, projects, and achievements in a clean, modern, and responsive design.
+A responsive, bilingual static portfolio for a final-year Robotics and AI student. The public site is hosted at https://aditya-prabhu-portfolio.netlify.app/.
 
-Built using **HTML, CSS, and JavaScript**.
+## Run or deploy
 
----
+Open `index.html`, or run `python -m http.server 8000` and visit `http://localhost:8000`. Deploy the directory containing `index.html` to Netlify; no server or build command is needed for the generated site.
 
-## 🔗 Live Site
+## Maintain content
 
-**[aditya-prabhu-portfolio.netlify.app](https://aditya-prabhu-portfolio.netlify.app/)**
+- `content/portfolio.json`: English and Kannada section content, project case studies and public site URL. Update both languages when editing facts.
+- `content/layout.html`: shared page template, navigation and modal markup.
+- `tools/build.py`: generates `index.html`, the public URL script and QR image. Install dependencies with `pip install -r requirements.txt`, then run `python tools/build.py` after changes.
+- `tools/admin.py`: existing local content editing utility (not needed for hosting).
+- `styles.css`, `enhancements.css`: base responsive styles and design/theme refinements.
+- `script.js`, `language.js`, `gallery.js`, `theme.js`, `enhancements.js`: navigation, form submission, modals, bilingual switching, galleries, theme and sharing.
+- `images/`: original and optimized WebP assets.
 
----
+## Featured work
 
-## Features
+Siriva and Siriva Market are separate product case studies based on the V13 source, with Savyanta Solutions presented in a dedicated entrepreneurial initiative section. Both language versions are maintained in content/portfolio.json. Udupi Mallige is ongoing computer vision research using Grounding DINO and SAM 2.1; diagnostic accuracy is not yet validated. Other projects include Schoint Finder, Telegram AI Bot, Recipe Generator and this portfolio.
 
-- **Fully Responsive** — looks great on desktop, tablet, and mobile
-- **Fixed Navigation Bar** with active-section highlighting
-- **Typed Text Animation** for a dynamic intro
-- **Animated Stats Counter** (projects, certificates, internships, CGPA, blood donations)
-- **Interactive Modals** for project details, courses, internships, and achievements
-- **Certificate Gallery** with lightbox viewer
-- **Working Contact Form** (powered by Formspree)
-- **Multilingual Support** — English and Kannada
-- **Scroll Animations** via AOS, plus a "back to top" button
+## Verification and limitations
 
----
+JavaScript syntax, local image references and duplicate IDs within each language were checked. Browser navigation was blocked in the editing environment, so interactive and visual browser checks remain necessary. External services (Formspree, Google Drive résumé, hosted projects and Font Awesome) were retained but not live-tested. Verify the current résumé, personal details, certificate privacy and external links before publishing. No Git history is included in the distribution.
 
-## Tech Stack
+### Recruiter overview and combined Siriva case study
+Siriva is one project, with Siriva Market documented as an integrated marketplace module. The recruiter overview uses five manually navigable cards, with arrow controls, pagination, keyboard navigation and touch gestures. Both themes use shared CSS tokens. Rebuild after editing `content/portfolio.json` using `python tools/build.py`.
 
-**Frontend**
-
-- HTML5
-- CSS3
-- JavaScript (vanilla)
-
-**Libraries & Tools**
-
-- [AOS](https://michalsnik.github.io/aos/) — Animate On Scroll
-- [Particles.js](https://vincentgarreau.com/particles.js/) — animated background
-- [Font Awesome](https://fontawesome.com/) — icons
-- Google Fonts
-- [Formspree](https://formspree.io/) — contact form backend
-- Git & GitHub
-
----
-
-## Featured Projects
-
-| Project                                                                    | Stack                                             | Status                           |
-| -------------------------------------------------------------------------- | ------------------------------------------------- | -------------------------------- |
-| [Udupi Mallige Disease Detection](https://comingsoonprojectt.netlify.app/) | Python, CNN                                       | In Progress (Sep 2026 – Present) |
-| [Krishi](https://krishi-khate.onrender.com/)                               | Flask, PostgreSQL, HTML, CSS, JavaScript, PWA     | In Progress (Jun 2026 – Present) |
-| [Schoint Finder](https://schoint.onrender.com/)                            | Python (Flask), HTML, CSS, JavaScript, SQLite     | Completed                        |
-| Telegram AI Bot                                                            | Python, aiogram, OpenAI API                       | Completed                        |
-| [Recipe Generator](https://recipe-generator-qful.onrender.com/)            | Python (Flask), HTML, CSS, JavaScript, OpenAI API | Completed                        |
-| [Portfolio Website](https://aditya-prabhu-portfolio.netlify.app/)          | HTML, CSS, JavaScript                             | Ongoing refinement               |
-
-> Note: Udupi Mallige Disease Detection is still under active development — its project link currently points to a "coming soon" placeholder until it is deployed to its own domain. Krishi is live but still being improved.
-
----
-
-## Website Sections
-
-| Section          | What's inside                                                       |
-| ---------------- | ------------------------------------------------------------------- |
-| **Home**         | Name, animated role text, profile image                             |
-| **About**        | Personal summary, languages, hobbies, technical skills, and courses |
-| **Education**    | Academic background and qualifications                              |
-| **Internships**  | Roles, responsibilities, and photo gallery                          |
-| **Projects**     | Academic and personal projects with details                         |
-| **Certificates** | Certifications with a full gallery view                             |
-| **Activities**   | Outreach programs, competitions, volunteering, and blood donations  |
-| **Contact**      | Email, WhatsApp, LinkedIn, GitHub, and a message form               |
-
----
-
-## Project Structure
-
-```
-├── index.html        # English version of the site
-├── index-kn.html      # Kannada (multilingual) version of the site
-├── styles.css         # Global styles
-├── script.js          # Interactivity: nav, modals, counters, typed text, contact form, etc.
-├── sitemap.xml         # SEO sitemap
-├── robots.txt          # Search engine crawling rules
-└── images/             # Project, certificate, and internship images
-```
-
----
-
-## Getting Started
-
-To run the site locally:
-
-```bash
-git clone https://github.com/aditya-prabhu-udupi/<repo-name>.git
-cd <repo-name>
-```
-
-Then simply open `index.html` in your browser, or serve the folder with a local static server (e.g. `npx serve` or the VS Code "Live Server" extension).
-
----
-
-## Contact
-
-- 📧 [aditya.prabhu0910@gmail.com](mailto:aditya.prabhu0910@gmail.com)
-- 💬 [WhatsApp](https://wa.me/918217755440)
-- 💻 [GitHub](https://github.com/aditya-prabhu-udupi)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/aditya-prabhu-056825290/)
-
----
-
-## Author
-
-**Aditya Prabhu**  
-🎓 B.Tech — Robotics & Artificial Intelligence, NMAM Institute of Technology, Nitte  
-📍 Udupi, Karnataka, India
+### Kannada typography and translation feedback
+Kannada uses Tiro Kannada for display headings and Noto Sans Kannada for compact, readable body text. Fonts load from Google Fonts only in Kannada mode, with system fallbacks. Kannada-only overrides are in `enhancements.css`. The translation feedback notice lives in `content/layout.html` and links to the existing contact section. Run `python tools/build.py` after changing the template.

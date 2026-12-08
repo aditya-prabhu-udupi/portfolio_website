@@ -244,7 +244,7 @@ function animateStatCounters() {
   }
 }
 
-document.addEventListener('DOMContentLoaded', animateStatCounters);
+// Statistics are rendered directly in HTML.
 
 // ==========================================
 // PARTICLES JS
@@ -325,19 +325,18 @@ window.addEventListener("scroll", () => {
     const sectionHeight = section.offsetHeight;
 
     if (
-      window.pageYOffset >= sectionTop &&
-      window.pageYOffset < sectionTop + sectionHeight
+      window.pageYOffset >= sectionTop
     ) {
       current = section.getAttribute("id");
     }
   });
 
-  navLinks.forEach(link => link.classList.remove("active"));
+  navLinks.forEach(link => { link.classList.remove("active"); link.removeAttribute("aria-current"); });
 
   const activeLink = document.querySelector(
     `.nav-links a[href="#${current}"]`
   );
-  if (activeLink) activeLink.classList.add("active");
+  if (activeLink) { activeLink.classList.add("active"); activeLink.setAttribute("aria-current", "location"); }
 
   // Add scrolled class to navbar
   if (navbar) {
@@ -360,6 +359,7 @@ if (menuToggle && navLinksBox) {
   menuToggle.addEventListener("click", () => {
     const isOpen = navLinksBox.classList.toggle("show");
     menuToggle.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
     
     if (translateBtn) {
       translateBtn.classList.toggle("hide", isOpen);
@@ -371,6 +371,7 @@ if (menuToggle && navLinksBox) {
     link.addEventListener("click", () => {
       navLinksBox.classList.remove("show");
       menuToggle.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
       if (translateBtn) {
         translateBtn.classList.remove("hide");
       }
@@ -382,6 +383,7 @@ if (menuToggle && navLinksBox) {
     if (!menuToggle.contains(e.target) && !navLinksBox.contains(e.target)) {
       navLinksBox.classList.remove("show");
       menuToggle.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
       if (translateBtn) {
         translateBtn.classList.remove("hide");
       }
@@ -396,7 +398,7 @@ const contactForm = document.getElementById('contactForm');
 const formStatus = document.getElementById('formStatus');
 
 // Detect if we're on Kannada page
-const isKannadaPage = window.location.pathname.includes('index-kn');
+const isKannadaPage = document.documentElement.lang === 'kn';
 
 // Messages
 const messages = isKannadaPage ? {
@@ -526,7 +528,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     const href = this.getAttribute('href');
     if (href && href.startsWith('#') && href !== '#' && href !== '#top') {
       e.preventDefault();
-      const target = document.querySelector(href);
+      const target = document.getElementById(href.slice(1));
       if (target) {
         target.scrollIntoView({
           behavior: 'smooth',
@@ -777,7 +779,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
 
-    if (linkEl) linkEl.href = link;
+    if (linkEl) { linkEl.href = link; linkEl.hidden = link === '#'; linkEl.textContent = link.includes('drive.google.com') ? (isKannadaPage ? 'ಪ್ರದರ್ಶನ ವೀಕ್ಷಿಸಿ' : 'View demonstration') : (isKannadaPage ? 'ಯೋಜನೆ ತೆರೆಯಿರಿ' : 'Open project'); }
 
     overlay.classList.add('active');
     const box = document.getElementById('projectModalBox');
@@ -786,6 +788,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function closeProjectModal() {
+    if (!overlay.classList.contains('active')) return;
     overlay.classList.remove('active');
     unlockBodyScroll();
   }
@@ -847,6 +850,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function closeGallery() {
+    if (!overlay.classList.contains('active') || document.getElementById('certLightboxOverlay')?.classList.contains('active')) return;
     overlay.classList.remove('active');
     unlockBodyScroll();
   }
@@ -895,6 +899,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function closeLightbox() {
+    if (!overlay.classList.contains('active')) return;
     overlay.classList.remove('active');
     unlockBodyScroll();
   }
@@ -925,21 +930,27 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeBtn = document.getElementById('detailModalClose');
   if (!overlay || !closeBtn) return;
 
+  let previousFocus;
   function openModal(card) {
     const icon = card.getAttribute('data-icon') || 'fas fa-info-circle';
     iconEl.innerHTML = `<i class="${icon}"></i>`;
     titleEl.textContent = card.getAttribute('data-title') || '';
     subEl.textContent = card.getAttribute('data-subtitle') || '';
     bodyEl.innerHTML = card.getAttribute('data-body') || '';
+    window.preparePhotoGallery?.(bodyEl);
+    previousFocus = card;
     overlay.classList.add('active');
+    closeBtn.focus({preventScroll:true});
     const box = document.getElementById('detailModalBox');
     if (box) box.scrollTop = 0;
     lockBodyScroll();
   }
 
   function closeModal() {
+    if (!overlay.classList.contains('active') || document.querySelector('#photoViewer[open]')) return;
     overlay.classList.remove('active');
     unlockBodyScroll();
+    previousFocus?.focus({preventScroll:true});
   }
 
   // popup-card elements are now native <button>s, so Enter/Space already
@@ -981,13 +992,15 @@ document.addEventListener('DOMContentLoaded', () => {
   let alreadyDismissed = false;
   try { alreadyDismissed = sessionStorage.getItem(DISMISS_KEY) === '1'; } catch (e) { /* ignore */ }
 
-  if (!alreadyDismissed) {
-    openNotice();
-  }
+  // Translation information is available on demand.
 
   closeBtn.addEventListener('click', closeNotice);
   overlay.addEventListener('click', (e) => { if (e.target === overlay) closeNotice(); });
   floatBtn.addEventListener('click', openNotice);
+  overlay.querySelector('.translation-contact')?.addEventListener('click', () => {
+    closeNotice();
+    requestAnimationFrame(() => document.getElementById('contact')?.scrollIntoView({block:'start'}));
+  });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && overlay.classList.contains('active')) closeNotice();
   });

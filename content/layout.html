@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Aditya Prabhu</title>
+<link href="images/Aditya.png" rel="icon" type="image/png"/>
+<link href="images/Aditya.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="#f7f8f5" name="theme-color"/>
+<meta content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" property="og:title"/>
+<meta content="Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte. Explore my projects, internships, and certificates." property="og:description">
+<meta content="images/aditya_profile1.png" property="og:image"/>
+<meta content="https://aditya-prabhu-portfolio.netlify.app/" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Aditya Prabhu - AI Enthusiast | B.Tech Student Portfolio" name="twitter:title"/>
+<meta content="Final-year B.Tech student in Robotics and Artificial Intelligence at NMAM Institute of Technology, Nitte. Explore my projects, internships, and certificates." name="twitter:description"/>
+<meta content="images/aditya_profile1.png" name="twitter:image"/>
+<meta content="index, follow" name="robots"/>
+<link href="https://aditya-prabhu-portfolio.netlify.app/" rel="canonical"/>
+<link href="styles.css" rel="stylesheet"/>
+<!-- AOS Animation Library -->
+<!-- Font Awesome for Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</link></meta><link rel="stylesheet" href="enhancements.css"/><script src="theme.js"></script></head>
+<body id="top">
+<!-- LOADING SCREEN -->
+<!-- NAVIGATION -->
+<nav aria-label="Main navigation" class="navbar">
+<div class="logo">
+<span class="name-full">Aditya Prabhu</span>
+<span class="name-short">Aditya</span>
+</div>
+<!-- Hamburger -->
+<button aria-controls="navLinks" aria-expanded="false" aria-label="Menu" class="menu-toggle" id="menuToggle" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" id="navLinks">
+<a class="active" href="#intro">Home</a><a href="#projects">Projects</a><a href="#internships">Internships</a><a href="#about">About</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#activities">Activities</a><a href="#contact">Contact</a></div>
+<button aria-label="Change language / ಭಾಷೆ ಬದಲಿಸಿ" class="translate-button" id="translateBtn" type="button"><span class="language-option selected">EN</span><span class="language-option">ಕನ್ನಡ</span></button></nav>
+<!-- HEADER with Particles -->
+<main><header data-content="intro" id="intro"></header><section class="stats-section" data-content="stats"></section><section id="projects">
+<p class="section-kicker">01 / Selected work</p><h2><i class="fas fa-project-diagram"></i> My Projects</h2>
+<div class="projects-wrapper mini-grid"></div>
+</section><section data-content="venture" id="venture"></section><section data-content="internships" id="internships"></section><section data-content="about" id="about"></section><section data-content="education" id="education"></section><section data-content="certificates" id="certificates"></section><section data-content="activities" id="activities"></section><section class="section" data-content="contact" id="contact"></section></main>
+<!-- STATS COUNTER -->
+<!-- INTRO SECTION -->
+<!-- ABOUT -->
+<!-- EDUCATION -->
+<!-- INTERNSHIPS -->
+<!-- PROJECTS -->
+<!-- CERTIFICATES -->
+<!-- Activities -->
+<!-- CONTACT -->
+<!-- FOOTER -->
+<footer>
+<div class="footer-content">
+<p><strong>Made with <i class="fas fa-heart"></i> by Aditya Prabhu</strong></p>
+<p>© <span id="year"></span> All rights reserved.</p>
+</div>
+</footer>
+<!-- Go to Top Button -->
+<a aria-label="Scroll to top" class="go-top-btn" href="#top" id="goTopBtn" title="Go to Top">
+<i class="fas fa-arrow-up"></i>
+</a>
+<!-- Progress Bar -->
+<div class="progress-bar" id="progressBar"></div>
+<!-- Scripts -->
+<!-- Particles.js -->
+<!-- AOS Animation -->
+<!-- Detail Popup Modal -->
+<div class="detail-modal-overlay" id="detailModalOverlay">
+<div aria-labelledby="detailModalTitle" aria-modal="true" class="detail-modal-box" id="detailModalBox" role="dialog">
+<button aria-label="Close" class="detail-modal-close" id="detailModalClose">×</button>
+<div class="detail-modal-icon" id="detailModalIcon"><i class="fas fa-info-circle"></i></div>
+<h3 class="detail-modal-title" id="detailModalTitle"></h3>
+<p class="detail-modal-subtitle" id="detailModalSubtitle"></p>
+<div class="detail-modal-body" id="detailModalBody"></div>
+</div>
+</div>
+<!-- Project Detail Modal -->
+<div class="project-modal-overlay" id="projectModalOverlay">
+<div aria-labelledby="projectModalTitle" aria-modal="true" class="project-modal-box" id="projectModalBox" role="dialog">
+<button aria-label="Close" class="project-modal-close" id="projectModalClose">×</button>
+<div class="project-modal-image">
+<img alt="" decoding="async" id="projectModalImage" loading="lazy" src=""/>
+</div>
+<div class="project-modal-body">
+<h3 class="project-modal-title" id="projectModalTitle"></h3>
+<p class="project-modal-date" id="projectModalDate"><i class="far fa-calendar"></i> <span></span></p>
+<div class="project-modal-tech" id="projectModalTech"></div>
+<ul class="project-modal-features" id="projectModalFeatures"></ul>
+<a class="project-modal-link" href="#" id="projectModalLink" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-external-link-alt"></i> <span id="projectModalLinkText">Visit Project</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Certificate Lightbox (single certificate image, in-page) -->
+<div class="cert-lightbox-overlay" id="certLightboxOverlay">
+<div aria-labelledby="certLightboxTitle" aria-modal="true" class="cert-lightbox-box" id="certLightboxBox" role="dialog">
+<button aria-label="Close" class="cert-lightbox-close" id="certLightboxClose">×</button>
+<img alt="" decoding="async" id="certLightboxImage" loading="lazy" src=""/>
+<div class="cert-lightbox-caption">
+<h3 id="certLightboxTitle"></h3>
+<p id="certLightboxProvider"></p>
+</div>
+</div>
+</div>
+<!-- Certificate Gallery Modal (all certificates) -->
+<div class="cert-gallery-overlay" id="certGalleryOverlay">
+<div aria-labelledby="certGalleryBoxTitle" aria-modal="true" class="cert-gallery-box" id="certGalleryBox" role="dialog">
+<button aria-label="Close" class="cert-gallery-close" id="certGalleryClose">×</button>
+<h3 class="cert-gallery-title" id="certGalleryBoxTitle"><i class="fas fa-certificate"></i> All Certificates</h3>
+<div class="cert-gallery-grid" id="certGalleryGrid"></div>
+</div>
+</div>
+<!-- Custom Scripts -->
+<template id="kannadaContent">
+<!-- LOADING SCREEN -->
+<!-- NAVIGATION -->
+<nav aria-label="ಮುಖ್ಯ ಸಂಚರಣೆ" class="navbar">
+<div class="logo">
+<span class="name-full">ಆದಿತ್ಯ ಪ್ರಭು</span>
+<span class="name-short">ಆದಿತ್ಯ</span>
+</div>
+<!-- Hamburger -->
+<button aria-controls="navLinks" aria-expanded="false" aria-label="Menu" class="menu-toggle" id="menuToggle" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<div class="nav-links" id="navLinks">
+<a class="active" href="#intro">ಮುಖಪುಟ</a><a href="#projects">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</a><a href="#internships">ಇಂಟರ್ನ್‌ಶಿಪ್‌ಗಳು</a><a href="#about">ಸ್ವ-ವಿವರ</a><a href="#education">ಶಿಕ್ಷಣ</a><a href="#certificates">ಪ್ರಮಾಣಪತ್ರಗಳು</a><a href="#activities">ಚಟುವಟಿಕೆಗಳು</a><a href="#contact">ಸಂಪರ್ಕಿಸಿ</a></div>
+<button aria-label="Change language / ಭಾಷೆ ಬದಲಿಸಿ" class="translate-button" id="translateBtn" type="button"><span class="language-option">EN</span><span class="language-option selected">ಕನ್ನಡ</span></button></nav>
+<!-- Manual translation notice: popup shown on entry -->
+<div class="translation-popup-overlay" id="translationPopupOverlay">
+<div aria-labelledby="translationPopupTitle" aria-modal="true" class="translation-popup-box" id="translationPopupBox" role="dialog">
+<button aria-label="ಮುಚ್ಚಿ / Close" class="translation-popup-close" id="translationPopupClose" type="button">×</button>
+<span class="translation-popup-icon" aria-hidden="true">ℹ️</span>
+<h2 id="translationPopupTitle">ಕನ್ನಡ ಆವೃತ್ತಿಯ ಕುರಿತು</h2>
+<p>ಈ ಜಾಲತಾಣದ ಕನ್ನಡ ಆವೃತ್ತಿಯನ್ನು ಮೂಲ ಅರ್ಥ ಮತ್ತು ಭಾಷೆಯ ಸೊಗಡನ್ನು ಉಳಿಸಿಕೊಂಡು ಸಾಧ್ಯವಾದಷ್ಟು ನಿಖರವಾಗಿ ರೂಪಿಸಲಾಗಿದೆ. ಆದರೂ, ಯಾವುದೇ ಭಾಷಾ ದೋಷಗಳು ಅಥವಾ ಅನುವಾದದ ಲೋಪಗಳು ಕಂಡುಬಂದಲ್ಲಿ ದಯವಿಟ್ಟು ನನ್ನನ್ನು ಸಂಪರ್ಕಿಸಿ. ನಿಮ್ಮ ಸಲಹೆಗಳಿಗೆ ಸದಾ ಸ್ವಾಗತ.</p>
+<a class="btn-primary translation-contact" href="#contact">ನನ್ನನ್ನು ಸಂಪರ್ಕಿಸಿ</a>
+</div>
+</div>
+<!-- Small floating icon to reopen the translation notice at any time -->
+<button aria-label="ಅನುವಾದ ಮಾಹಿತಿ ತೋರಿಸಿ / Show translation info" class="translation-float-btn" id="translationFloatBtn" type="button">
+<span class="translation-notice-icon">ℹ️</span>
+</button>
+<!-- HEADER with Particles -->
+<main><header data-content="intro" id="intro"></header><section class="stats-section" data-content="stats"></section><section id="projects">
+<p class="section-kicker">01 / ಆಯ್ದ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</p><h2><i class="fas fa-project-diagram"></i> ನನ್ನ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</h2>
+<div class="projects-wrapper mini-grid"></div>
+</section><section data-content="venture" id="venture"></section><section data-content="internships" id="internships"></section><section data-content="about" id="about"></section><section data-content="education" id="education"></section><section data-content="certificates" id="certificates"></section><section data-content="activities" id="activities"></section><section class="section" data-content="contact" id="contact"></section></main>
+<!-- STATS COUNTER -->
+<!-- INTRO SECTION -->
+<!-- ABOUT -->
+<!-- EDUCATION -->
+<!-- INTERNSHIPS -->
+<!-- PROJECTS -->
+<!-- CERTIFICATES -->
+<!-- Activities -->
+<!-- CONTACT -->
+<!-- FOOTER -->
+<footer>
+<div class="footer-content">
+<p><strong><i class="fas fa-heart"></i> ಆದಿತ್ಯ ಪ್ರಭು ಅವರಿಂದ ರಚಿಸಲ್ಪಟ್ಟಿದೆ <i class="fas fa-heart"></i></strong></p>
+<p>© <span id="year"></span> ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.</p>
+</div>
+</footer>
+<!-- Go to Top Button -->
+<a aria-label="Scroll to top" class="go-top-btn" href="#top" id="goTopBtn" title="ಮೇಲಕ್ಕೆ ಹೋಗಿ">
+<i class="fas fa-arrow-up"></i>
+</a>
+<!-- Progress Bar -->
+<div class="progress-bar" id="progressBar"></div>
+<!-- Scripts -->
+<!-- Particles.js -->
+<!-- AOS Animation -->
+<!-- Detail Popup Modal -->
+<div class="detail-modal-overlay" id="detailModalOverlay">
+<div aria-labelledby="detailModalTitle" aria-modal="true" class="detail-modal-box" id="detailModalBox" role="dialog">
+<button aria-label="Close" class="detail-modal-close" id="detailModalClose">×</button>
+<div class="detail-modal-icon" id="detailModalIcon"><i class="fas fa-info-circle"></i></div>
+<h3 class="detail-modal-title" id="detailModalTitle"></h3>
+<p class="detail-modal-subtitle" id="detailModalSubtitle"></p>
+<div class="detail-modal-body" id="detailModalBody"></div>
+</div>
+</div>
+<!-- Project Detail Modal -->
+<div class="project-modal-overlay" id="projectModalOverlay">
+<div aria-labelledby="projectModalTitle" aria-modal="true" class="project-modal-box" id="projectModalBox" role="dialog">
+<button aria-label="Close" class="project-modal-close" id="projectModalClose">×</button>
+<div class="project-modal-image">
+<img alt="" decoding="async" id="projectModalImage" loading="lazy" src=""/>
+</div>
+<div class="project-modal-body">
+<h3 class="project-modal-title" id="projectModalTitle"></h3>
+<p class="project-modal-date" id="projectModalDate"><i class="far fa-calendar"></i> <span></span></p>
+<div class="project-modal-tech" id="projectModalTech"></div>
+<ul class="project-modal-features" id="projectModalFeatures"></ul>
+<a class="project-modal-link" href="#" id="projectModalLink" rel="noopener noreferrer" target="_blank">
+<i class="fas fa-external-link-alt"></i> <span id="projectModalLinkText">ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Certificate Lightbox (single certificate image, in-page) -->
+<div class="cert-lightbox-overlay" id="certLightboxOverlay">
+<div aria-labelledby="certLightboxTitle" aria-modal="true" class="cert-lightbox-box" id="certLightboxBox" role="dialog">
+<button aria-label="Close" class="cert-lightbox-close" id="certLightboxClose">×</button>
+<img alt="" decoding="async" id="certLightboxImage" loading="lazy" src=""/>
+<div class="cert-lightbox-caption">
+<h3 id="certLightboxTitle"></h3>
+<p id="certLightboxProvider"></p>
+</div>
+</div>
+</div>
+<!-- Certificate Gallery Modal (all certificates) -->
+<div class="cert-gallery-overlay" id="certGalleryOverlay">
+<div aria-labelledby="certGalleryBoxTitle" aria-modal="true" class="cert-gallery-box" id="certGalleryBox" role="dialog">
+<button aria-label="Close" class="cert-gallery-close" id="certGalleryClose">×</button>
+<h3 class="cert-gallery-title" id="certGalleryBoxTitle"><i class="fas fa-certificate"></i> ಎಲ್ಲಾ ಪ್ರಮಾಣಪತ್ರಗಳು</h3>
+<div class="cert-gallery-grid" id="certGalleryGrid"></div>
+</div>
+</div>
+<!-- Custom Scripts -->
+</template><script src="content/public.js"></script><script src="language.js"></script><script src="script.js"></script><script src="gallery.js"></script><script src="enhancements.js"></script></body>
+</html>

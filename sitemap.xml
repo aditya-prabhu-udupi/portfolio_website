@@ -8,16 +8,16 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://aditya-prabhu-portfolio.netlify.app/" />
-    <xhtml:link rel="alternate" hreflang="kn" href="https://aditya-prabhu-portfolio.netlify.app/index-kn.html" />
+    <xhtml:link rel="alternate" hreflang="kn" href="https://aditya-prabhu-portfolio.netlify.app/?lang=kn" />
   </url>
 
   <url>
-    <loc>https://aditya-prabhu-portfolio.netlify.app/index-kn.html</loc>
+    <loc>https://aditya-prabhu-portfolio.netlify.app/?lang=kn</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://aditya-prabhu-portfolio.netlify.app/" />
-    <xhtml:link rel="alternate" hreflang="kn" href="https://aditya-prabhu-portfolio.netlify.app/index-kn.html" />
+    <xhtml:link rel="alternate" hreflang="kn" href="https://aditya-prabhu-portfolio.netlify.app/?lang=kn" />
   </url>
 
 </urlset>
